@@ -1,0 +1,15 @@
+{
+  "name": "earthrise",
+  "version": "0.1.0",
+  "description": "An astronaut sits on the moon and watches the Earth, 16-bit style: clouds drift across the planet, city lights dot its night side, stars sparkle along the Milky Way, a rover trundles by, and the astronaut waves.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "vaporwave-desktop",
+  "version": "0.1.0",
+  "description": "A 90s computer desktop with a vaporwave wallpaper: a paint program doodles a sunset, a notepad types a to-do list, a starfield screensaver flies, a copy dialog fills its bar, and a neon grid rolls under a striped sun.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

@@ -503,6 +503,22 @@
       }
     },
     {
+      "name": "earthrise",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/earthrise-0.1.0.zip",
+        "sha256": "6c59890ebcfb1b155e544672e8552e57b66e8f7d24a827d6b44527aa9cf4b1c6"
+      }
+    },
+    {
+      "name": "vaporwave-desktop",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/vaporwave-desktop-0.1.0.zip",
+        "sha256": "024c724fe261af86e0471882c97965468137b871c5b621b9fa2af603a9b34f9e"
+      }
+    },
+    {
       "name": "morning-light",
       "source": {
         "source": "archive",
