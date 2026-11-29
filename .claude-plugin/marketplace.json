@@ -535,6 +535,30 @@
       }
     },
     {
+      "name": "starship-cabin",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/starship-cabin-0.1.0.zip",
+        "sha256": "10cc3be566059d27d0ade7f752a4663267ed9f72eb2bece5a64a3dd71c4a2754"
+      }
+    },
+    {
+      "name": "summer-road",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/summer-road-0.1.0.zip",
+        "sha256": "bce48c7209a03bb7ef31e5fd665220a635596621602eba4f1b04b03d8efe83ed"
+      }
+    },
+    {
+      "name": "grand-aquarium",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/grand-aquarium-0.1.0.zip",
+        "sha256": "2d27e608d351f4aff3254dce9bd224da5d47b43420eeba339908d06a18bb4bc2"
+      }
+    },
+    {
       "name": "morning-light",
       "source": {
         "source": "archive",

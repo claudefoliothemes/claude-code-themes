@@ -1,0 +1,15 @@
+{
+  "name": "summer-road",
+  "version": "0.1.0",
+  "description": "A light theme, anime style: a seaside road on a bright summer day. Towering clouds stand over a sparkling sea, a girl in a straw hat watches the water, a bicycle leans on the guardrail, gulls wheel, and sunflowers nod.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

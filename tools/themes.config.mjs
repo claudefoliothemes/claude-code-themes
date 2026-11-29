@@ -601,6 +601,26 @@ export const THEMES = [
     anchors: { 'surface-0': '#141a36', 'surface-1': '#191f3e', 'surface-2': '#1e2546', 'surface-3': '#232a4e', 'text-primary': '#f4f6fd', 'text-secondary': '#d2d8ec', 'text-muted': '#9aa2c0' },
   },
   {
+    name: 'starship-cabin',
+    label: 'Starship Cabin',
+    description: 'A cozy cabin on a starship, 16-bit style: a wide window looks out on a ringed gas giant while stars drift by, string lights twinkle, monitors chart and sweep, a mug steams, and a cat sleeps on the bunk.',
+    alt: 'Pixel-art spaceship cabin with a large window showing a ringed planet and stars, a console with monitors, a pilot chair with someone in headphones, and a cat on a bunk',
+    tint: '#0e1120',
+    opacity: 0.5,
+    roles: { accent: '#ffb060', danger: '#ff5a5a', success: '#5aff9a', warning: '#ffd24a', pro: '#5ae0ff' },
+    anchors: { 'surface-0': '#0e1120', 'surface-1': '#131728', 'surface-2': '#181c30', 'surface-3': '#1d2238', 'text-primary': '#eef1fb', 'text-secondary': '#cdd2e6', 'text-muted': '#969cb8' },
+  },
+  {
+    name: 'grand-aquarium',
+    label: 'Grand Aquarium',
+    description: 'The big tank at an aquarium, 16-bit style: a whale shark glides past the glass, a manta ray flaps by, schools of fish turn, light ripples down through deep blue water, and visitors watch in silhouette.',
+    alt: 'Pixel-art aquarium tank wall in deep blue with a spotted whale shark, a manta ray, schools of fish, shafts of light, and silhouettes of visitors watching',
+    tint: '#081a38',
+    opacity: 0.5,
+    roles: { accent: '#5ab8ff', danger: '#ff6a6a', success: '#6ae8c0', warning: '#ffe07a', pro: '#b8a6ff' },
+    anchors: { 'surface-0': '#081a38', 'surface-1': '#0c2042', 'surface-2': '#10264c', 'surface-3': '#142c56', 'text-primary': '#eef6ff', 'text-secondary': '#c8daf0', 'text-muted': '#8fa6c4' },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',
@@ -717,6 +737,18 @@ export const THEMES = [
     opacity: 0.6,
     roles: { accent: '#2f8a4a', danger: '#c53030', success: '#2f855a', warning: '#b7791f', pro: '#6b46c1' },
     anchors: { 'surface-0': '#eaf1e8', 'surface-1': '#f4f8f2', 'surface-2': '#fafcf9', 'text-primary': '#1e2a22', 'text-secondary': '#3e4c42', 'text-muted': '#58675c' },
+  },
+  {
+    // A light theme with a moving scene: needs the app in light mode.
+    name: 'summer-road',
+    label: 'Summer Road',
+    mode: 'light',
+    description: 'A light theme, anime style: a seaside road on a bright summer day. Towering clouds stand over a sparkling sea, a girl in a straw hat watches the water, a bicycle leans on the guardrail, gulls wheel, and sunflowers nod.',
+    alt: 'Pixel-art anime summer scene of a coastal road with huge white clouds, a blue sea, power lines, a girl in a straw hat and white dress, a red bicycle, a bus stop, and sunflowers',
+    tint: '#f2f8fd',
+    opacity: 0.6,
+    roles: { accent: '#1f6fd0', danger: '#c53030', success: '#2f855a', warning: '#b7791f', pro: '#6b46c1' },
+    anchors: { 'surface-0': '#e6f0fa', 'surface-1': '#f2f8fd', 'surface-2': '#f9fcfe', 'text-primary': '#16263a', 'text-secondary': '#384a60', 'text-muted': '#54667c' },
   },
   {
     // A light theme with a moving scene: needs the app in light mode.

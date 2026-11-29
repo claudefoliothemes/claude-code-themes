@@ -1,0 +1,15 @@
+{
+  "name": "grand-aquarium",
+  "version": "0.1.0",
+  "description": "The big tank at an aquarium, 16-bit style: a whale shark glides past the glass, a manta ray flaps by, schools of fish turn, light ripples down through deep blue water, and visitors watch in silhouette.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "starship-cabin",
+  "version": "0.1.0",
+  "description": "A cozy cabin on a starship, 16-bit style: a wide window looks out on a ringed gas giant while stars drift by, string lights twinkle, monitors chart and sweep, a mug steams, and a cat sleeps on the bunk.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
