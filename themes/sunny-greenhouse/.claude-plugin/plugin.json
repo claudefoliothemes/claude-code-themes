@@ -1,0 +1,15 @@
+{
+  "name": "sunny-greenhouse",
+  "version": "0.1.0",
+  "description": "A light theme: a sunny glass greenhouse full of plants, 16-bit style. Clouds drift past the panes, vines sway, butterflies flutter, a cat naps in the sun, and a letter board shows a new line of encouragement every few seconds.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "capybara-onsen",
+  "version": "0.1.0",
+  "description": "Capybaras soak in a steaming hot spring on a snowy evening, 16-bit style: one balances a yuzu on its head, one wears a towel, a baby paddles in front, yuzu bob on the water, lanterns glow, and snow falls.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

@@ -1,6 +1,6 @@
 # Claude Code themes from ClaudeFolio
 
-Sixty-eight themes for the Claude Code desktop app. Sixty-two paint the app dark and play a moving scene behind your conversation. OLED Black is true black with nothing moving, made for OLED screens. Five are light: Morning Light, a sunlit room that moves, Sakura Day, a spring garden in bloom, Cat Café Latte, a cat café by day, Sky Islands, floating islands in a bright sky, and Clean Slate, a calm theme where nothing moves. They are built to stay light, so the app's CPU use stays close to idle. Designed by ClaudeFolio together with Claude.
+Seventy themes for the Claude Code desktop app. Sixty-three paint the app dark and play a moving scene behind your conversation. OLED Black is true black with nothing moving, made for OLED screens. Six are light: Morning Light, a sunlit room that moves, Sakura Day, a spring garden in bloom, Cat Café Latte, a cat café by day, Sky Islands, floating islands in a bright sky, Sunny Greenhouse, a glass house full of plants, and Clean Slate, a calm theme where nothing moves. They are built to stay light, so the app's CPU use stays close to idle. Designed by ClaudeFolio together with Claude.
 
 | | |
 |---|---|
@@ -33,6 +33,7 @@ Sixty-eight themes for the Claude Code desktop app. Sixty-two paint the app dark
 | ![Snowy Bookshop](previews/snowy-bookshop.gif)<br>**Snowy Bookshop**: a cozy bookshop on a snowy night with a sleeping cat and a wood stove | ![After School](previews/after-school.gif)<br>**After School**: an anime classroom at sunset with petals blowing in |
 | ![Midnight Ramen](previews/midnight-ramen.gif)<br>**Midnight Ramen**: a ramen stall on a rainy night, steam rising and neon on the wet road | ![NYC Skyline](previews/nyc-skyline.gif)<br>**NYC Skyline**: the New York skyline at dusk across the harbor, with the Statue of Liberty and a ferry |
 | ![Earthrise](previews/earthrise.gif)<br>**Earthrise**: an astronaut on the moon watching the Earth turn its clouds | ![Vaporwave Desktop](previews/vaporwave-desktop.gif)<br>**Vaporwave Desktop**: a 90s desktop of busy windows over a neon grid and a striped sun |
+| ![Capybara Hot Spring](previews/capybara-onsen.gif)<br>**Capybara Hot Spring**: capybaras soaking in a steaming pool in the snow, yuzu and all | ![Sunny Greenhouse](previews/sunny-greenhouse.gif)<br>**Sunny Greenhouse**: a light theme, a plant-filled glass house with a letter board of encouragement |
 | ![Summer Dusk](previews/summer-dusk.gif)<br>**Summer Dusk**: an anime-style evening sky, power lines and a little train | ![Good Vibes](previews/good-vibes.gif)<br>**Good Vibes**: a new line of encouragement every hour, on your clock |
 | ![Ink Wave](previews/ink-wave.gif)<br>**Ink Wave**: woodblock-print waves rolling past a red sun | ![Fireside](previews/fireside.gif)<br>**Fireside**: a crackling hearth, snow at the window, and a sleeping cat |
 | ![Rooftop Santa](previews/rooftop-santa.gif)<br>**Rooftop Santa**: Santa waving from a snowy rooftop beside the chimney | ![Sleigh Ride](previews/sleigh-ride.gif)<br>**Sleigh Ride**: reindeer pull the sleigh across the moon, the lead one's red nose glowing |
@@ -49,7 +50,7 @@ In Claude Code, run:
 /plugin install digital-rain --marketplace claudefoliothemes/claude-code-themes
 ```
 
-Swap `digital-rain` for any theme: `sky-clock`, `good-vibes`, `braille-stars`, `neon-horizon`, `firefly-night`, `amber-terminal`, `night-sakura`, `holiday-lights`, `rooftop-santa`, `sleigh-ride`, `cyber-city`, `neon-coast`, `autumn-maple`, `summer-dusk`, `lofi-rain`, `lantern-alley`, `tokyo-crossing`, `pastel-nebula`, `ink-wave`, `fireside`, `pixel-camp`, `pixel-den`, `pixel-arcade`, `pixel-shrine`, `pixel-village`, `pixel-pets`, `slime-meadow`, `pixel-cafe`, `pixel-cosmos`, `christmas-eve`, `summit-sunrise`, `window-clock`, `low-orbit`, `starlit-cabin`, `penguin-cove`, `beach-bungalow`, `neon-district`, `snow-globe`, `harvest-home`, `vibe-board`, `nineties-room`, `graphite`, `night-train`, `machine-rising`, `inevitable`, `level-up`, `outrun-drive`, `snow-day`, `nineties-amp`, `doxie-park`, `cat-cafe-mocha`, `cat-cafe-latte`, `tokyo-night`, `fish-tank`, `midnight-fireworks`, `northern-lights`, `sky-islands`, `snowy-bookshop`, `after-school`, `midnight-ramen`, `nyc-skyline`, `earthrise`, `vaporwave-desktop`, `morning-light`, `sakura-day`, `oled-black`, or `clean-slate`. Answer `y` to add the marketplace, then pick the user scope so the theme follows you into every session.
+Swap `digital-rain` for any theme: `sky-clock`, `good-vibes`, `braille-stars`, `neon-horizon`, `firefly-night`, `amber-terminal`, `night-sakura`, `holiday-lights`, `rooftop-santa`, `sleigh-ride`, `cyber-city`, `neon-coast`, `autumn-maple`, `summer-dusk`, `lofi-rain`, `lantern-alley`, `tokyo-crossing`, `pastel-nebula`, `ink-wave`, `fireside`, `pixel-camp`, `pixel-den`, `pixel-arcade`, `pixel-shrine`, `pixel-village`, `pixel-pets`, `slime-meadow`, `pixel-cafe`, `pixel-cosmos`, `christmas-eve`, `summit-sunrise`, `window-clock`, `low-orbit`, `starlit-cabin`, `penguin-cove`, `beach-bungalow`, `neon-district`, `snow-globe`, `harvest-home`, `vibe-board`, `nineties-room`, `graphite`, `night-train`, `machine-rising`, `inevitable`, `level-up`, `outrun-drive`, `snow-day`, `nineties-amp`, `doxie-park`, `cat-cafe-mocha`, `cat-cafe-latte`, `tokyo-night`, `fish-tank`, `midnight-fireworks`, `northern-lights`, `sky-islands`, `snowy-bookshop`, `after-school`, `midnight-ramen`, `nyc-skyline`, `earthrise`, `vaporwave-desktop`, `capybara-onsen`, `sunny-greenhouse`, `morning-light`, `sakura-day`, `oled-black`, or `clean-slate`. Answer `y` to add the marketplace, then pick the user scope so the theme follows you into every session.
 
 Run one theme at a time. Every theme sets the whole look, so whichever loads last wins. To switch, turn one off and another on:
 
@@ -65,7 +66,7 @@ claude plugin enable neon-horizon@claudefolio-themes
 
 - The Claude desktop app (Code tab) or the Claude mobile app. The terminal keeps its own look.
 - Claude Code 2.1.324 or later.
-- Dark mode for every theme except Morning Light, Sakura Day, Cat Café Latte, Sky Islands, and Clean Slate, which need light mode.
+- Dark mode for every theme except Morning Light, Sakura Day, Cat Café Latte, Sky Islands, Sunny Greenhouse, and Clean Slate, which need light mode.
 - **Windows:** turn on Settings > Personalization > Colors > **Transparency effects**. With it off, the app makes its glass fully opaque and hides the scene, so you see the colors but no backdrop.
 - **macOS:** turn off System Settings > Accessibility > Display > **Reduce transparency**, for the same reason.
 
@@ -117,6 +118,8 @@ Measured in headless Chrome at 1920x1080, averaged over 12 seconds. An empty pag
 | NYC Skyline | 0.28 |
 | Earthrise | 0.26 |
 | Vaporwave Desktop | 0.23 |
+| Capybara Hot Spring | 0.2 |
+| Sunny Greenhouse | 0.19 |
 | Summer Dusk | 0.23 |
 | Summit Sunrise | 0.23 |
 | Beach Bungalow | 0.23 |

@@ -591,6 +591,16 @@ export const THEMES = [
     anchors: { 'surface-0': '#1a0e3c', 'surface-1': '#201244', 'surface-2': '#26174c', 'surface-3': '#2c1c54', 'text-primary': '#fbf0ff', 'text-secondary': '#e0d0ec', 'text-muted': '#aa9abc' },
   },
   {
+    name: 'capybara-onsen',
+    label: 'Capybara Hot Spring',
+    description: 'Capybaras soak in a steaming hot spring on a snowy evening, 16-bit style: one balances a yuzu on its head, one wears a towel, a baby paddles in front, yuzu bob on the water, lanterns glow, and snow falls.',
+    alt: 'Pixel-art capybaras sitting chin-deep in a turquoise hot spring pool in the snow, one with a yuzu on its head and one with a towel, with a stone lantern, paper lanterns, and a bamboo fence',
+    tint: '#141a36',
+    opacity: 0.5,
+    roles: { accent: '#ffae2a', danger: '#ff5a5a', success: '#62d0c0', warning: '#ffd24a', pro: '#b8a6ff' },
+    anchors: { 'surface-0': '#141a36', 'surface-1': '#191f3e', 'surface-2': '#1e2546', 'surface-3': '#232a4e', 'text-primary': '#f4f6fd', 'text-secondary': '#d2d8ec', 'text-muted': '#9aa2c0' },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',
@@ -695,6 +705,18 @@ export const THEMES = [
     opacity: 0.6,
     roles: { accent: '#2a78c8', danger: '#c53030', success: '#2f855a', warning: '#b7791f', pro: '#6b46c1' },
     anchors: { 'surface-0': '#e8f0f8', 'surface-1': '#f2f7fc', 'surface-2': '#f9fbfe', 'text-primary': '#1c2836', 'text-secondary': '#3c4a5c', 'text-muted': '#56657a' },
+  },
+  {
+    // A light theme with a moving scene: needs the app in light mode.
+    name: 'sunny-greenhouse',
+    label: 'Sunny Greenhouse',
+    mode: 'light',
+    description: 'A light theme: a sunny glass greenhouse full of plants, 16-bit style. Clouds drift past the panes, vines sway, butterflies flutter, a cat naps in the sun, and a letter board shows a new line of encouragement every few seconds.',
+    alt: 'Pixel-art greenhouse in daylight with shelves of potted plants, hanging vines, a potting bench with a letter board that reads you are doing great, and a cat asleep on a cushion',
+    tint: '#f4f8f2',
+    opacity: 0.6,
+    roles: { accent: '#2f8a4a', danger: '#c53030', success: '#2f855a', warning: '#b7791f', pro: '#6b46c1' },
+    anchors: { 'surface-0': '#eaf1e8', 'surface-1': '#f4f8f2', 'surface-2': '#fafcf9', 'text-primary': '#1e2a22', 'text-secondary': '#3e4c42', 'text-muted': '#58675c' },
   },
   {
     // A light theme with a moving scene: needs the app in light mode.

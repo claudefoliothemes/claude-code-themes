@@ -519,6 +519,22 @@
       }
     },
     {
+      "name": "capybara-onsen",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/capybara-onsen-0.1.0.zip",
+        "sha256": "477186793052edd7ea866b60f7d508482471f685a805adc3483ff3f27f1110f0"
+      }
+    },
+    {
+      "name": "sunny-greenhouse",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/sunny-greenhouse-0.1.0.zip",
+        "sha256": "452c44a87b503c4f32728c6cd0d6f0555f9957272c59f7d859e751d86f58c4bb"
+      }
+    },
+    {
       "name": "morning-light",
       "source": {
         "source": "archive",
