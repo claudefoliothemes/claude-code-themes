@@ -1,0 +1,15 @@
+{
+  "name": "event-horizon",
+  "version": "0.1.0",
+  "description": "A man in a dark suit walks a stone road that rises from the Earth and curves through the stars to a black hole, 16-bit style. He walks without arriving while the fiery disk churns and stars sparkle.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

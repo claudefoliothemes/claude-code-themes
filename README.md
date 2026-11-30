@@ -1,6 +1,6 @@
 # Claude Code themes from ClaudeFolio
 
-Seventy-three themes for the Claude Code desktop app. Sixty-five paint the app dark and play a moving scene behind your conversation. OLED Black is true black with nothing moving, made for OLED screens. Seven are light: Morning Light, a sunlit room that moves, Sakura Day, a spring garden in bloom, Cat Café Latte, a cat café by day, Sky Islands, floating islands in a bright sky, Sunny Greenhouse, a glass house full of plants, Summer Road, an anime seaside in July, and Clean Slate, a calm theme where nothing moves. They are built to stay light, so the app's CPU use stays close to idle. Designed by ClaudeFolio together with Claude.
+Seventy-six themes for the Claude Code desktop app. Sixty-eight paint the app dark and play a moving scene behind your conversation. OLED Black is true black with nothing moving, made for OLED screens. Seven are light: Morning Light, a sunlit room that moves, Sakura Day, a spring garden in bloom, Cat Café Latte, a cat café by day, Sky Islands, floating islands in a bright sky, Sunny Greenhouse, a glass house full of plants, Summer Road, an anime seaside in July, and Clean Slate, a calm theme where nothing moves. They are built to stay light, so the app's CPU use stays close to idle. Designed by ClaudeFolio together with Claude.
 
 | | |
 |---|---|
@@ -35,7 +35,8 @@ Seventy-three themes for the Claude Code desktop app. Sixty-five paint the app d
 | ![Earthrise](previews/earthrise.gif)<br>**Earthrise**: an astronaut on the moon watching the Earth turn its clouds | ![Vaporwave Desktop](previews/vaporwave-desktop.gif)<br>**Vaporwave Desktop**: a 90s desktop of busy windows over a neon grid and a striped sun |
 | ![Capybara Hot Spring](previews/capybara-onsen.gif)<br>**Capybara Hot Spring**: capybaras soaking in a steaming pool in the snow, yuzu and all | ![Sunny Greenhouse](previews/sunny-greenhouse.gif)<br>**Sunny Greenhouse**: a light theme, a plant-filled glass house with a letter board of encouragement |
 | ![Starship Cabin](previews/starship-cabin.gif)<br>**Starship Cabin**: a cozy spaceship cabin with a window onto a ringed planet | ![Summer Road](previews/summer-road.gif)<br>**Summer Road**: a light theme, an anime seaside road under towering summer clouds |
-| ![Grand Aquarium](previews/grand-aquarium.gif)<br>**Grand Aquarium**: a whale shark and a manta ray gliding past visitors in silhouette | |
+| ![Grand Aquarium](previews/grand-aquarium.gif)<br>**Grand Aquarium**: a whale shark and a manta ray gliding past visitors in silhouette | ![Event Horizon](previews/event-horizon.gif)<br>**Event Horizon**: a man in a suit walking a stone road from Earth to a black hole |
+| ![Galaxy Rise](previews/galaxy-rise.gif)<br>**Galaxy Rise**: a spiral galaxy and a moon over a red planet at sunrise | ![Blockade Run](previews/blockade-run.gif)<br>**Blockade Run**: a saucer freighter fleeing a giant wedge warship, bolts flying |
 | ![Summer Dusk](previews/summer-dusk.gif)<br>**Summer Dusk**: an anime-style evening sky, power lines and a little train | ![Good Vibes](previews/good-vibes.gif)<br>**Good Vibes**: a new line of encouragement every hour, on your clock |
 | ![Ink Wave](previews/ink-wave.gif)<br>**Ink Wave**: woodblock-print waves rolling past a red sun | ![Fireside](previews/fireside.gif)<br>**Fireside**: a crackling hearth, snow at the window, and a sleeping cat |
 | ![Rooftop Santa](previews/rooftop-santa.gif)<br>**Rooftop Santa**: Santa waving from a snowy rooftop beside the chimney | ![Sleigh Ride](previews/sleigh-ride.gif)<br>**Sleigh Ride**: reindeer pull the sleigh across the moon, the lead one's red nose glowing |
@@ -52,7 +53,7 @@ In Claude Code, run:
 /plugin install digital-rain --marketplace claudefoliothemes/claude-code-themes
 ```
 
-Swap `digital-rain` for any theme: `sky-clock`, `good-vibes`, `braille-stars`, `neon-horizon`, `firefly-night`, `amber-terminal`, `night-sakura`, `holiday-lights`, `rooftop-santa`, `sleigh-ride`, `cyber-city`, `neon-coast`, `autumn-maple`, `summer-dusk`, `lofi-rain`, `lantern-alley`, `tokyo-crossing`, `pastel-nebula`, `ink-wave`, `fireside`, `pixel-camp`, `pixel-den`, `pixel-arcade`, `pixel-shrine`, `pixel-village`, `pixel-pets`, `slime-meadow`, `pixel-cafe`, `pixel-cosmos`, `christmas-eve`, `summit-sunrise`, `window-clock`, `low-orbit`, `starlit-cabin`, `penguin-cove`, `beach-bungalow`, `neon-district`, `snow-globe`, `harvest-home`, `vibe-board`, `nineties-room`, `graphite`, `night-train`, `machine-rising`, `inevitable`, `level-up`, `outrun-drive`, `snow-day`, `nineties-amp`, `doxie-park`, `cat-cafe-mocha`, `cat-cafe-latte`, `tokyo-night`, `fish-tank`, `midnight-fireworks`, `northern-lights`, `sky-islands`, `snowy-bookshop`, `after-school`, `midnight-ramen`, `nyc-skyline`, `earthrise`, `vaporwave-desktop`, `capybara-onsen`, `sunny-greenhouse`, `starship-cabin`, `summer-road`, `grand-aquarium`, `morning-light`, `sakura-day`, `oled-black`, or `clean-slate`. Answer `y` to add the marketplace, then pick the user scope so the theme follows you into every session.
+Swap `digital-rain` for any theme: `sky-clock`, `good-vibes`, `braille-stars`, `neon-horizon`, `firefly-night`, `amber-terminal`, `night-sakura`, `holiday-lights`, `rooftop-santa`, `sleigh-ride`, `cyber-city`, `neon-coast`, `autumn-maple`, `summer-dusk`, `lofi-rain`, `lantern-alley`, `tokyo-crossing`, `pastel-nebula`, `ink-wave`, `fireside`, `pixel-camp`, `pixel-den`, `pixel-arcade`, `pixel-shrine`, `pixel-village`, `pixel-pets`, `slime-meadow`, `pixel-cafe`, `pixel-cosmos`, `christmas-eve`, `summit-sunrise`, `window-clock`, `low-orbit`, `starlit-cabin`, `penguin-cove`, `beach-bungalow`, `neon-district`, `snow-globe`, `harvest-home`, `vibe-board`, `nineties-room`, `graphite`, `night-train`, `machine-rising`, `inevitable`, `level-up`, `outrun-drive`, `snow-day`, `nineties-amp`, `doxie-park`, `cat-cafe-mocha`, `cat-cafe-latte`, `tokyo-night`, `fish-tank`, `midnight-fireworks`, `northern-lights`, `sky-islands`, `snowy-bookshop`, `after-school`, `midnight-ramen`, `nyc-skyline`, `earthrise`, `vaporwave-desktop`, `capybara-onsen`, `sunny-greenhouse`, `starship-cabin`, `summer-road`, `grand-aquarium`, `event-horizon`, `galaxy-rise`, `blockade-run`, `morning-light`, `sakura-day`, `oled-black`, or `clean-slate`. Answer `y` to add the marketplace, then pick the user scope so the theme follows you into every session.
 
 Run one theme at a time. Every theme sets the whole look, so whichever loads last wins. To switch, turn one off and another on:
 
@@ -125,6 +126,9 @@ Measured in headless Chrome at 1920x1080, averaged over 12 seconds. An empty pag
 | Starship Cabin | 0.28 |
 | Summer Road | 0.26 |
 | Grand Aquarium | 0.25 |
+| Event Horizon | 0.22 |
+| Galaxy Rise | 0.16 |
+| Blockade Run | 0.24 |
 | Summer Dusk | 0.23 |
 | Summit Sunrise | 0.23 |
 | Beach Bungalow | 0.23 |

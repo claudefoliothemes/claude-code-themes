@@ -559,6 +559,30 @@
       }
     },
     {
+      "name": "event-horizon",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/event-horizon-0.1.0.zip",
+        "sha256": "82d1abc85b598d916cb637ee8fb333d047380f542dd7a8e0b00418a3ddda0c51"
+      }
+    },
+    {
+      "name": "galaxy-rise",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/galaxy-rise-0.1.0.zip",
+        "sha256": "6ec6dbf6d715660922aa453cc2e03d12a1aeedbe0511593d0e44ea45ecb84a54"
+      }
+    },
+    {
+      "name": "blockade-run",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/blockade-run-0.1.0.zip",
+        "sha256": "f51bfa2566c503bf1e0c0585dc8f8ffff1195827d54060feb3dd09b5be83155b"
+      }
+    },
+    {
       "name": "morning-light",
       "source": {
         "source": "archive",

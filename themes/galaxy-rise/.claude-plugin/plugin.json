@@ -1,0 +1,15 @@
+{
+  "name": "galaxy-rise",
+  "version": "0.1.0",
+  "description": "A spiral galaxy hangs over the curve of a red planet at sunrise, 16-bit style: pink and blue arms wind around a bright core, a moon floats above the horizon, and cloud banks slide along the surface.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

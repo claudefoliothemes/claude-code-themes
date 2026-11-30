@@ -1,0 +1,15 @@
+{
+  "name": "blockade-run",
+  "version": "0.1.0",
+  "description": "A space chase, 16-bit style: a saucer freighter runs past a desert planet while a vast wedge-shaped warship looms behind. Green and red bolts cross, dart fighters weave, a shield flares, and asteroids slide by.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
