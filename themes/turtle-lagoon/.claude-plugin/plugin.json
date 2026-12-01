@@ -1,0 +1,15 @@
+{
+  "name": "turtle-lagoon",
+  "version": "0.1.0",
+  "description": "A sea turtle glides through a sunlit lagoon, 16-bit style: it strokes its long flippers over a coral reef while a second turtle crosses far off, fish school, sea grass sways, and shafts of light ripple down.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

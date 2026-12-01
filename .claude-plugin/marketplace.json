@@ -583,6 +583,22 @@
       }
     },
     {
+      "name": "turtle-lagoon",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/turtle-lagoon-0.1.0.zip",
+        "sha256": "765f7dc512746706a0a4a607e8ecefb3d63d4b25e801dc4b5e6eb7dbae987dec"
+      }
+    },
+    {
+      "name": "helmet-hud",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/helmet-hud-0.1.0.zip",
+        "sha256": "8e95cf3b45ed494c336d0399cf5ed28047612ed5b155867cb1b6123884ad7f30"
+      }
+    },
+    {
       "name": "morning-light",
       "source": {
         "source": "archive",
