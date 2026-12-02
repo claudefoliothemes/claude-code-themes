@@ -1,0 +1,15 @@
+{
+  "name": "seoul-night",
+  "version": "0.1.0",
+  "description": "Seoul at night from across the Han River, 16-bit style: Lotte World Tower with its lantern top, the gold 63 Building, and N Seoul Tower on Namsan changing color. Rainbow jets fall from a bridge, a subway train crosses, and the lights shimmer on the water.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

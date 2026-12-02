@@ -607,6 +607,22 @@
       }
     },
     {
+      "name": "seoul-night",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/seoul-night-0.1.0.zip",
+        "sha256": "482b24eb7c3411a222546e1441e452b79698564aa43d14162c3cffa05e3663c1"
+      }
+    },
+    {
+      "name": "hanok-village",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/hanok-village-0.1.0.zip",
+        "sha256": "ffd6877be3c32624e79145905e8dd603adbb1339e29819a0cd7d55c43a1ec8bd"
+      }
+    },
+    {
       "name": "morning-light",
       "source": {
         "source": "archive",

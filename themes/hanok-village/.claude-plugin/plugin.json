@@ -1,0 +1,15 @@
+{
+  "name": "hanok-village",
+  "version": "0.1.0",
+  "description": "A hanok village on a Seoul hillside at dusk, 16-bit style: tiled roofs with upturned eaves step down the slope, paper windows glow, silk lanterns sway over a stone wall, a ginkgo sheds yellow leaves, and N Seoul Tower lights up far off.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
