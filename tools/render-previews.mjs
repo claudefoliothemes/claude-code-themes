@@ -66,6 +66,7 @@ html,body{width:${W}px;height:${H}px;overflow:hidden;background:${a['surface-0']
 pre{font:14px/1.6 Consolas,monospace;background:${a['surface-1']};border:1px solid ${line};border-radius:10px;padding:14px 16px;color:${a['text-primary']}}
 .k{color:${r.accent}}.s{color:${r.success}}.n{color:${r.pro}}.v{color:${r.warning}}.c{color:${a['text-muted']}}
 .prompt{width:760px;background:${a['surface-1']};border:1px solid ${line};border-radius:14px;padding:16px 18px;color:${a['text-muted']}}
+.band{width:760px;font:13px Consolas,monospace;color:${a['text-primary']};padding:0 4px 10px;white-space:nowrap}.band .m{color:${a['text-muted']}}
 .tag{position:fixed;right:22px;bottom:18px;font-size:13px;color:${a['text-secondary']};background:${glass(0.85)};padding:6px 12px;border-radius:20px;border:1px solid ${line}}
 </style></head><body>
 <div class="scene" style="background:${ground(t)}">${svg}</div>
@@ -83,7 +84,7 @@ pre{font:14px/1.6 Consolas,monospace;background:${a['surface-1']};border:1px sol
   <span class="k">finally</span> { setBusy(<span class="n">false</span>) }  <span class="c">// always re-enable</span>
 }</pre>
     <div>Want me to add a test for the disabled state too?</div>
-  </div><div class="prompt">Type a message...</div></div>
+  </div>${t.monitor ? `<div class="band"><span class="m">CPU</span> <span class="s">▂▃▅▃▂▁▂▃▄▃▂▂▃▅▄▃ 36%</span><span class="m"> · 4.9 GHz</span> &nbsp; <span class="m">MEM</span> <span class="s">74%</span><span class="m"> · 22.9 of 31.1 GB</span> &nbsp; <span class="m">GPU</span> <span class="s">5% · 50°C</span><span class="m"> · 3.6 of 11.9 GB</span></div>` : ''}<div class="prompt">Type a message...</div></div>
 </div>
 <div class="tag">${t.label}</div>
 </body></html>`

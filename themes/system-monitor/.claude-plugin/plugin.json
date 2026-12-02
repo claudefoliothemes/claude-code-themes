@@ -1,0 +1,16 @@
+{
+  "name": "system-monitor",
+  "version": "0.1.0",
+  "description": "Live readings from your own computer in a row above the message box: CPU load and clock speed, memory, and graphics card load and temperature where your system reports them. Behind it, a circuit board with pulses running along its traces and a fan turning.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ],
+  "types": "./types/index.d.ts"
+}

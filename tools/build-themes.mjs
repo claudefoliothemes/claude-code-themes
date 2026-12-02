@@ -9,11 +9,12 @@
 // for scene themes) and a test, after checking every palette and scene. <out> defaults to the
 // folder above tools/. A theme gets previews/icons/<name>.png as its listing icon once
 // render-previews has made one. Run /reload-plugins after.
-import { copyFileSync, existsSync, mkdirSync, writeFileSync } from 'node:fs'
+import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 
 import { makeColors } from './shared/make-colors.mjs'
+import { READERS } from './shared/reader-scripts.mjs'
 import { PUBLISHER, THEMES as PUBLIC_THEMES, VERSION } from './themes.config.mjs'
 
 const TOOLS = dirname(fileURLToPath(import.meta.url))
@@ -38,6 +39,15 @@ const CALENDAR_DAYS = 7
 const CALENDAR_MARKS = ['__TZ__', '__SEASON__', ...Array.from({ length: CALENDAR_DAYS }, (_, i) => [`__WEEKDAY${i}__`, `__MONTH${i}__`, `__DAY${i}__`]).flat()]
 
 const modeOf = (t) => t.mode ?? 'dark'
+
+// A monitor theme (config `monitor: true`) also shows live system readings in a row above the
+// message box. Its code and its three reader scripts live in tools/shared; the readers are put
+// into the module as text, since a mod can't read its own files at run time.
+const shared = (name) => readFileSync(join(TOOLS, 'shared', name), 'utf8')
+const MONITOR_TOP = shared('monitor.top.tsx')
+  .replace('__WINDOWS_READER__', () => JSON.stringify(READERS.windows))
+  .replace('__POSIX_READER__', () => JSON.stringify(READERS.posix))
+const MONITOR_HOOKS = shared('monitor.hooks.tsx')
 
 // A plain value as TypeScript source: { key: 'text', list: [1, 2] }.
 const toTs = (v) =>
@@ -85,9 +95,15 @@ export const register: Register = on => {
     return result
   })`
 
-const sceneRegister = (t) => `import type { EngineInterface, Register, ThemeSetArgs } from 'claude-code'
+// A monitor theme starts its reader from the theme's own session.start hook, because a module
+// may hook an event only once.
+const START = '    await applyLook($)\n\n    return next(e)\n  })'
+if (lifecycle.split(START).length !== 2) throw new Error('monitor: the session.start hook moved')
+const monitorLifecycle = lifecycle.replace(START, () => '    await applyLook($)\n    const started = await next(e)\n\n    // Not awaited: the reader runs until the session ends.\n    void watch($)\n\n    return started\n  })')
 
-import { makeColors } from './make-colors.js'
+const sceneRegister = (t) => `${t.monitor ? "import { atom, read, update } from 'claude-code'\n" : ''}import type { EngineInterface, Register, ThemeSetArgs } from 'claude-code'
+
+${t.monitor ? "import type { Reading, Sample } from '../types'\n" : ''}import { makeColors } from './make-colors.js'
 import { SCENE } from './scene.js'
 
 const SCENE_NAME = '${t.name}'
@@ -136,8 +152,8 @@ const withCalendar = (scene: string, now: Date): string => {
   return source.split('__TZ__').join(clean(tz)).split('__SEASON__').join(season)
 }
 ` : ''}
-${lifecycle}
-
+${t.monitor ? MONITOR_TOP + '\n' : ''}${t.monitor ? monitorLifecycle : lifecycle}
+${t.monitor ? MONITOR_HOOKS : ''}
   // Drawn once, as a plain image (cheaper than isInteractive's frame); the scene's own CSS moves it.
   // Never redraw it on a timer: each redraw blanks the backdrop and slows the app.
   on('ui.render', { component: 'Backdrop' }, ($, e, next) => {
@@ -287,7 +303,7 @@ for (const t of THEMES) {
   mkdirSync(join(dir, '.claude-plugin'), { recursive: true })
   mkdirSync(join(dir, 'hooks'), { recursive: true })
   mkdirSync(join(dir, 'tests'), { recursive: true })
-  writeFileSync(join(dir, '.claude-plugin', 'plugin.json'), JSON.stringify({ name: t.name, version: t.version ?? VERSION, description: t.description, ...PUBLISHER }, null, 2) + '\n')
+  writeFileSync(join(dir, '.claude-plugin', 'plugin.json'), JSON.stringify({ name: t.name, version: t.version ?? VERSION, description: t.description, ...PUBLISHER, ...(t.monitor ? { types: './types/index.d.ts' } : {}) }, null, 2) + '\n')
   writeFileSync(join(dir, 'hooks', 'hooks.json'), '{ "modules": ["./register.tsx"] }\n')
   writeFileSync(join(dir, 'hooks', 'register.tsx'), t.ground ? stillRegister(t) : sceneRegister(t))
   if (!t.ground) {
@@ -298,6 +314,11 @@ for (const t of THEMES) {
   copyFileSync(join(TOOLS, 'shared', 'make-colors.d.ts'), join(dir, 'hooks', 'make-colors.d.ts'))
   writeFileSync(join(dir, 'tests', t.ground ? 'theme.test.tsx' : 'backdrop.test.tsx'), t.ground ? stillTest(t) : sceneTest(t))
   if (t.clock) writeFileSync(join(dir, 'tests', 'clock.test.tsx'), clockTest(t))
+  if (t.monitor) {
+    mkdirSync(join(dir, 'types'), { recursive: true })
+    copyFileSync(join(TOOLS, 'shared', 'monitor.types.d.ts'), join(dir, 'types', 'index.d.ts'))
+    copyFileSync(join(TOOLS, 'shared', 'monitor.test.tsx'), join(dir, 'tests', 'monitor.test.tsx'))
+  }
   if (t.calendar) writeFileSync(join(dir, 'tests', 'calendar.test.tsx'), calendarTest(t))
   const icon = join(TOOLS, '..', 'previews', 'icons', `${t.name}.png`)
   if (existsSync(icon)) copyFileSync(icon, join(dir, '.claude-plugin', 'icon.png'))

@@ -36,6 +36,10 @@ const filesOf = (dir) => {
     }
   }
   for (const top of ['.claude-plugin', 'hooks']) walk(join(dir, top))
+  // A theme that keeps state (System Monitor's readings) ships its own type contract, which its
+  // manifest names. That folder is the theme's, not the engine's generated one skipped above.
+  const contract = join(dir, 'types')
+  if (existsSync(contract)) for (const name of readdirSync(contract).sort()) out.push(`types/${name}`)
   return out
 }
 

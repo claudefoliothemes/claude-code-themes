@@ -1,6 +1,6 @@
 # Claude Code themes from ClaudeFolio
 
-Seventy-eight themes for the Claude Code desktop app. Seventy paint the app dark and play a moving scene behind your conversation. OLED Black is true black with nothing moving, made for OLED screens. Seven are light: Morning Light, a sunlit room that moves, Sakura Day, a spring garden in bloom, Cat Café Latte, a cat café by day, Sky Islands, floating islands in a bright sky, Sunny Greenhouse, a glass house full of plants, Summer Road, an anime seaside in July, and Clean Slate, a calm theme where nothing moves. They are built to stay light, so the app's CPU use stays close to idle. Designed by ClaudeFolio together with Claude.
+Seventy-nine themes for the Claude Code desktop app. Seventy-one paint the app dark and play a moving scene behind your conversation. OLED Black is true black with nothing moving, made for OLED screens. Seven are light: Morning Light, a sunlit room that moves, Sakura Day, a spring garden in bloom, Cat Café Latte, a cat café by day, Sky Islands, floating islands in a bright sky, Sunny Greenhouse, a glass house full of plants, Summer Road, an anime seaside in July, and Clean Slate, a calm theme where nothing moves. They are built to stay light, so the app's CPU use stays close to idle. Designed by ClaudeFolio together with Claude.
 
 | | |
 |---|---|
@@ -38,6 +38,7 @@ Seventy-eight themes for the Claude Code desktop app. Seventy paint the app dark
 | ![Grand Aquarium](previews/grand-aquarium.gif)<br>**Grand Aquarium**: a whale shark and a manta ray gliding past visitors in silhouette | ![Event Horizon](previews/event-horizon.gif)<br>**Event Horizon**: a man in a suit walking a stone road from Earth to a black hole |
 | ![Galaxy Rise](previews/galaxy-rise.gif)<br>**Galaxy Rise**: a spiral galaxy and a moon over a red planet at sunrise | ![Blockade Run](previews/blockade-run.gif)<br>**Blockade Run**: a saucer freighter fleeing a giant wedge warship, bolts flying |
 | ![Turtle Lagoon](previews/turtle-lagoon.gif)<br>**Turtle Lagoon**: a sea turtle gliding over a coral reef in a sunlit lagoon | ![Helmet HUD](previews/helmet-hud.gif)<br>**Helmet HUD**: a heads-up display with turning rings, a radar sweep, and a target lock |
+| ![System Monitor](previews/system-monitor.gif)<br>**System Monitor**: live CPU, memory, and graphics readings above the message box, over a circuit board | |
 | ![Summer Dusk](previews/summer-dusk.gif)<br>**Summer Dusk**: an anime-style evening sky, power lines and a little train | ![Good Vibes](previews/good-vibes.gif)<br>**Good Vibes**: a new line of encouragement every hour, on your clock |
 | ![Ink Wave](previews/ink-wave.gif)<br>**Ink Wave**: woodblock-print waves rolling past a red sun | ![Fireside](previews/fireside.gif)<br>**Fireside**: a crackling hearth, snow at the window, and a sleeping cat |
 | ![Rooftop Santa](previews/rooftop-santa.gif)<br>**Rooftop Santa**: Santa waving from a snowy rooftop beside the chimney | ![Sleigh Ride](previews/sleigh-ride.gif)<br>**Sleigh Ride**: reindeer pull the sleigh across the moon, the lead one's red nose glowing |
@@ -54,7 +55,7 @@ In Claude Code, run:
 /plugin install digital-rain --marketplace claudefoliothemes/claude-code-themes
 ```
 
-Swap `digital-rain` for any theme: `sky-clock`, `good-vibes`, `braille-stars`, `neon-horizon`, `firefly-night`, `amber-terminal`, `night-sakura`, `holiday-lights`, `rooftop-santa`, `sleigh-ride`, `cyber-city`, `neon-coast`, `autumn-maple`, `summer-dusk`, `lofi-rain`, `lantern-alley`, `tokyo-crossing`, `pastel-nebula`, `ink-wave`, `fireside`, `pixel-camp`, `pixel-den`, `pixel-arcade`, `pixel-shrine`, `pixel-village`, `pixel-pets`, `slime-meadow`, `pixel-cafe`, `pixel-cosmos`, `christmas-eve`, `summit-sunrise`, `window-clock`, `low-orbit`, `starlit-cabin`, `penguin-cove`, `beach-bungalow`, `neon-district`, `snow-globe`, `harvest-home`, `vibe-board`, `nineties-room`, `graphite`, `night-train`, `machine-rising`, `inevitable`, `level-up`, `outrun-drive`, `snow-day`, `nineties-amp`, `doxie-park`, `cat-cafe-mocha`, `cat-cafe-latte`, `tokyo-night`, `fish-tank`, `midnight-fireworks`, `northern-lights`, `sky-islands`, `snowy-bookshop`, `after-school`, `midnight-ramen`, `nyc-skyline`, `earthrise`, `vaporwave-desktop`, `capybara-onsen`, `sunny-greenhouse`, `starship-cabin`, `summer-road`, `grand-aquarium`, `event-horizon`, `galaxy-rise`, `blockade-run`, `turtle-lagoon`, `helmet-hud`, `morning-light`, `sakura-day`, `oled-black`, or `clean-slate`. Answer `y` to add the marketplace, then pick the user scope so the theme follows you into every session.
+Swap `digital-rain` for any theme: `sky-clock`, `good-vibes`, `braille-stars`, `neon-horizon`, `firefly-night`, `amber-terminal`, `night-sakura`, `holiday-lights`, `rooftop-santa`, `sleigh-ride`, `cyber-city`, `neon-coast`, `autumn-maple`, `summer-dusk`, `lofi-rain`, `lantern-alley`, `tokyo-crossing`, `pastel-nebula`, `ink-wave`, `fireside`, `pixel-camp`, `pixel-den`, `pixel-arcade`, `pixel-shrine`, `pixel-village`, `pixel-pets`, `slime-meadow`, `pixel-cafe`, `pixel-cosmos`, `christmas-eve`, `summit-sunrise`, `window-clock`, `low-orbit`, `starlit-cabin`, `penguin-cove`, `beach-bungalow`, `neon-district`, `snow-globe`, `harvest-home`, `vibe-board`, `nineties-room`, `graphite`, `night-train`, `machine-rising`, `inevitable`, `level-up`, `outrun-drive`, `snow-day`, `nineties-amp`, `doxie-park`, `cat-cafe-mocha`, `cat-cafe-latte`, `tokyo-night`, `fish-tank`, `midnight-fireworks`, `northern-lights`, `sky-islands`, `snowy-bookshop`, `after-school`, `midnight-ramen`, `nyc-skyline`, `earthrise`, `vaporwave-desktop`, `capybara-onsen`, `sunny-greenhouse`, `starship-cabin`, `summer-road`, `grand-aquarium`, `event-horizon`, `galaxy-rise`, `blockade-run`, `turtle-lagoon`, `helmet-hud`, `system-monitor`, `morning-light`, `sakura-day`, `oled-black`, or `clean-slate`. Answer `y` to add the marketplace, then pick the user scope so the theme follows you into every session.
 
 Run one theme at a time. Every theme sets the whole look, so whichever loads last wins. To switch, turn one off and another on:
 
@@ -65,6 +66,16 @@ claude plugin disable digital-rain@claudefolio-themes
 ```
 claude plugin enable neon-horizon@claudefolio-themes
 ```
+
+## System Monitor runs a small reader
+
+Every other theme here is a picture and a set of colors. System Monitor is the one exception: to show live readings it starts one small background command when a session opens, and stops it when the session ends.
+
+- On Windows the command is a PowerShell loop; on Linux and Mac, a shell loop. The scripts are in [tools/shared](tools/shared) (`system-monitor.ps1`, `system-monitor.linux.sh`, `system-monitor.macos.sh`), and the built theme carries the same text.
+- It only reads: CPU load and clock speed, memory, and a graphics card's load, temperature, and memory. It writes nothing and sends nothing anywhere.
+- It prints one line every 5 seconds. On our Windows test machine it used about 0.004 of a CPU core and 87 MB of memory.
+- A reading your system does not report is left out of the row, never guessed. CPU temperature shows on Linux, and on Windows only while LibreHardwareMonitor or OpenHardwareMonitor is running. Graphics readings need an NVIDIA card, or an AMD card on Linux. Macs show CPU load and memory only.
+- The Mac reader has not been run on a real Mac yet. If the row is missing or wrong there, please open an issue.
 
 ## What you need
 
@@ -132,6 +143,7 @@ Measured in headless Chrome at 1920x1080, averaged over 12 seconds. An empty pag
 | Blockade Run | 0.24 |
 | Turtle Lagoon | 0.21 |
 | Helmet HUD | 0.22 |
+| System Monitor | 0.20 |
 | Summer Dusk | 0.23 |
 | Summit Sunrise | 0.23 |
 | Beach Bungalow | 0.23 |

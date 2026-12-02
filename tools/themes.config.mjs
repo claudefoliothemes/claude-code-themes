@@ -671,6 +671,19 @@ export const THEMES = [
     anchors: { 'surface-0': '#040a12', 'surface-1': '#07101a', 'surface-2': '#0a1622', 'surface-3': '#0d1c2a', 'text-primary': '#e8f8ff', 'text-secondary': '#bcd8e8', 'text-muted': '#84a4b8' },
   },
   {
+    // The one theme that runs something: a small reader that prints CPU, memory and graphics
+    // readings, shown in a row above the message box (see tools/shared/monitor.*).
+    name: 'system-monitor',
+    label: 'System Monitor',
+    description: 'Live readings from your own computer in a row above the message box: CPU load and clock speed, memory, and graphics card load and temperature where your system reports them. Behind it, a circuit board with pulses running along its traces and a fan turning.',
+    alt: 'A dark circuit board with teal copper traces in bundles between a processor, a graphics chip, memory and a cooling fan, with small pulses of light on the traces',
+    monitor: true,
+    tint: '#06141a',
+    opacity: 0.45,
+    roles: { accent: '#6cf5d0', danger: '#ff6b5e', success: '#5fe39a', warning: '#ffc857', pro: '#c8a44e' },
+    anchors: { 'surface-0': '#07151b', 'surface-1': '#0b1c23', 'surface-2': '#0f232b', 'surface-3': '#132a33', 'text-primary': '#ecfaf8', 'text-secondary': '#c2dcda', 'text-muted': '#88a8a8' },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',
