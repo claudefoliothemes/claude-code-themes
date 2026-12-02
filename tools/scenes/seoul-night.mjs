@@ -45,32 +45,59 @@ export default function scene() {
   const NX = 118, hill = (x) => 150 - 58 * Math.exp(-(((x - NX) / 44) ** 2)) - 2 * Math.sin(x / 5)
   for (let x = 40; x < 200; x++) { const top = Math.round(hill(x)); if (top >= HZ) continue; for (let y = top; y < HZ; y++) dot(x, y, y === top ? '#2c4a6a' : hash(x * 3 + y * 7) > 0.8 ? '#1a3450' : '#12263e') }
   for (let i = 0; i < 14; i++) { const x = 70 + Math.floor(rnd() * 96), y = Math.round(hill(x)) + 6 + Math.floor(rnd() * 26); if (y < HZ - 4) px.set(x, y, '#ffd890') }
-  // The tower: a low base, a concrete shaft, the observation pod, and a tall mast.
-  const TY = Math.round(hill(NX))
-  for (let dx = -5; dx <= 5; dx++) for (let y = TY - 3; y <= TY; y++) dot(NX + dx, y, y === TY - 3 ? '#8a94b4' : '#4a567c')
-  for (let y = TY - 30; y < TY - 3; y++) for (let dx = -1; dx <= 1; dx++) dot(NX + dx, y, dx < 0 ? '#c8d0e4' : dx === 0 ? '#a0aac8' : '#6a769c')
-  const POD = [[5, 0], [9, 1], [11, 2], [11, 3], [11, 4], [9, 5], [7, 6], [5, 7]]
-  for (const [w, r] of POD) for (let dx = -Math.floor(w / 2); dx <= Math.floor(w / 2); dx++) dot(NX + dx, TY - 38 + r, r === 2 || r === 3 ? '#fff4c8' : dx < 0 ? '#b4bed8' : '#7c88ac')
-  for (let y = TY - 46; y < TY - 38; y++) for (let dx = -1; dx <= 1; dx++) dot(NX + dx, y, dx < 0 ? '#c8d0e4' : '#8a94b4')
-  for (let y = TY - 70; y < TY - 46; y++) dot(NX, y, Math.floor((y - TY) / 4) % 2 ? '#e8ecf8' : '#d8544e')
-  for (const [yy, w] of [[TY - 52, 2], [TY - 58, 1]]) for (let dx = -w; dx <= w; dx++) dot(NX + dx, yy, '#aab4d0')
-  // The tower's color wash turns from blue to green to pink.
-  const wash = ['#5ab0ff', '#6af0a8', '#ff7ab8'].map((c) => { const g = layer(); for (let y = TY - 30; y < TY - 3; y++) { g.set(NX - 1, y, mix(c, '#ffffff', 0.35)); g.set(NX, y, c); g.set(NX + 1, y, mix(c, '#101e4a', 0.4)) } for (const [w, r] of POD) if (r !== 2 && r !== 3) for (let dx = -Math.floor(w / 2); dx <= Math.floor(w / 2); dx++) g.set(NX + dx, TY - 38 + r, dx < 0 ? mix(c, '#ffffff', 0.25) : mix(c, '#101e4a', 0.3)); return g })
+  // N Seoul Tower: a plaza building, a white concrete shaft that is thicker at the foot, a pod of
+  // stacked decks wider than the shaft, and a red and white lattice mast nearly as tall again.
+  const TY = Math.round(hill(NX)), SHAFT = 28, MAST = 34
+  const POD = [5, 7, 11, 13, 13, 11, 11, 9, 7, 5, 3] // deck widths, bottom to top
+  const shaftHw = (i) => (i < 10 ? 2 : 1)
+  for (let dx = -8; dx <= 8; dx++) for (let y = TY - 4; y <= TY; y++) dot(NX + dx, y, y === TY - 4 ? '#9aa4c4' : (dx + 40) % 3 === 0 && y === TY - 2 ? '#ffe2a8' : '#4a567c')
+  for (let i = 0; i < SHAFT; i++) { const hw = shaftHw(i); for (let dx = -hw; dx <= hw; dx++) dot(NX + dx, TY - 5 - i, dx < 0 ? '#eef1f8' : dx === 0 ? '#c8d0e2' : '#8c96b8') }
+  const PODY = TY - 5 - SHAFT, MASTY = PODY - POD.length, NTOP = MASTY - MAST
+  POD.forEach((w, r) => { const hw = (w - 1) / 2; for (let dx = -hw; dx <= hw; dx++) dot(NX + dx, PODY - r, r === 3 || r === 6 ? '#fff4c8' : r === 4 ? '#22305c' : dx < -hw + 2 ? '#e2e7f2' : dx > hw - 2 ? '#7c88ac' : '#b6c0d8') })
+  for (let i = 0; i < MAST; i++) { const hw = i < 13 ? 1 : 0, red = Math.floor(i / 4) % 2 === 0; for (let dx = -hw; dx <= hw; dx++) dot(NX + dx, MASTY - i, red ? (dx === 0 ? '#f0625a' : '#a83e3c') : dx === 0 ? '#f6f6fb' : '#b4b8cc') }
+  for (const [i, w] of [[13, 2], [21, 1], [28, 1]]) for (let dx = -w; dx <= w; dx++) dot(NX + dx, MASTY - i, '#cdd2e4')
+  // The shaft and the pod's shell are washed in light that turns from blue to green to pink.
+  const wash = ['#5ab0ff', '#6af0a8', '#ff7ab8'].map((c) => { const g = layer(); for (let i = 0; i < SHAFT; i++) { const hw = shaftHw(i); for (let dx = -hw; dx <= hw; dx++) g.set(NX + dx, TY - 5 - i, dx < 0 ? mix(c, '#ffffff', 0.4) : dx === 0 ? c : mix(c, '#101e4a', 0.4)) } POD.forEach((w, r) => { if (r === 3 || r === 4 || r === 6) return; const hw = (w - 1) / 2; for (let dx = -hw; dx <= hw; dx++) g.set(NX + dx, PODY - r, dx < 0 ? mix(c, '#ffffff', 0.3) : mix(c, '#101e4a', 0.25)) }); return g })
 
   // The middle of the city, kept below the hilltop.
   for (let x = 0; x < COLS;) { const w = 10 + Math.floor(rnd() * 10), top = 108 + Math.floor(rnd() * 26); tower(x, w, top, '#1c2a5c', '#2a3c78', '#ffe2a8', 0.22, Math.floor(rnd() * 3)); x += w + 2 }
 
-  // The 63 Building: a tall gold slab whose glass flares out toward the ground.
-  const SB = 38
-  for (let y = 58; y < HZ; y++) { const t = (y - 58) / (HZ - 58), hw = 8 + Math.round(5 * t * t * t); for (let dx = -hw; dx <= hw; dx++) { let c = dx < -hw + 3 ? '#f2d28a' : dx > hw - 3 ? '#8a6a34' : (dx + 40) % 2 ? '#d2a65a' : '#b88c46'; if (y % 3 === 0) c = mix(c, '#5a4424', 0.3); dot(SB + dx, y, c) } }
-  for (let dx = -8; dx <= 8; dx++) { dot(SB + dx, 57, '#fff0c0'); if (Math.abs(dx) < 5) dot(SB + dx, 56, '#c8a058') }
-  for (let y = 62; y < HZ - 4; y += 3) for (let dx = -6; dx <= 6; dx += 2) if (rnd() < 0.16) win(SB + dx, y, '#fff6d8', '#b88c46')
+  // The 63 Building: one broad face of gold mirror glass, a little narrower at the top than at
+  // the foot, with stepped shoulders, a block on the roof, and a darker podium.
+  const SB = 40, STOP = 50
+  for (let y = STOP; y < HZ; y++) {
+    const t = (y - STOP) / (HZ - STOP), hw = 9 + Math.round(4 * t * t) - (y < STOP + 4 ? 3 : 0)
+    for (let dx = -hw; dx <= hw; dx++) {
+      const u = (dx + hw) / (2 * hw)
+      // Mirror glass: a bright edge, a hard streak of reflected light, then the shaded side.
+      let c = u < 0.1 ? '#fff0b8' : u < 0.3 ? '#f4cc6c' : u < 0.42 ? '#fff8d2' : u < 0.68 ? '#dca544' : u < 0.9 ? '#b88432' : '#8a6226'
+      if ((y - STOP) % 3 === 2) c = mix(c, '#6a4a1c', 0.25)
+      if (y >= HZ - 7) c = mix(c, '#241810', 0.6)
+      dot(SB + dx, y, c)
+    }
+  }
+  for (let y = STOP - 3; y < STOP; y++) for (let dx = -3; dx <= 3; dx++) dot(SB + dx, y, dx < 0 ? '#d8a848' : '#96702c')
+  for (let y = STOP + 8; y < HZ - 10; y += 3) for (let dx = -7; dx <= 7; dx += 2) if (rnd() < 0.07) win(SB + dx, y, '#fffbe4', '#dca544')
 
-  // The Jamsil tower: glass tapering to a split lantern top, edged in white light.
-  const LT = 254, half = (y) => 2 + 8 * Math.pow((y - 12) / (HZ - 12), 0.9)
-  for (let y = 12; y < HZ; y++) { const hw = Math.round(half(y)); for (let dx = -hw; dx <= hw; dx++) { if (y < 24 && dx === 0) continue; let c = Math.abs(dx) === hw ? '#e4f2ff' : dx < 0 ? '#7ea8dc' : '#4c78b4'; if (dx === 0 && y < 84) c = y < 40 ? '#f4faff' : '#1a2a54'; if ((y - 12) % 14 === 13) c = mix(c, '#ffffff', 0.45); dot(LT + dx, y, c) } }
-  for (let y = 30; y < HZ - 4; y += 4) for (let dx = -8; dx <= 8; dx += 3) if (Math.abs(dx) < half(y) - 1 && dx !== 0 && rnd() < 0.14) win(LT + dx, y, '#eaf6ff', '#4c78b4')
-  for (let y = 8; y < 12; y++) { dot(LT - 1, y, '#f4faff'); dot(LT + 1, y, '#f4faff') }
+  // Lotte World Tower: a slender glass tower whose sides curve in to a top split into two tips.
+  // A seam of light runs up the middle, ribs of light follow the curve, and the lantern at the
+  // top is latticed and brighter than the rest.
+  const LT = 254, LTOP = 10, BELTS = [0.34, 0.58, 0.8]
+  const half = (y) => 1.4 + 10.5 * Math.pow((y - LTOP) / (HZ - LTOP), 0.8)
+  for (let y = LTOP; y < HZ; y++) {
+    const t = (y - LTOP) / (HZ - LTOP), hw = Math.round(half(y)), rib = Math.round(hw * 0.5), deep = Math.round(Math.min(1, t * 1.3) * 4) / 4
+    for (let dx = -hw; dx <= hw; dx++) {
+      if (t < 0.085 && dx === 0) continue
+      let c = dx < 0 ? mix('#a8ccf4', '#5a88c8', deep) : mix('#6a98d4', '#2e4e88', deep)
+      if (Math.abs(dx) === hw) c = '#eaf4ff'
+      else if (Math.abs(dx) === rib && hw > 3) c = mix(c, '#ffffff', 0.5)
+      if (dx === 0) c = t < 0.5 ? '#f6fbff' : mix('#f6fbff', c, Math.round(Math.min(1, (t - 0.5) * 3) * 3) / 3)
+      if (t < 0.16 && dx !== 0 && (dx + y + 40) % 3 === 0) c = mix(c, '#ffffff', 0.6)
+      if (BELTS.some((b) => Math.abs(t - b) < 0.008)) c = mix(c, '#101e4a', 0.5)
+      dot(LT + dx, y, c)
+    }
+  }
+  for (let y = 36; y < HZ - 4; y += 4) for (let dx = -9; dx <= 9; dx += 3) if (Math.abs(dx) < half(y) - 1 && dx !== 0 && rnd() < 0.1) win(LT + dx, y, '#eaf6ff', '#4c78b4')
 
   // Apartment blocks along the river: plain slabs, close together, full of windows.
   for (let x = 0; x < COLS;) { const w = 9 + Math.floor(rnd() * 7), top = 122 + Math.floor(rnd() * 14); tower(x, w, top, '#10183c', '#1c2858', '#ffe2a8', 0.42, 0); x += w + 2 + (rnd() < 0.2 ? 6 : 0) }
@@ -89,7 +116,7 @@ export default function scene() {
   const train = layer(); train.rect(0, BY - 3, 40, 2, '#4a587e'); for (let x = 1; x < 39; x++) if (x % 5 !== 0) train.set(x, BY - 3, '#fff6d0'); train.set(39, BY - 2, '#ffe890')
 
   // Beacons, soft reflections under the landmarks, and glints that shimmer.
-  const beacon = [0, 1].map((k) => { const g = layer(); if (!k) for (const [x, y] of [[NX, TY - 71], [LT - 1, 7], [LT + 1, 7], [SB, 55]]) { g.set(x, y, '#ff4a5a'); g.set(x, y + 1, '#ff8a8a') } return g })
+  const beacon = [0, 1].map((k) => { const g = layer(); if (!k) for (const [x, y] of [[NX, NTOP - 1], [LT - 1, LTOP - 2], [LT + 1, LTOP - 2], [SB, STOP - 5]]) { g.set(x, y, '#ff4a5a'); g.set(x, y + 1, '#ff8a8a') } return g })
   const glow = [[LT, 10, '#bfe0ff', 44], [SB, 12, '#ffd98a', 40], [NX, 6, '#9ad0ff', 30]]
   const columns = glow.map(([x, hw, c, depth], i) => `<rect x="${(x - hw) * P}" y="${(HZ + 1) * P}" width="${(hw * 2 + 1) * P}" height="${depth * P}" fill="url(#rf${i})"/>`).join('')
   const shimmer = [0, 1].map(() => layer())
@@ -110,7 +137,7 @@ export default function scene() {
     body:
       sky + frames(sparkle, 2.4) + finish() + frames(tw, 3.6) + frames(wash, 9) + frames(beacon, 1.6) +
       `<rect y="${104 * P}" width="${W}" height="${44 * P}" fill="url(#haze)"/>` +
-      `<circle cx="${LT * P}" cy="${22 * P}" r="130" fill="url(#halo)"/><circle cx="${NX * P}" cy="${(TY - 34) * P}" r="80" fill="url(#halo)"/>` +
+      `<circle cx="${LT * P}" cy="${22 * P}" r="130" fill="url(#halo)"/><circle cx="${NX * P}" cy="${(PODY - 5) * P}" r="90" fill="url(#halo)"/>` +
       columns + frames(shimmer, 1.2) + frames(jets, 1.2) +
       `<g style="animation:train 46s steps(230,end) -12s infinite">${train.svg(P)}</g>` +
       `<g style="animation:boat 84s steps(420,end) -40s infinite">${boat.svg(P)}</g>`,

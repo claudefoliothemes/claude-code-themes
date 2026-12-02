@@ -686,6 +686,8 @@ export const THEMES = [
   {
     name: 'seoul-night',
     label: 'Seoul Night',
+    // 0.1.1: the three landmarks redrawn from close references (stacked pod and lattice mast, gold mirror face with shoulders, curved taper with a seam and split tip).
+    version: '0.1.1',
     description: 'Seoul at night from across the Han River, 16-bit style: Lotte World Tower with its lantern top, the gold 63 Building, and N Seoul Tower on Namsan changing color. Rainbow jets fall from a bridge, a subway train crosses, and the lights shimmer on the water.',
     alt: 'Pixel-art Seoul skyline at night with a tall tapered glass tower, a gold slab tower, N Seoul Tower on a wooded hill, apartment blocks, and a bridge with rainbow water jets over a dark river',
     tint: '#0a1230',
