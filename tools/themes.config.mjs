@@ -767,7 +767,9 @@ export const THEMES = [
   {
     name: 'digital-rain-live',
     label: 'Digital Rain Live',
-    description: 'Digital Rain drawn live on your graphics card: two layers of green code with glyphs that change as they fall. Move the pointer over the margins to light the code around it, and press to send a ring through the rain. With quiet sound: a low hum and soft ticks.',
+    // 0.1.1: real glyphs (mirrored katakana, digits, letters) read from a table, three depths, glowing heads.
+    version: '0.1.1',
+    description: 'Digital Rain drawn live on your graphics card: three depths of green code in mirrored katakana and digits, with glowing white heads and glyphs that change as they fall. Move the pointer over the margins to light the code around it, and press to send a ring through the rain. With quiet sound: a low hum and soft ticks.',
     alt: 'Columns of bright green code glyphs falling down a black screen in two layers, with white heads and fading tails',
     shader: true,
     tint: '#030805',

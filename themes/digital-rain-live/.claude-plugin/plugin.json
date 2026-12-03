@@ -1,7 +1,7 @@
 {
   "name": "digital-rain-live",
-  "version": "0.1.0",
-  "description": "Digital Rain drawn live on your graphics card: two layers of green code with glyphs that change as they fall. Move the pointer over the margins to light the code around it, and press to send a ring through the rain. With quiet sound: a low hum and soft ticks.",
+  "version": "0.1.1",
+  "description": "Digital Rain drawn live on your graphics card: three depths of green code in mirrored katakana and digits, with glowing white heads and glyphs that change as they fall. Move the pointer over the margins to light the code around it, and press to send a ring through the rain. With quiet sound: a low hum and soft ticks.",
   "author": {
     "name": "ClaudeFolio",
     "url": "https://claudefolio.com"

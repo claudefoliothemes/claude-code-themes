@@ -19,3 +19,6 @@ export const pointers: { at: { x: number; y: number }; age: number; gone: number
 export const setTime = (t: number) => { time = t }
 export const picture = (fn: (p: { point: { x: number; y: number }; px: number }) => number[]) => fn
 export const shader = (o: { passes: unknown[] }) => o.passes[o.passes.length - 1]
+
+// A table is plain rows here; a row of four reads as x, y, z, w.
+export const table = (rows: number[][]) => ({ at: (i: number) => { const r = rows[Math.max(0, Math.min(rows.length - 1, Math.floor(i)))]!; return { x: r[0]!, y: r[1]!, z: r[2]!, w: r[3]! } }, length: rows.length })
