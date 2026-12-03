@@ -1,0 +1,15 @@
+{
+  "name": "zen-garden",
+  "version": "0.1.0",
+  "description": "A dry garden at night: sand combed in rows that wrap into rings around each stone, under moonlight, with petals drifting across. Move the pointer over the margins to comb a ring of your own. With quiet sound: night wind, a bamboo knock, a drip.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

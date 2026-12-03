@@ -69,7 +69,7 @@ pre{font:14px/1.6 Consolas,monospace;background:${a['surface-1']};border:1px sol
 .band{width:760px;font:13px Consolas,monospace;color:${a['text-primary']};padding:0 4px 10px;white-space:nowrap}.band .m{color:${a['text-muted']}}
 .tag{position:fixed;right:22px;bottom:18px;font-size:13px;color:${a['text-secondary']};background:${glass(0.85)};padding:6px 12px;border-radius:20px;border:1px solid ${line}}
 </style></head><body>
-<div class="scene" style="background:${ground(t)}">${svg}</div>
+<div class="scene" style="background:${ground(t)}">${svg}</div>${t.shader ? '<img id="live" style="position:fixed;inset:0;width:100%;height:100%">' : ''}
 <div class="app">
   <div class="side"><h4>Sessions</h4><div class="on">Add upload spinner</div><div>Fix flaky date test</div><div>Write release notes</div><div>Tidy the settings page</div></div>
   <div class="main"><div class="col">
@@ -138,7 +138,18 @@ try {
     await loaded
     const frames = join(work, t.name)
     mkdirSync(frames, { recursive: true })
+    // A shader theme's preview shows what its shader draws: the shader is run on the CPU into
+    // frames (tools/shader-preview), and each shot lays the matching frame over the Svg.
+    const live = t.shader ? join(work, `${t.name}-live`) : null
+    if (live) {
+      const r = spawnSync(process.execPath, [join(TOOLS, 'shader-preview', 'frames.ts'), t.name, live, String(FPS * seconds + 1), String(FPS)], { encoding: 'utf8' })
+      if (r.status !== 0) throw new Error(`shader frames: ${r.stderr}`)
+    }
     const shoot = async (seconds, file) => {
+      if (live) {
+        const frame = pathToFileURL(join(live, `f${String(Math.min(FPS * (t.preview?.seconds ?? SECONDS), Math.round((seconds - 10.05) * FPS))).padStart(3, '0')}.png`)).href
+        await cdp.send('Runtime.evaluate', { expression: `(async () => { const i = document.getElementById('live'); i.src = ${JSON.stringify(frame)}; await i.decode() })()`, awaitPromise: true })
+      }
       await cdp.send('Runtime.evaluate', {
         expression: `document.getAnimations().forEach(a => { a.pause(); a.currentTime = ${Math.round(seconds * 1000)} }); new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)))`,
         awaitPromise: true,

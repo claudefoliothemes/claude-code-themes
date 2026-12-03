@@ -1,0 +1,15 @@
+{
+  "name": "blob-lamp",
+  "version": "0.1.0",
+  "description": "A retro wax lamp up close: warm blobs rise and sink through violet liquid, lit from below, and melt into each other when they meet. Move the pointer over the margins and it becomes a blob the others run into. With quiet sound: a low hum and slow bloops.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

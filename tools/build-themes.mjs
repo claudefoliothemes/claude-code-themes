@@ -101,7 +101,33 @@ const START = '    await applyLook($)\n\n    return next(e)\n  })'
 if (lifecycle.split(START).length !== 2) throw new Error('monitor: the session.start hook moved')
 const monitorLifecycle = lifecycle.replace(START, () => '    await applyLook($)\n    const started = await next(e)\n\n    // Not awaited: the reader runs until the session ends.\n    void watch($)\n\n    return started\n  })')
 
-const sceneRegister = (t) => `${t.monitor ? "import { atom, read, update } from 'claude-code'\n" : ''}import type { EngineInterface, Register, ThemeSetArgs } from 'claude-code'
+// A theme with sound (config `sound`, the shape of ThemeSound) asks for its look with the sound
+// first. A Claude Code from before theme sound refuses the whole look then, so it asks again
+// without it and stops trying. The idea is from Anthropic's theme-examples plugin.
+const SET = '  const set = await $.theme.set(LOOK)\n'
+if (lifecycle.split(SET).length !== 2) throw new Error('sound: applyLook moved')
+const soundLifecycle = (text) => text.replace(SET, () => `  let set: Awaited<ReturnType<EngineInterface['theme']['set']>> | undefined
+  if (!isSoundRefused) {
+    try {
+      set = await $.theme.set({ ...LOOK, sound: SOUND } as ThemeSetArgs)
+    } catch {
+      isSoundRefused = true
+    }
+  }
+  set ??= await $.theme.set(LOOK)
+`)
+const soundBlock = (t) => `
+// The theme's sound. It is numbers, never a recording: the desktop app makes it from these layers
+// of tones and noise once the person turns theme sound on with the speaker in the title bar.
+// Typed off ThemeSetArgs, so the numbers are checked wherever this Claude Code knows sound.
+type Sound = ThemeSetArgs extends { sound?: infer Known } ? NonNullable<Known> : object
+const SOUND: Sound = ${toTs(t.sound)}
+// Set once a Claude Code from before theme sound has refused it.
+let isSoundRefused = false
+`
+const lifecycleFor = (t) => { const base = t.monitor ? monitorLifecycle : lifecycle; return t.sound ? soundLifecycle(base) : base }
+
+const sceneRegister = (t) => `${t.monitor ? "import { atom, read, update } from 'claude-code'\n" : ''}import type { ${t.shader ? 'ElementConstructor, ' : ''}EngineInterface, Register, ThemeSetArgs } from 'claude-code'
 
 ${t.monitor ? "import type { Reading, Sample } from '../types'\n" : ''}import { makeColors } from './make-colors.js'
 import { SCENE } from './scene.js'
@@ -117,7 +143,7 @@ const LOOK: ThemeSetArgs = {
   colors: theme,
   backdrop: { scene: SCENE_NAME, glass: { blur: 0, tint: '${t.tint}', opacity: ${t.opacity} } },
 }
-${t.clock ? `
+${t.sound ? soundBlock(t) : ''}${t.clock ? `
 // The scene's sky runs one 24-hour cycle, built to start at noon. Start it at the local time of
 // day instead, so dawn, sunset and night match this computer's clock. Each render (session start,
 // a client attaching) reads the clock again; between renders the CSS keeps time by itself.
@@ -152,7 +178,7 @@ const withCalendar = (scene: string, now: Date): string => {
   return source.split('__TZ__').join(clean(tz)).split('__SEASON__').join(season)
 }
 ` : ''}
-${t.monitor ? MONITOR_TOP + '\n' : ''}${t.monitor ? monitorLifecycle : lifecycle}
+${t.monitor ? MONITOR_TOP + '\n' : ''}${lifecycleFor(t)}
 ${t.monitor ? MONITOR_HOOKS : ''}
   // Drawn once, as a plain image (cheaper than isInteractive's frame); the scene's own CSS moves it.
   // Never redraw it on a timer: each redraw blanks the backdrop and slows the app.
@@ -165,8 +191,16 @@ ${t.monitor ? MONITOR_HOOKS : ''}
     }
 
     const { Svg } = $.ui.resolve(e)
+${t.shader ? `    const still = <Svg source={SCENE} alt="${t.alt}" />
+    // A shader (./shader.ts) draws the scene live on the GPU and answers the pointer. A Claude Code
+    // from before shaders gives no Shader, and the Svg is then the whole scene; the app also falls
+    // back to it under Reduce Motion or on a weak GPU, so it is a finished picture by itself.
+    // The engine finds the file by reading this source: the element must be named Shader and the
+    // path written out as a string.
+    const { Shader } = $.ui.resolve(e) as unknown as { Shader?: ElementConstructor<{ module: string }> }
 
-    return <Svg source={${t.clock ? 'atLocalTime()' : 'SCENE'}} alt="${t.alt}" />
+    return Shader === undefined ? still : <Shader module="./shader.ts">{still}</Shader>` : `
+    return <Svg source={${t.clock ? 'atLocalTime()' : 'SCENE'}} alt="${t.alt}" />`}
   })
 }
 `
@@ -314,6 +348,8 @@ for (const t of THEMES) {
   copyFileSync(join(TOOLS, 'shared', 'make-colors.d.ts'), join(dir, 'hooks', 'make-colors.d.ts'))
   writeFileSync(join(dir, 'tests', t.ground ? 'theme.test.tsx' : 'backdrop.test.tsx'), t.ground ? stillTest(t) : sceneTest(t))
   if (t.clock) writeFileSync(join(dir, 'tests', 'clock.test.tsx'), clockTest(t))
+  // A shader theme's GPU scene: tools/shaders/<name>.ts, shipped beside the register module.
+  if (t.shader) copyFileSync(join(TOOLS, 'shaders', `${t.name}.ts`), join(dir, 'hooks', 'shader.ts'))
   if (t.monitor) {
     mkdirSync(join(dir, 'types'), { recursive: true })
     copyFileSync(join(TOOLS, 'shared', 'monitor.types.d.ts'), join(dir, 'types', 'index.d.ts'))

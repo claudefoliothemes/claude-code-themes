@@ -1,0 +1,15 @@
+{
+  "name": "neon-grid",
+  "version": "0.1.0",
+  "description": "A wireframe floor rolling toward you under a striped sun and dark mountains, in pink, violet, and cyan, drawn live on your graphics card. Move the pointer over the margins and the grid dents around it. With quiet sound: a soft pad and slow synth notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

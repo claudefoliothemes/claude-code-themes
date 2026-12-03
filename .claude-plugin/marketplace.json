@@ -623,6 +623,46 @@
       }
     },
     {
+      "name": "digital-rain-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/digital-rain-live-0.1.0.zip",
+        "sha256": "4765cd509f51b9480e2277f29c5b2bcf1a5f8e6bbd4bc2423d4f208724836f3f"
+      }
+    },
+    {
+      "name": "zen-garden",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/zen-garden-0.1.0.zip",
+        "sha256": "6ddbee83ab1118b8bd2bbbf4f3f38a53a55a9c1856e958b51e2f2bccdf64c4b1"
+      }
+    },
+    {
+      "name": "blob-lamp",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/blob-lamp-0.1.0.zip",
+        "sha256": "f16f96c0241274df8ca21028626ccd5f37f7f1cf91dfdb10e992935e6c2e9c28"
+      }
+    },
+    {
+      "name": "snow-night",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/snow-night-0.1.0.zip",
+        "sha256": "5e12b0298945e9a553f963aacd727f639d047777698cad55f1dac48f8491de05"
+      }
+    },
+    {
+      "name": "neon-grid",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/neon-grid-0.1.0.zip",
+        "sha256": "469a22e441792d7fd000d4159da9712259159f998bfc3153317e612f4e49c703"
+      }
+    },
+    {
       "name": "morning-light",
       "source": {
         "source": "archive",

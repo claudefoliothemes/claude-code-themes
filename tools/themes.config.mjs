@@ -706,6 +706,149 @@ export const THEMES = [
     anchors: { 'surface-0': '#1a1430', 'surface-1': '#1f1838', 'surface-2': '#241d40', 'surface-3': '#292248', 'text-primary': '#f8f2fa', 'text-secondary': '#dcd2e4', 'text-muted': '#a69cb8' },
   },
   {
+    // The first two themes that use a GPU shader (tools/shaders/<name>.ts) and theme sound, both
+    // learned from Anthropic's theme-examples plugin. Where a shader does not play, the scene's
+    // own picture is the whole theme.
+    name: 'zen-garden',
+    label: 'Zen Garden',
+    description: 'A dry garden at night: sand combed in rows that wrap into rings around each stone, under moonlight, with petals drifting across. Move the pointer over the margins to comb a ring of your own. With quiet sound: night wind, a bamboo knock, a drip.',
+    alt: 'A Japanese dry garden seen from above at night: blue-gray sand raked in straight lines with rings around dark stones, a warm glow at the left, and pink petals',
+    shader: true,
+    tint: '#0e1322',
+    opacity: 0.45,
+    roles: { accent: '#9cb4e8', danger: '#ff7a7a', success: '#8ad8a8', warning: '#ffcf8a', pro: '#f4bccb' },
+    anchors: { 'surface-0': '#0f1424', 'surface-1': '#141a2c', 'surface-2': '#192034', 'surface-3': '#1e263c', 'text-primary': '#f2f5fc', 'text-secondary': '#cfd6e8', 'text-muted': '#98a2bc' },
+    sound: {
+      ambience: {
+        reverb: 0.35,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.5, filter: { type: 'bandpass', hz: 300, to: 520 }, tremolo: { hz: 0.08, depth: 0.4 } },
+          { wave: 'sine', notes: ['D3', 'A3'], scatter: 0.03, glide: -2, attack: 0.004, release: 0.25, gain: 0.3, filter: { type: 'lowpass', hz: 700 } },
+          { wave: 'sine', notes: ['A5', 'D6', 'E6'], scatter: 0.05, glide: 4, attack: 0.003, release: 0.12, gain: 0.16 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.2, layers: [{ wave: 'pink', attack: 0.01, release: 0.18, gain: 0.28, filter: { type: 'highpass', hz: 1800 } }, { wave: 'sine', notes: ['D4', 'E4', 'G4', 'A4', 'B4'], glide: -2, attack: 0.004, release: 0.14, gain: 0.2 }] },
+        send: { reverb: 0.2, layers: [{ wave: 'sine', notes: ['A3', 'D4'], step: 0.09, glide: -2, attack: 0.004, release: 0.12, gain: 0.34, filter: { type: 'lowpass', hz: 900 } }] },
+        done: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['D3', 'A3'], attack: 0.03, release: 1.6, gain: 0.2 }, { wave: 'sine', notes: ['A5'], attack: 0.004, release: 0.6, gain: 0.08 }] },
+        ask: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['E5', 'A5'], step: 0.16, attack: 0.004, release: 0.35, gain: 0.26 }] },
+        error: { reverb: 0.25, layers: [{ wave: 'sine', notes: ['A2'], glide: -6, attack: 0.008, release: 0.5, gain: 0.32 }] },
+      },
+    },
+  },
+  {
+    name: 'blob-lamp',
+    label: 'Blob Lamp',
+    description: 'A retro wax lamp up close: warm blobs rise and sink through violet liquid, lit from below, and melt into each other when they meet. Move the pointer over the margins and it becomes a blob the others run into. With quiet sound: a low hum and slow bloops.',
+    alt: 'Glowing orange wax blobs floating in dark violet liquid, with yellow wax pooled along the bottom and a rim of wax along the top',
+    shader: true,
+    tint: '#12061f',
+    opacity: 0.5,
+    roles: { accent: '#ff9a42', danger: '#ff5a6a', success: '#7ae0a8', warning: '#ffd070', pro: '#ff6ab8' },
+    anchors: { 'surface-0': '#140822', 'surface-1': '#1a0c2a', 'surface-2': '#201032', 'surface-3': '#26143a', 'text-primary': '#fdf2f8', 'text-secondary': '#e6d0e2', 'text-muted': '#b09ab4' },
+    sound: {
+      ambience: {
+        reverb: 0.25,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.34, filter: { type: 'bandpass', hz: 110, to: 170 }, tremolo: { hz: 0.1, depth: 0.3 } },
+          { wave: 'sine', notes: ['E3', 'G3', 'A3', 'C4'], scatter: 0.07, glide: 7, attack: 0.02, release: 0.26, gain: 0.26, filter: { type: 'lowpass', hz: 800 } },
+          { wave: 'sine', notes: ['C3', 'D3'], scatter: 0.025, glide: -5, attack: 0.03, release: 0.4, gain: 0.2, filter: { type: 'lowpass', hz: 500 } },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.18, layers: [{ wave: 'sine', notes: ['C4', 'D4', 'E4', 'G4', 'A4'], glide: 8, attack: 0.01, release: 0.16, gain: 0.36 }, { wave: 'sine', notes: ['C3', 'D3', 'E3', 'G3', 'A3'], glide: -4, attack: 0.012, release: 0.22, gain: 0.2 }] },
+        send: { reverb: 0.2, layers: [{ wave: 'sine', notes: ['G3', 'C4'], step: 0.1, glide: 6, attack: 0.012, release: 0.16, gain: 0.34 }] },
+        done: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['C3', 'G3'], attack: 0.05, release: 1.2, gain: 0.2, filter: { type: 'lowpass', hz: 1000 } }, { wave: 'sine', notes: ['E4'], glide: 4, attack: 0.01, release: 0.3, gain: 0.12 }] },
+        ask: { reverb: 0.2, layers: [{ wave: 'sine', notes: ['E4', 'A4'], step: 0.14, glide: 8, attack: 0.01, release: 0.14, gain: 0.34 }] },
+        error: { reverb: 0.25, layers: [{ wave: 'sine', notes: ['G2'], glide: -8, attack: 0.01, release: 0.45, gain: 0.32 }] },
+      },
+    },
+  },
+  {
+    name: 'digital-rain-live',
+    label: 'Digital Rain Live',
+    description: 'Digital Rain drawn live on your graphics card: two layers of green code with glyphs that change as they fall. Move the pointer over the margins to light the code around it, and press to send a ring through the rain. With quiet sound: a low hum and soft ticks.',
+    alt: 'Columns of bright green code glyphs falling down a black screen in two layers, with white heads and fading tails',
+    shader: true,
+    tint: '#030805',
+    opacity: 0.5,
+    roles: { accent: '#39e58c', danger: '#ff5f6d', success: '#7be37b', warning: '#e6c84f', pro: '#9b8cff' },
+    anchors: { 'surface-0': '#030805', 'surface-1': '#07100a', 'surface-2': '#0a150d', 'surface-3': '#0d1a10', 'text-primary': '#dcffe4', 'text-secondary': '#a9e6b6', 'text-muted': '#78b886' },
+    sound: {
+      ambience: {
+        reverb: 0.2,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.3, filter: { type: 'bandpass', hz: 140, to: 220 }, tremolo: { hz: 0.07, depth: 0.3 } },
+          { wave: 'pink', drone: true, gain: 0.07, filter: { type: 'bandpass', hz: 5200, to: 6800 }, tremolo: { hz: 0.21, depth: 0.5 } },
+          { wave: 'sine', notes: ['E6', 'G6', 'B6', 'D7'], scatter: 0.3, attack: 0.002, release: 0.05, gain: 0.07 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['E4', 'G4', 'B4', 'D5', 'E5'], glide: -3, attack: 0.004, release: 0.35, gain: 0.3 }, { wave: 'pink', attack: 0.002, release: 0.12, gain: 0.14, filter: { type: 'highpass', hz: 3000 } }] },
+        send: { reverb: 0.15, layers: [{ wave: 'sine', notes: ['B5', 'E6'], step: 0.06, attack: 0.002, release: 0.07, gain: 0.26 }] },
+        done: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['E3', 'B3'], attack: 0.04, release: 1.2, gain: 0.18 }, { wave: 'sine', notes: ['E6'], attack: 0.003, release: 0.3, gain: 0.07 }] },
+        ask: { reverb: 0.2, layers: [{ wave: 'sine', notes: ['G5', 'B5', 'E6'], step: 0.09, attack: 0.003, release: 0.1, gain: 0.26 }] },
+        error: { reverb: 0.2, layers: [{ wave: 'sine', notes: ['E3'], glide: -7, attack: 0.006, release: 0.4, gain: 0.3 }] },
+      },
+    },
+  },
+  {
+    name: 'snow-night',
+    label: 'Snow Night',
+    description: 'Snow falling in three depths over pine hills and a cabin with one lit window, under a moon. Move the pointer over the margins and the flakes swirl away from it like a breath of wind. With quiet sound: winter wind and a far-off bell.',
+    alt: 'A snowy night scene with a full moon, dark pines on blue-white hills, a small cabin with a glowing window, and falling snow',
+    shader: true,
+    tint: '#081022',
+    opacity: 0.45,
+    roles: { accent: '#9cc4ff', danger: '#ff7a7a', success: '#8ae0b4', warning: '#ffcc6a', pro: '#c8b4ff' },
+    anchors: { 'surface-0': '#09122a', 'surface-1': '#0d1832', 'surface-2': '#111e3a', 'surface-3': '#152442', 'text-primary': '#f2f6ff', 'text-secondary': '#cfd9f0', 'text-muted': '#97a4c4' },
+    sound: {
+      ambience: {
+        reverb: 0.4,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.5, filter: { type: 'bandpass', hz: 260, to: 600 }, tremolo: { hz: 0.06, depth: 0.5 } },
+          { wave: 'pink', drone: true, gain: 0.1, filter: { type: 'bandpass', hz: 1800, to: 2600 }, tremolo: { hz: 0.11, depth: 0.5 } },
+          { wave: 'sine', notes: ['E5', 'G5', 'B5', 'D6'], scatter: 0.03, attack: 0.004, release: 1.1, gain: 0.1 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.3, layers: [{ wave: 'pink', attack: 0.03, release: 0.3, gain: 0.26, filter: { type: 'bandpass', hz: 900 } }, { wave: 'sine', notes: ['E5', 'G5', 'A5', 'B5', 'D6'], attack: 0.004, release: 0.5, gain: 0.14 }] },
+        send: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['G5', 'D6'], step: 0.1, attack: 0.004, release: 0.4, gain: 0.2 }] },
+        done: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['G4', 'D5', 'B5'], step: 0.12, attack: 0.004, release: 1.4, gain: 0.16 }] },
+        ask: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['B5', 'E6'], step: 0.18, attack: 0.004, release: 0.7, gain: 0.18 }] },
+        error: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['G3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.3 }] },
+      },
+    },
+  },
+  {
+    name: 'neon-grid',
+    label: 'Neon Grid',
+    description: 'A wireframe floor rolling toward you under a striped sun and dark mountains, in pink, violet, and cyan, drawn live on your graphics card. Move the pointer over the margins and the grid dents around it. With quiet sound: a soft pad and slow synth notes.',
+    alt: 'A retro synthwave scene: a yellow and pink striped sun behind dark mountains with cyan edges, over a glowing cyan and pink grid floor in perspective',
+    shader: true,
+    tint: '#0e0618',
+    opacity: 0.5,
+    roles: { accent: '#ff5fd2', danger: '#ff4f6d', success: '#5ff2c3', warning: '#ffcc4d', pro: '#5fd8ff' },
+    anchors: { 'surface-0': '#0e0618', 'surface-1': '#150a22', 'surface-2': '#1b0e2b', 'surface-3': '#201233', 'text-primary': '#f6e9ff', 'text-secondary': '#d6bdf0', 'text-muted': '#a98cc8' },
+    sound: {
+      ambience: {
+        reverb: 0.4,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.26, filter: { type: 'bandpass', hz: 180, to: 320 }, tremolo: { hz: 0.05, depth: 0.4 } },
+          { wave: 'sine', notes: ['A3', 'E4', 'A4', 'C5', 'E5'], scatter: 0.12, attack: 0.02, release: 0.9, gain: 0.14, filter: { type: 'lowpass', hz: 1800 } },
+          { wave: 'sine', notes: ['A2', 'E3'], scatter: 0.03, attack: 0.2, release: 2.2, gain: 0.16 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.35, layers: [{ wave: 'sine', notes: ['A4', 'C5', 'E5', 'G5', 'A5'], glide: -2, attack: 0.006, release: 0.4, gain: 0.3 }, { wave: 'sine', notes: ['A3', 'C4', 'E4', 'G4', 'A4'], attack: 0.01, release: 0.5, gain: 0.14 }] },
+        send: { reverb: 0.25, layers: [{ wave: 'sine', notes: ['E5', 'A5'], step: 0.08, attack: 0.004, release: 0.16, gain: 0.28 }] },
+        done: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['A3', 'E4', 'A4'], step: 0.1, attack: 0.02, release: 1.3, gain: 0.18 }] },
+        ask: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['C5', 'E5', 'A5'], step: 0.1, attack: 0.005, release: 0.22, gain: 0.26 }] },
+        error: { reverb: 0.25, layers: [{ wave: 'sine', notes: ['A2'], glide: -6, attack: 0.01, release: 0.5, gain: 0.3 }] },
+      },
+    },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',
