@@ -1,0 +1,15 @@
+{
+  "name": "lantern-river",
+  "version": "0.1.0",
+  "description": "Paper lanterns drifting down a dark river on a summer night, as they do at the end of Obon, each with a wavering candle and a long broken reflection, under a moon and past a torii standing in the shallows. Move the pointer over the margins to ripple the water and brighten the lanterns nearby, and press to send a wide ring across the river. With quiet sound: slow water and soft plucked notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "hearth-fire",
+  "version": "0.1.0",
+  "description": "A wide fire burning along the foot of the window against dark brick: tongues of flame lick over charred logs, sparks climb, and the wall warms and dims with the blaze. Move the pointer over the margins to stoke the fire under it, more while pressed. With quiet sound: a low roar and soft crackles.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

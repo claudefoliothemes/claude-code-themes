@@ -663,6 +663,46 @@
       }
     },
     {
+      "name": "hearth-fire",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/hearth-fire-0.1.0.zip",
+        "sha256": "2987ac664d0a387ecb95c77b28c5c9422ccf8caafec2bd0855134972013b6fd2"
+      }
+    },
+    {
+      "name": "tree-lights",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/tree-lights-0.1.0.zip",
+        "sha256": "a1b22fde276385625b397e15dc3a7d6218c94267c1f30a7b2ffdcf098b19f9c7"
+      }
+    },
+    {
+      "name": "deep-space",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/deep-space-0.1.0.zip",
+        "sha256": "ca9ad9b4f9046046dfee346662ec51b9006fe426d8bc6274c7def96b7c4a9629"
+      }
+    },
+    {
+      "name": "crt-plasma",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/crt-plasma-0.1.0.zip",
+        "sha256": "31caeb48a36c26f17069f8d28f9227bc66bdc3ecd7e99a2397ffc94dbb90ef0d"
+      }
+    },
+    {
+      "name": "lantern-river",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/lantern-river-0.1.0.zip",
+        "sha256": "401ac840a02171a4b77a4e66907c572148f30cd38050cc04693b96208420525d"
+      }
+    },
+    {
       "name": "morning-light",
       "source": {
         "source": "archive",

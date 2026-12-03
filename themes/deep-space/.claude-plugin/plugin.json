@@ -1,0 +1,15 @@
+{
+  "name": "deep-space",
+  "version": "0.1.0",
+  "description": "A nebula in violet, rose, and teal drifting behind three depths of twinkling stars, with a ringed planet low at the right. Move the pointer over the margins and the stars bend around it like a lens; press to send a ring of light out through the dust. With quiet sound: a deep drone and far-off pings.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

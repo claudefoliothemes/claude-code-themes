@@ -1,0 +1,15 @@
+{
+  "name": "crt-plasma",
+  "version": "0.1.0",
+  "description": "The plasma from an early nineties demo on a picture tube: chunky dithered pixels flowing from indigo through magenta to amber, with scanlines and a slow bright bar rolling down the glass. Move the pointer over the margins to add a wave source of your own, and press to send a bright ring through the pattern. With quiet sound: tube hum and soft blips.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

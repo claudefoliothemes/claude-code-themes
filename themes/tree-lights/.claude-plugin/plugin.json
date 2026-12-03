@@ -1,0 +1,15 @@
+{
+  "name": "tree-lights",
+  "version": "0.1.0",
+  "description": "A tall Christmas tree at night, strung with red, gold, green, and blue lights that glow and fade each at its own pace, a star at the top, and snow falling past. Move the pointer over the margins to warm the lights near it to gold, and press to send a wave of light through the tree. With quiet sound: soft bells over a hush of wind.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
