@@ -1048,6 +1048,63 @@ export const THEMES = [
     },
   },
   {
+    name: 'northern-lights-live',
+    label: 'Northern Lights Live',
+    description: 'Three curtains of aurora over snowy peaks, a pine forest, and a frozen lake, drawn live on your graphics card: green through their height, pink along the lower edge, and violet where the rays thin out. They sway in slow S-curves, their rays drift along them, and the lake holds the whole sky upside down. Move the pointer over the margins to push the curtains aside and make them flare, and press to send a surge of light through them. With quiet sound: wind over snow and slow glassy tones.',
+    alt: 'Green northern lights with pink lower edges hanging in tall rays over snowy mountains and a dark pine forest, reflected in a frozen lake under a starry sky',
+    shader: true,
+    tint: '#06101c',
+    opacity: 0.4,
+    roles: { accent: '#5fe3a8', danger: '#ff6b81', success: '#7be0c0', warning: '#ffd27a', pro: '#c49bff' },
+    anchors: { 'surface-0': '#081320', 'surface-1': '#0c1929', 'surface-2': '#101f32', 'surface-3': '#14253b', 'text-primary': '#eaf6f4', 'text-secondary': '#c3d9dc', 'text-muted': '#8aa5b0' },
+    sound: {
+      ambience: {
+        reverb: 0.7,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.34, filter: { type: 'bandpass', hz: 220, to: 520 }, tremolo: { hz: 0.05, depth: 0.55 } },
+          { wave: 'sine', notes: ['E3', 'B3', 'E4'], scatter: 0.025, attack: 0.5, release: 3, gain: 0.1 },
+          { wave: 'sine', notes: ['B5', 'E6', 'G6', 'B6'], scatter: 0.03, attack: 0.01, release: 2, gain: 0.06 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['E5', 'G5', 'B5', 'D6'], glide: 1, attack: 0.008, release: 0.8, gain: 0.2 }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['B4', 'E5', 'B5'], step: 0.09, attack: 0.006, release: 0.5, gain: 0.18 }] },
+        done: { reverb: 0.8, layers: [{ wave: 'sine', notes: ['E4', 'B4', 'E5', 'G5'], step: 0.14, attack: 0.02, release: 1.8, gain: 0.15 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['G5', 'B5'], step: 0.2, attack: 0.006, release: 0.9, gain: 0.17 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['E3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.3 }] },
+      },
+    },
+  },
+  {
+    name: 'lofi-rain-live',
+    label: 'Lofi Rain Live',
+    description: 'A rainy night through a window, drawn live on your graphics card: the city beyond is out of focus, every lamp a soft disc of amber, red, teal, or pink, with traffic drifting along the street. Beads of water sit on the glass and larger drops run down it in fits and starts, each bending the lights behind it and leaving a clear trail in the mist. Move the pointer over the margins to wipe the mist from the glass, and press to send a ripple across the pane. With quiet sound: steady rain and soft mellow notes.',
+    alt: 'A dark window at night covered in raindrops and running drops with thin trails, in front of blurred round city lights in amber, red, teal, and pink over a misty glow',
+    shader: true,
+    tint: '#0b0c16',
+    opacity: 0.45,
+    roles: { accent: '#f2a65a', danger: '#ff6b7d', success: '#7fd8c0', warning: '#ffd27a', pro: '#d48bd8' },
+    anchors: { 'surface-0': '#0d0e1a', 'surface-1': '#121320', 'surface-2': '#171827', 'surface-3': '#1c1d2e', 'text-primary': '#f1ecf4', 'text-secondary': '#cfc8d8', 'text-muted': '#9b94aa' },
+    sound: {
+      ambience: {
+        reverb: 0.3,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.4, filter: { type: 'bandpass', hz: 1400, to: 3200 }, tremolo: { hz: 0.11, depth: 0.25 } },
+          { wave: 'pink', drone: true, gain: 0.22, filter: { type: 'bandpass', hz: 300, to: 600 }, tremolo: { hz: 0.06, depth: 0.4 } },
+          { wave: 'sine', notes: ['D4', 'F4', 'A4', 'C5', 'E5'], scatter: 0.05, attack: 0.02, release: 1.3, gain: 0.1, filter: { type: 'lowpass', hz: 1600 } },
+          { wave: 'sine', notes: ['D3', 'A3'], scatter: 0.02, attack: 0.2, release: 2.2, gain: 0.1 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.3, layers: [{ wave: 'pink', attack: 0.002, release: 0.1, gain: 0.2, filter: { type: 'bandpass', hz: 2600 } }, { wave: 'sine', notes: ['A4', 'C5', 'E5', 'F5'], attack: 0.006, release: 0.5, gain: 0.16 }] },
+        send: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['A4', 'D5'], step: 0.09, attack: 0.006, release: 0.4, gain: 0.2 }] },
+        done: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['D4', 'A4', 'C5', 'E5'], step: 0.12, attack: 0.01, release: 1.4, gain: 0.16 }] },
+        ask: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['E5', 'C5', 'E5'], step: 0.14, attack: 0.006, release: 0.6, gain: 0.17 }] },
+        error: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.3 }] },
+      },
+    },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',

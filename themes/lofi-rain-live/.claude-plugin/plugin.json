@@ -1,0 +1,15 @@
+{
+  "name": "lofi-rain-live",
+  "version": "0.1.0",
+  "description": "A rainy night through a window, drawn live on your graphics card: the city beyond is out of focus, every lamp a soft disc of amber, red, teal, or pink, with traffic drifting along the street. Beads of water sit on the glass and larger drops run down it in fits and starts, each bending the lights behind it and leaving a clear trail in the mist. Move the pointer over the margins to wipe the mist from the glass, and press to send a ripple across the pane. With quiet sound: steady rain and soft mellow notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "northern-lights-live",
+  "version": "0.1.0",
+  "description": "Three curtains of aurora over snowy peaks, a pine forest, and a frozen lake, drawn live on your graphics card: green through their height, pink along the lower edge, and violet where the rays thin out. They sway in slow S-curves, their rays drift along them, and the lake holds the whole sky upside down. Move the pointer over the margins to push the curtains aside and make them flare, and press to send a surge of light through them. With quiet sound: wind over snow and slow glassy tones.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
