@@ -1,0 +1,15 @@
+{
+  "name": "nyc-live",
+  "version": "0.1.0",
+  "description": "New York at dusk from across the water, drawn live on your graphics card: One World Trade with its faceted glass and spire, the Empire State Building with its top floodlit in colors that drift, the Chrysler crown of lit arches, and the Statue of Liberty on her island, over three depths of towers whose windows come on and go off. The Brooklyn Bridge crosses in front with traffic on its deck, and the whole city is mirrored in the harbor. Move the pointer over the margins to wake the windows near it and ripple the water, and press to send a wave of light through the city. With quiet sound: a low city hum and soft mellow notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

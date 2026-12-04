@@ -735,6 +735,22 @@
       }
     },
     {
+      "name": "nyc-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/nyc-live-0.1.0.zip",
+        "sha256": "e6374f7e734f68fd96745f8bad536466f31a0145f3e985388a06c8ee2bda64af"
+      }
+    },
+    {
+      "name": "cat-cafe-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/cat-cafe-live-0.1.0.zip",
+        "sha256": "6e7f16486701d6bf989459b2487d4f3c82be62cdbd266ae6a5a5bbe63eecf41b"
+      }
+    },
+    {
       "name": "morning-light",
       "source": {
         "source": "archive",

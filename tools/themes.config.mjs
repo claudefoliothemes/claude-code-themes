@@ -1105,6 +1105,63 @@ export const THEMES = [
     },
   },
   {
+    name: 'nyc-live',
+    label: 'NYC Live',
+    description: 'New York at dusk from across the water, drawn live on your graphics card: One World Trade with its faceted glass and spire, the Empire State Building with its top floodlit in colors that drift, the Chrysler crown of lit arches, and the Statue of Liberty on her island, over three depths of towers whose windows come on and go off. The Brooklyn Bridge crosses in front with traffic on its deck, and the whole city is mirrored in the harbor. Move the pointer over the margins to wake the windows near it and ripple the water, and press to send a wave of light through the city. With quiet sound: a low city hum and soft mellow notes.',
+    alt: 'The New York skyline at dusk across dark water: a tall glass tower with a spire, a stepped stone tower with a lit top, a tower with a white arched crown, the Statue of Liberty at the left, rows of buildings with lit windows, a crescent moon, and a stone suspension bridge with arched towers, all reflected in the water',
+    shader: true,
+    tint: '#100d1e',
+    opacity: 0.4,
+    roles: { accent: '#ffb060', danger: '#ff5a5a', success: '#7ad8b0', warning: '#ffd166', pro: '#7ab0ff' },
+    anchors: { 'surface-0': '#120f22', 'surface-1': '#17132b', 'surface-2': '#1c1734', 'surface-3': '#211b3d', 'text-primary': '#f4eef6', 'text-secondary': '#d5cadc', 'text-muted': '#a093b0' },
+    sound: {
+      ambience: {
+        reverb: 0.5,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.3, filter: { type: 'bandpass', hz: 110, to: 250 }, tremolo: { hz: 0.05, depth: 0.35 } },
+          { wave: 'pink', drone: true, gain: 0.06, filter: { type: 'bandpass', hz: 1600, to: 2600 }, tremolo: { hz: 0.18, depth: 0.6 } },
+          { wave: 'sine', notes: ['D4', 'F4', 'A4', 'C5', 'E5', 'G5'], scatter: 0.05, attack: 0.01, release: 1.2, gain: 0.1, filter: { type: 'lowpass', hz: 1800 } },
+          { wave: 'sine', notes: ['D3', 'A3'], scatter: 0.02, attack: 0.25, release: 2.4, gain: 0.1 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['A4', 'C5', 'E5', 'G5'], attack: 0.005, release: 0.5, gain: 0.2 }, { wave: 'sine', notes: ['D4', 'F4', 'A4', 'C5'], attack: 0.006, release: 0.4, gain: 0.1 }] },
+        send: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['A4', 'D5', 'E5'], step: 0.07, attack: 0.004, release: 0.3, gain: 0.2 }] },
+        done: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['D4', 'A4', 'C5', 'E5'], step: 0.12, attack: 0.006, release: 1.4, gain: 0.16 }] },
+        ask: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['G5', 'E5', 'G5'], step: 0.15, attack: 0.004, release: 0.7, gain: 0.17 }] },
+        error: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.3 }] },
+      },
+    },
+  },
+  {
+    name: 'cat-cafe-live',
+    label: 'Cat Café Live',
+    description: 'A cat café after closing, drawn live on your graphics card: an arched window with a crescent moon over the rooftops, a string of colored bulbs, a steaming mug on the sill, a shelf of cups, and pendant lamps. One cat sits on the sill, one on a shelf, and one sleeps as a loaf on the rug, breathing. The two that are awake watch your pointer wherever it goes, blink now and then, and swish their tails, and a press gets a slow, happy blink from both. With quiet sound: a soft purr and music-box notes.',
+    alt: 'A cozy cat cafe at night with an arched window showing a crescent moon, a grey cat on the windowsill beside a plant and a steaming mug, a calico cat on a shelf under a lamp, an orange tabby asleep on a purple rug, and a shelf of colored cups',
+    shader: true,
+    tint: '#1b1826',
+    opacity: 0.45,
+    roles: { accent: '#cba6f7', danger: '#f38ba8', success: '#a6e3a1', warning: '#f9e2af', pro: '#b4befe' },
+    anchors: { 'surface-0': '#1c1927', 'surface-1': '#221f30', 'surface-2': '#282538', 'surface-3': '#2e2b40', 'text-primary': '#e9e2f5', 'text-secondary': '#cbc2dc', 'text-muted': '#a39ab8' },
+    sound: {
+      ambience: {
+        reverb: 0.4,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.3, filter: { type: 'bandpass', hz: 70, to: 130 }, tremolo: { hz: 0.35, depth: 0.7 } },
+          { wave: 'pink', drone: true, gain: 0.05, filter: { type: 'bandpass', hz: 900, to: 1500 }, tremolo: { hz: 0.08, depth: 0.5 } },
+          { wave: 'sine', notes: ['C5', 'E5', 'G5', 'A5', 'C6', 'E6'], scatter: 0.05, attack: 0.003, release: 1.3, gain: 0.09 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['E5', 'G5', 'A5'], glide: 4, attack: 0.03, release: 0.35, gain: 0.22 }] },
+        send: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['G5', 'C6'], step: 0.08, attack: 0.003, release: 0.4, gain: 0.18 }] },
+        done: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['C5', 'E5', 'G5', 'C6'], step: 0.11, attack: 0.004, release: 1.4, gain: 0.15 }] },
+        ask: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['A5', 'E6'], glide: 3, step: 0.16, attack: 0.02, release: 0.5, gain: 0.18 }] },
+        error: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['C4'], glide: -5, attack: 0.01, release: 0.5, gain: 0.28 }] },
+      },
+    },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',

@@ -1,0 +1,15 @@
+{
+  "name": "cat-cafe-live",
+  "version": "0.1.0",
+  "description": "A cat café after closing, drawn live on your graphics card: an arched window with a crescent moon over the rooftops, a string of colored bulbs, a steaming mug on the sill, a shelf of cups, and pendant lamps. One cat sits on the sill, one on a shelf, and one sleeps as a loaf on the rug, breathing. The two that are awake watch your pointer wherever it goes, blink now and then, and swish their tails, and a press gets a slow, happy blink from both. With quiet sound: a soft purr and music-box notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
