@@ -1,0 +1,15 @@
+{
+  "name": "seoul-live",
+  "version": "0.1.0",
+  "description": "Seoul at night from across the Han River, drawn live on your graphics card: Lotte World Tower with its split lantern top, the gold 63 Building, and N Seoul Tower on Namsan slowly changing color, over three depths of apartment blocks and offices whose windows come on and go off. A bridge crosses in front with traffic and rainbow jets, and the whole city is mirrored in the water. Move the pointer over the margins to wake the windows near it and ripple the river, and press to send a wave of light through the city. With quiet sound: a low city hum and soft plucked notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

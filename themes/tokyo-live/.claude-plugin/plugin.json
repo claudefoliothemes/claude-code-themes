@@ -1,0 +1,15 @@
+{
+  "name": "tokyo-live",
+  "version": "0.1.0",
+  "description": "Tokyo at dusk from across the bay, drawn live on your graphics card: Tokyo Tower glowing orange through its lattice, the Skytree in pale blue with a light circling its decks, and Mt. Fuji dark against the last of the sunset, over three depths of towers with windows that come on and go off and red lamps pulsing on every roof. Rainbow Bridge crosses in front with traffic and cable lights that drift between white, green, and coral, and the whole city is mirrored in the water. Move the pointer over the margins to wake the windows near it and ripple the bay, and press to send a wave of light through the city. With quiet sound: a low city hum and soft plucked notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

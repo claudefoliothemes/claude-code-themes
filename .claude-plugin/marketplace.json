@@ -703,6 +703,22 @@
       }
     },
     {
+      "name": "seoul-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/seoul-live-0.1.0.zip",
+        "sha256": "f79c4ef0587f6e0dfbc9dd779442e03ea3818a3dec5280c88306399597a7c27d"
+      }
+    },
+    {
+      "name": "tokyo-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/tokyo-live-0.1.0.zip",
+        "sha256": "cf92650bf5cddbc1a94005512ae09593f53fb5db8a7da7c028cd98be133543e5"
+      }
+    },
+    {
       "name": "morning-light",
       "source": {
         "source": "archive",

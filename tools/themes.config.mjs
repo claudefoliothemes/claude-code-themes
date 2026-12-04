@@ -991,6 +991,63 @@ export const THEMES = [
     },
   },
   {
+    name: 'seoul-live',
+    label: 'Seoul Live',
+    description: 'Seoul at night from across the Han River, drawn live on your graphics card: Lotte World Tower with its split lantern top, the gold 63 Building, and N Seoul Tower on Namsan slowly changing color, over three depths of apartment blocks and offices whose windows come on and go off. A bridge crosses in front with traffic and rainbow jets, and the whole city is mirrored in the water. Move the pointer over the margins to wake the windows near it and ripple the river, and press to send a wave of light through the city. With quiet sound: a low city hum and soft plucked notes.',
+    alt: 'The Seoul skyline at night across a dark river: a tall tapered glass tower with a split tip, a gold slab tower, a tower on a wooded hill lit teal, rows of buildings with lit windows, a crescent moon, and a bridge with rainbow water jets, all reflected in the water',
+    shader: true,
+    tint: '#080c1e',
+    opacity: 0.4,
+    roles: { accent: '#6ab8ff', danger: '#ff5a6a', success: '#6af0a8', warning: '#ffd98a', pro: '#ff7ab8' },
+    anchors: { 'surface-0': '#0a1028', 'surface-1': '#0e1530', 'surface-2': '#121a38', 'surface-3': '#161f40', 'text-primary': '#f0f4ff', 'text-secondary': '#ccd6ee', 'text-muted': '#94a2c4' },
+    sound: {
+      ambience: {
+        reverb: 0.5,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.3, filter: { type: 'bandpass', hz: 120, to: 260 }, tremolo: { hz: 0.05, depth: 0.35 } },
+          { wave: 'pink', drone: true, gain: 0.07, filter: { type: 'bandpass', hz: 1400, to: 2400 }, tremolo: { hz: 0.17, depth: 0.6 } },
+          { wave: 'sine', notes: ['G4', 'A4', 'C5', 'D5', 'E5', 'G5'], scatter: 0.05, attack: 0.004, release: 1.2, gain: 0.1 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['G5', 'A5', 'C6', 'D6'], glide: -1, attack: 0.003, release: 0.5, gain: 0.22 }, { wave: 'sine', notes: ['G4', 'A4', 'C5', 'D5'], attack: 0.004, release: 0.4, gain: 0.1 }] },
+        send: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['D5', 'G5', 'A5'], step: 0.07, attack: 0.003, release: 0.3, gain: 0.2 }] },
+        done: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['G4', 'D5', 'G5', 'A5'], step: 0.12, attack: 0.004, release: 1.4, gain: 0.16 }] },
+        ask: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['E5', 'A5'], step: 0.18, attack: 0.003, release: 0.8, gain: 0.18 }] },
+        error: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['G3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.3 }] },
+      },
+    },
+  },
+  {
+    name: 'tokyo-live',
+    label: 'Tokyo Live',
+    description: 'Tokyo at dusk from across the bay, drawn live on your graphics card: Tokyo Tower glowing orange through its lattice, the Skytree in pale blue with a light circling its decks, and Mt. Fuji dark against the last of the sunset, over three depths of towers with windows that come on and go off and red lamps pulsing on every roof. Rainbow Bridge crosses in front with traffic and cable lights that drift between white, green, and coral, and the whole city is mirrored in the water. Move the pointer over the margins to wake the windows near it and ripple the bay, and press to send a wave of light through the city. With quiet sound: a low city hum and soft plucked notes.',
+    alt: 'The Tokyo skyline at dusk across a dark bay: an orange lattice tower, a tall slim blue tower with two decks, a snowcapped mountain against a magenta and orange sky, rows of buildings with lit windows and red roof lamps, and a white suspension bridge, all reflected in the water',
+    shader: true,
+    tint: '#120a1c',
+    opacity: 0.4,
+    roles: { accent: '#ff8a4c', danger: '#ff5a6e', success: '#7fe0b0', warning: '#ffcf6b', pro: '#7fb8ff' },
+    anchors: { 'surface-0': '#140b20', 'surface-1': '#1a1029', 'surface-2': '#201432', 'surface-3': '#26183b', 'text-primary': '#f6ecf4', 'text-secondary': '#d8c6dc', 'text-muted': '#a592b0' },
+    sound: {
+      ambience: {
+        reverb: 0.5,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.3, filter: { type: 'bandpass', hz: 110, to: 240 }, tremolo: { hz: 0.06, depth: 0.35 } },
+          { wave: 'pink', drone: true, gain: 0.06, filter: { type: 'bandpass', hz: 1800, to: 2800 }, tremolo: { hz: 0.19, depth: 0.6 } },
+          { wave: 'sine', notes: ['A4', 'C5', 'D5', 'E5', 'G5', 'A5'], scatter: 0.05, attack: 0.004, release: 1.1, gain: 0.1 },
+          { wave: 'sine', notes: ['A2', 'E3'], scatter: 0.02, attack: 0.3, release: 2.4, gain: 0.1 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['A5', 'C6', 'D6', 'E6'], glide: -1, attack: 0.003, release: 0.5, gain: 0.22 }, { wave: 'sine', notes: ['A4', 'C5', 'D5', 'E5'], attack: 0.004, release: 0.4, gain: 0.1 }] },
+        send: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['E5', 'A5', 'C6'], step: 0.07, attack: 0.003, release: 0.3, gain: 0.2 }] },
+        done: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['A4', 'E5', 'A5', 'C6'], step: 0.12, attack: 0.004, release: 1.4, gain: 0.16 }] },
+        ask: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['D5', 'G5'], step: 0.18, attack: 0.003, release: 0.8, gain: 0.18 }] },
+        error: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['A2'], glide: -5, attack: 0.01, release: 0.6, gain: 0.3 }] },
+      },
+    },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',
