@@ -751,6 +751,22 @@
       }
     },
     {
+      "name": "aquarium-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/aquarium-live-0.1.0.zip",
+        "sha256": "6d8a77df7c68dececc46781d4711e4a350bcd14d7ee3747b87cb7ed4fcfc10d5"
+      }
+    },
+    {
+      "name": "sakura-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/sakura-live-0.1.0.zip",
+        "sha256": "19315a9cd4af6a236107c37aa37202595e645ed2a9a1bffbaffa7a71394e96be"
+      }
+    },
+    {
       "name": "morning-light",
       "source": {
         "source": "archive",

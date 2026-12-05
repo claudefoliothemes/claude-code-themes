@@ -1162,6 +1162,62 @@ export const THEMES = [
     },
   },
   {
+    name: 'aquarium-live',
+    label: 'Aquarium Live',
+    description: 'A reef tank from the inside, drawn live on your graphics card: shafts of light slant down through blue water, bright ripples play over the sand, sea grass sways, bubbles climb in streams, a far school drifts past, and seven reef fish in orange, blue, yellow, rose, silver, and violet swim through, tails beating. Move the pointer over the margins and every fish swims around it, and press to ring the water with light. With quiet sound: a deep underwater hum and soft bubbling.',
+    alt: 'An underwater reef scene in blue with slanting shafts of light, colorful fish with white bars, pink, orange, and purple coral mounds, tall green sea grass, rising bubbles, and pale sand with rippling light',
+    shader: true,
+    tint: '#041a2c',
+    opacity: 0.45,
+    roles: { accent: '#4fd0e0', danger: '#ff6b7d', success: '#6fe0a8', warning: '#ffd166', pro: '#b79bff' },
+    anchors: { 'surface-0': '#061c30', 'surface-1': '#0a2339', 'surface-2': '#0e2a42', 'surface-3': '#12314b', 'text-primary': '#eaf7fb', 'text-secondary': '#c2dde8', 'text-muted': '#8cafc0' },
+    sound: {
+      ambience: {
+        reverb: 0.6,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.36, filter: { type: 'lowpass', hz: 260, to: 420 }, tremolo: { hz: 0.07, depth: 0.4 } },
+          { wave: 'sine', notes: ['C6', 'E6', 'G6', 'A6', 'C7'], scatter: 0.25, attack: 0.004, release: 0.07, glide: 6, gain: 0.05 },
+          { wave: 'sine', notes: ['C3', 'G3'], scatter: 0.02, attack: 0.5, release: 3, gain: 0.1 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['C5', 'E5', 'G5'], glide: 9, attack: 0.004, release: 0.18, gain: 0.24 }] },
+        send: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['G4', 'C5', 'E5'], step: 0.06, glide: 5, attack: 0.004, release: 0.14, gain: 0.2 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['C4', 'G4', 'C5', 'E5'], step: 0.13, attack: 0.01, release: 1.5, gain: 0.15 }] },
+        ask: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['E5', 'G5'], step: 0.16, glide: 4, attack: 0.004, release: 0.4, gain: 0.18 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['C3'], glide: -6, attack: 0.01, release: 0.6, gain: 0.3 }] },
+      },
+    },
+  },
+  {
+    name: 'sakura-live',
+    label: 'Sakura Live',
+    description: 'Cherry blossom at night, drawn live on your graphics card: boughs heavy with pink bloom reach in from the left and along the top, two paper lanterns hang from one and sway, a full moon stands over a pagoda and low hills, and petals come down in three depths, turning as they fall. Move the pointer over the margins to blow the petals away from it and make the lanterns flare, and press to send a gust through them. With quiet sound: a night breeze and soft plucked notes.',
+    alt: 'Pink cherry blossom branches at night with two glowing orange paper lanterns, a large full moon behind a dark five-tier pagoda with lit windows, low hills, and petals falling across a plum-colored sky',
+    shader: true,
+    tint: '#140a1c',
+    opacity: 0.42,
+    roles: { accent: '#ff9ec4', danger: '#ff6b7d', success: '#8fdcae', warning: '#ffcf8a', pro: '#c4a6ff' },
+    anchors: { 'surface-0': '#160c20', 'surface-1': '#1c1129', 'surface-2': '#221632', 'surface-3': '#281b3b', 'text-primary': '#f8eef6', 'text-secondary': '#dcc8da', 'text-muted': '#a892ae' },
+    sound: {
+      ambience: {
+        reverb: 0.6,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.3, filter: { type: 'bandpass', hz: 300, to: 760 }, tremolo: { hz: 0.06, depth: 0.55 } },
+          { wave: 'sine', notes: ['D4', 'E4', 'G4', 'A4', 'B4', 'D5', 'E5'], scatter: 0.05, attack: 0.003, release: 1.4, gain: 0.11 },
+          { wave: 'sine', notes: ['D3', 'A3'], scatter: 0.02, attack: 0.4, release: 2.6, gain: 0.08 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['D5', 'E5', 'G5', 'A5', 'B5'], glide: -1, attack: 0.003, release: 0.7, gain: 0.2 }, { wave: 'pink', attack: 0.02, release: 0.25, gain: 0.12, filter: { type: 'bandpass', hz: 1500 } }] },
+        send: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['A4', 'D5', 'E5'], step: 0.08, attack: 0.003, release: 0.5, gain: 0.18 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['D4', 'A4', 'D5', 'E5'], step: 0.13, attack: 0.004, release: 1.6, gain: 0.15 }] },
+        ask: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['B4', 'E5'], step: 0.2, attack: 0.003, release: 0.9, gain: 0.17 }] },
+        error: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.3 }] },
+      },
+    },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',

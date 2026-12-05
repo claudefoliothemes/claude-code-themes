@@ -1,0 +1,15 @@
+{
+  "name": "aquarium-live",
+  "version": "0.1.0",
+  "description": "A reef tank from the inside, drawn live on your graphics card: shafts of light slant down through blue water, bright ripples play over the sand, sea grass sways, bubbles climb in streams, a far school drifts past, and seven reef fish in orange, blue, yellow, rose, silver, and violet swim through, tails beating. Move the pointer over the margins and every fish swims around it, and press to ring the water with light. With quiet sound: a deep underwater hum and soft bubbling.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "sakura-live",
+  "version": "0.1.0",
+  "description": "Cherry blossom at night, drawn live on your graphics card: boughs heavy with pink bloom reach in from the left and along the top, two paper lanterns hang from one and sway, a full moon stands over a pagoda and low hills, and petals come down in three depths, turning as they fall. Move the pointer over the margins to blow the petals away from it and make the lanterns flare, and press to send a gust through them. With quiet sound: a night breeze and soft plucked notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
