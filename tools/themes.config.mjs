@@ -1303,6 +1303,34 @@ export const THEMES = [
     },
   },
   {
+    name: 'chalkboard-live',
+    label: 'Chalkboard Live',
+    description: 'A classroom blackboard in a wooden frame, still cloudy from the eraser, with a lesson chalked over it and drawn live on your graphics card: a sun with planets going around on dashed orbits, a rocket climbing on a flickering flame, a graph whose wave rolls along, a triangle, a circle, and a cube, and stars that twinkle. The lines are redrawn a few times a second, each time a hair differently, like hand-drawn animation. Move the pointer over the margins and a chalk circle goes with it, and press to send a ring of chalk across the board. With quiet sound: a hushed room and soft chalk taps.',
+    alt: 'A dark green chalkboard in a wooden frame with chalk drawings: a yellow sun with dashed planet orbits, a white rocket with pink fins, a pink wave on a graph, a blue triangle, a yellow circle, a cube, small stars, and chalk sticks and an eraser in the tray',
+    shader: true,
+    tint: '#0c1712',
+    opacity: 0.4,
+    roles: { accent: '#f8dc72', danger: '#ff7a8a', success: '#8fe0a8', warning: '#ffc56b', pro: '#8cccf8' },
+    anchors: { 'surface-0': '#0e1a15', 'surface-1': '#13211b', 'surface-2': '#182821', 'surface-3': '#1d2f27', 'text-primary': '#f1f3ec', 'text-secondary': '#cdd6cc', 'text-muted': '#93a39a' },
+    sound: {
+      ambience: {
+        reverb: 0.5,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.18, filter: { type: 'bandpass', hz: 180, to: 360 }, tremolo: { hz: 0.05, depth: 0.4 } },
+          { wave: 'pink', scatter: 0.2, attack: 0.002, release: 0.05, gain: 0.07, filter: { type: 'bandpass', hz: 3000 } },
+          { wave: 'sine', notes: ['C5', 'E5', 'G5', 'B5'], scatter: 0.03, attack: 0.004, release: 1.4, gain: 0.07 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.3, layers: [{ wave: 'pink', attack: 0.002, release: 0.09, gain: 0.26, filter: { type: 'bandpass', hz: 2600 } }, { wave: 'sine', notes: ['E5', 'G5', 'B5'], attack: 0.004, release: 0.4, gain: 0.14 }] },
+        send: { reverb: 0.3, layers: [{ wave: 'pink', attack: 0.002, release: 0.06, gain: 0.22, filter: { type: 'bandpass', hz: 3200 } }, { wave: 'sine', notes: ['G5', 'C6'], step: 0.08, attack: 0.003, release: 0.3, gain: 0.16 }] },
+        done: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['C5', 'E5', 'G5', 'C6'], step: 0.11, attack: 0.004, release: 1.3, gain: 0.15 }] },
+        ask: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['B5', 'E6'], step: 0.16, attack: 0.003, release: 0.6, gain: 0.17 }] },
+        error: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['C4'], glide: -5, attack: 0.01, release: 0.5, gain: 0.28 }] },
+      },
+    },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',
@@ -1431,6 +1459,36 @@ export const THEMES = [
     opacity: 0.6,
     roles: { accent: '#1f6fd0', danger: '#c53030', success: '#2f855a', warning: '#b7791f', pro: '#6b46c1' },
     anchors: { 'surface-0': '#e6f0fa', 'surface-1': '#f2f8fd', 'surface-2': '#f9fcfe', 'text-primary': '#16263a', 'text-secondary': '#384a60', 'text-muted': '#54667c' },
+  },
+  {
+    // A light theme drawn live: needs the app in light mode.
+    name: 'pencil-sketch-live',
+    label: 'Pencil Sketch Live',
+    mode: 'light',
+    description: 'A light theme: a page of cream paper with a small world drawn on it in pencil and kept moving live on your graphics card. There is a ground line with tufts of grass, a tree, a little house with smoke curling from its chimney, hills, a sun with rays, clouds, two birds, a snail making its slow way along the line, and a red balloon on a string tied to a stone. The lines are redrawn a few times a second, each time a hair differently, like hand-drawn animation. Move the pointer over the margins and the balloon drifts after it as far as its string allows, and press to shake the whole drawing. With quiet sound: a still room and the scratch of a pencil.',
+    alt: 'A pencil drawing on cream paper of a ground line with grass, a tree, a small house with chimney smoke, a sun, clouds, birds, a snail, and a red balloon on a long string',
+    shader: true,
+    tint: '#f1ecde',
+    opacity: 0.55,
+    roles: { accent: '#b3443f', danger: '#c53030', success: '#2f7d4f', warning: '#a86a12', pro: '#5a4fb0' },
+    anchors: { 'surface-0': '#e9e3d2', 'surface-1': '#f1ecde', 'surface-2': '#f8f5ec', 'text-primary': '#2b2a2d', 'text-secondary': '#4a484c', 'text-muted': '#666368' },
+    sound: {
+      ambience: {
+        reverb: 0.3,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.12, filter: { type: 'bandpass', hz: 200, to: 400 }, tremolo: { hz: 0.05, depth: 0.4 } },
+          { wave: 'pink', scatter: 0.25, attack: 0.02, release: 0.18, gain: 0.06, filter: { type: 'bandpass', hz: 2400 } },
+          { wave: 'sine', notes: ['C5', 'D5', 'E5', 'G5', 'A5'], scatter: 0.03, attack: 0.004, release: 1.2, gain: 0.07 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.2, layers: [{ wave: 'pink', attack: 0.01, release: 0.14, gain: 0.24, filter: { type: 'bandpass', hz: 2200 } }, { wave: 'sine', notes: ['E5', 'G5', 'A5'], attack: 0.004, release: 0.35, gain: 0.12 }] },
+        send: { reverb: 0.2, layers: [{ wave: 'pink', attack: 0.02, release: 0.2, gain: 0.22, filter: { type: 'bandpass', hz: 1800, to: 3000 } }] },
+        done: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['C5', 'E5', 'G5'], step: 0.11, attack: 0.004, release: 1.1, gain: 0.15 }] },
+        ask: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['A5', 'E5', 'A5'], step: 0.13, attack: 0.003, release: 0.5, gain: 0.16 }] },
+        error: { reverb: 0.2, layers: [{ wave: 'sine', notes: ['C4'], glide: -5, attack: 0.01, release: 0.5, gain: 0.26 }] },
+      },
+    },
   },
   {
     // A light theme with a moving scene: needs the app in light mode.

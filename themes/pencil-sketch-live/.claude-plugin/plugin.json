@@ -1,0 +1,15 @@
+{
+  "name": "pencil-sketch-live",
+  "version": "0.1.0",
+  "description": "A light theme: a page of cream paper with a small world drawn on it in pencil and kept moving live on your graphics card. There is a ground line with tufts of grass, a tree, a little house with smoke curling from its chimney, hills, a sun with rays, clouds, two birds, a snail making its slow way along the line, and a red balloon on a string tied to a stone. The lines are redrawn a few times a second, each time a hair differently, like hand-drawn animation. Move the pointer over the margins and the balloon drifts after it as far as its string allows, and press to shake the whole drawing. With quiet sound: a still room and the scratch of a pencil.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

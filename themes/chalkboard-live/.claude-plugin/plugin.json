@@ -1,0 +1,15 @@
+{
+  "name": "chalkboard-live",
+  "version": "0.1.0",
+  "description": "A classroom blackboard in a wooden frame, still cloudy from the eraser, with a lesson chalked over it and drawn live on your graphics card: a sun with planets going around on dashed orbits, a rocket climbing on a flickering flame, a graph whose wave rolls along, a triangle, a circle, and a cube, and stars that twinkle. The lines are redrawn a few times a second, each time a hair differently, like hand-drawn animation. Move the pointer over the margins and a chalk circle goes with it, and press to send a ring of chalk across the board. With quiet sound: a hushed room and soft chalk taps.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

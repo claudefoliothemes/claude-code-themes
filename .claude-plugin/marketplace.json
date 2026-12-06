@@ -791,6 +791,22 @@
       }
     },
     {
+      "name": "pencil-sketch-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/pencil-sketch-live-0.1.0.zip",
+        "sha256": "0fb7895d23e5552f8fece206bb39265376df90dc69b87cbf1dcfa2f7ec6736bd"
+      }
+    },
+    {
+      "name": "chalkboard-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/chalkboard-live-0.1.0.zip",
+        "sha256": "621bc5f06aabd39909fb3b25a29f7114719c9db9bef582759719bc58d654b1bd"
+      }
+    },
+    {
       "name": "morning-light",
       "source": {
         "source": "archive",
