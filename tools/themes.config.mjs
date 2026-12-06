@@ -1218,6 +1218,63 @@ export const THEMES = [
     },
   },
   {
+    name: 'retro-room-live',
+    label: 'Retro Room Live',
+    description: "A nineties bedroom at night, drawn live on your graphics card: every bit of wall papered with posters, fairy lights sagging along the top, a television glowing on a wooden dresser with a platform game running, a console and controller on a round rug, a bed under a plaid cover, a window with half-drawn blinds, and a desk with a beige computer, a lava lamp, and a table lamp that warms the room. Move the pointer over the margins and the little figure in the game runs to it, and press to make it jump. With quiet sound: tape hiss and soft game blips.",
+    alt: "A cozy 1990s bedroom at night with a wall covered in colorful posters, fairy lights, a CRT television on a wooden dresser showing a platform game, a gray game console on a round rug, a bed with a red plaid cover, a window with blinds and teal curtains, and a desk with a beige computer, a pink lava lamp, and a glowing table lamp",
+    shader: true,
+    tint: '#1a1320',
+    opacity: 0.45,
+    roles: { accent: '#5fd6d0', danger: '#ff5f7a', success: '#7be08a', warning: '#ffd166', pro: '#b48cff' },
+    anchors: { 'surface-0': '#1b1422', 'surface-1': '#21192a', 'surface-2': '#271e32', 'surface-3': '#2d233a', 'text-primary': '#f4ecf2', 'text-secondary': '#d6c8d6', 'text-muted': '#a596aa' },
+    sound: {
+      ambience: {
+        reverb: 0.25,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.1, filter: { type: 'bandpass', hz: 4200, to: 6000 }, tremolo: { hz: 0.1, depth: 0.2 } },
+          { wave: 'pink', drone: true, gain: 0.22, filter: { type: 'bandpass', hz: 110, to: 130 }, tremolo: { hz: 0.08, depth: 0.2 } },
+          { wave: 'sine', notes: ['C4', 'E4', 'G4', 'A4', 'C5', 'D5', 'G5'], scatter: 0.1, attack: 0.003, release: 0.18, gain: 0.08 },
+          { wave: 'sine', notes: ['C3', 'G3'], scatter: 0.02, attack: 0.2, release: 2, gain: 0.08 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.15, layers: [{ wave: 'sine', notes: ['C5', 'G5'], attack: 0.002, release: 0.09, gain: 0.26 }] },
+        send: { reverb: 0.15, layers: [{ wave: 'sine', notes: ['G4', 'C5', 'G5'], step: 0.05, attack: 0.002, release: 0.08, gain: 0.24 }] },
+        done: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['C5', 'E5', 'G5', 'C6'], step: 0.08, attack: 0.002, release: 0.22, gain: 0.2 }] },
+        ask: { reverb: 0.2, layers: [{ wave: 'sine', notes: ['E5', 'G5', 'E5'], step: 0.09, attack: 0.002, release: 0.12, gain: 0.22 }] },
+        error: { reverb: 0.15, layers: [{ wave: 'sine', notes: ['C4', 'C3'], step: 0.12, glide: -4, attack: 0.004, release: 0.3, gain: 0.28 }] },
+      },
+    },
+  },
+  {
+    name: 'crt-tv-live',
+    label: 'CRT TV Live',
+    description: "A living room at night with the television on, drawn live on your graphics card: a charcoal set with a rounded glass screen on a wooden stand, a tape deck blinking twelve o'clock, aerials on top, a table lamp, a plant, and wood panelling lit warm by the lamp and cold by the screen. The set plays three channels in turn, color bars, hills rolling past a low sun, and stars around a ringed planet, with static and a roll of the picture at every change. Move the pointer over the screen and it is a magnet on the glass that drags the picture around itself and stains the colors, and press to knock the set into static. With quiet sound: a low mains hum and soft static.",
+    alt: "An old charcoal television on a wooden stand showing color bars, in a wood-panelled room at night with a glowing table lamp, a tape deck reading 12:00, a row of tapes, a framed print, and a potted plant",
+    shader: true,
+    tint: '#120c0a',
+    opacity: 0.5,
+    roles: { accent: '#ffb45e', danger: '#ff5a5a', success: '#5fe38a', warning: '#ffd24d', pro: '#7fc8ff' },
+    anchors: { 'surface-0': '#140e0c', 'surface-1': '#1a1310', 'surface-2': '#201814', 'surface-3': '#261d18', 'text-primary': '#f6efe6', 'text-secondary': '#d8cbbd', 'text-muted': '#a8998a' },
+    sound: {
+      ambience: {
+        reverb: 0.15,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.26, filter: { type: 'bandpass', hz: 110, to: 125 }, tremolo: { hz: 0.09, depth: 0.2 } },
+          { wave: 'pink', drone: true, gain: 0.07, filter: { type: 'bandpass', hz: 5000, to: 7500 }, tremolo: { hz: 0.3, depth: 0.5 } },
+          { wave: 'sine', notes: ['A2', 'E3'], scatter: 0.02, attack: 0.3, release: 2.2, gain: 0.08 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.1, layers: [{ wave: 'pink', attack: 0.002, release: 0.22, gain: 0.3, filter: { type: 'bandpass', hz: 3200 } }, { wave: 'sine', notes: ['A2'], attack: 0.002, release: 0.12, gain: 0.26 }] },
+        send: { reverb: 0.1, layers: [{ wave: 'sine', notes: ['A4', 'E5'], step: 0.06, attack: 0.002, release: 0.08, gain: 0.24 }] },
+        done: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['A3', 'E4', 'A4'], step: 0.1, attack: 0.01, release: 1, gain: 0.18 }] },
+        ask: { reverb: 0.15, layers: [{ wave: 'sine', notes: ['E5', 'A5'], step: 0.1, attack: 0.002, release: 0.14, gain: 0.24 }] },
+        error: { reverb: 0.15, layers: [{ wave: 'pink', attack: 0.002, release: 0.3, gain: 0.26, filter: { type: 'bandpass', hz: 1800 } }, { wave: 'sine', notes: ['A2'], glide: -6, attack: 0.006, release: 0.4, gain: 0.28 }] },
+      },
+    },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',

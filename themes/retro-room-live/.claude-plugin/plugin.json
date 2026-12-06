@@ -1,0 +1,15 @@
+{
+  "name": "retro-room-live",
+  "version": "0.1.0",
+  "description": "A nineties bedroom at night, drawn live on your graphics card: every bit of wall papered with posters, fairy lights sagging along the top, a television glowing on a wooden dresser with a platform game running, a console and controller on a round rug, a bed under a plaid cover, a window with half-drawn blinds, and a desk with a beige computer, a lava lamp, and a table lamp that warms the room. Move the pointer over the margins and the little figure in the game runs to it, and press to make it jump. With quiet sound: tape hiss and soft game blips.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

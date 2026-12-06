@@ -1,0 +1,15 @@
+{
+  "name": "crt-tv-live",
+  "version": "0.1.0",
+  "description": "A living room at night with the television on, drawn live on your graphics card: a charcoal set with a rounded glass screen on a wooden stand, a tape deck blinking twelve o'clock, aerials on top, a table lamp, a plant, and wood panelling lit warm by the lamp and cold by the screen. The set plays three channels in turn, color bars, hills rolling past a low sun, and stars around a ringed planet, with static and a roll of the picture at every change. Move the pointer over the screen and it is a magnet on the glass that drags the picture around itself and stains the colors, and press to knock the set into static. With quiet sound: a low mains hum and soft static.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

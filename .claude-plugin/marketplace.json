@@ -767,6 +767,22 @@
       }
     },
     {
+      "name": "retro-room-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/retro-room-live-0.1.0.zip",
+        "sha256": "9b0bc871d4620487b0d14be618cd8eca9232d18dac8da4ad4af71e15b23f2b48"
+      }
+    },
+    {
+      "name": "crt-tv-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/crt-tv-live-0.1.0.zip",
+        "sha256": "9a47096eb2c81ecd122cc3a5b8a46ef4c8cdfcb3cfd9c0e8ef1d98206284ae3d"
+      }
+    },
+    {
       "name": "morning-light",
       "source": {
         "source": "archive",
