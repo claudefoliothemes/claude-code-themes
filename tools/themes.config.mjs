@@ -1275,6 +1275,34 @@ export const THEMES = [
     },
   },
   {
+    name: 'kyoto-live',
+    label: 'Kyoto Live',
+    description: 'A lane in old Kyoto at sunset, drawn live on your graphics card: wooden townhouses running away down both sides under tiled roofs, paper lanterns lit along them, a stone-paved street, a five-story pagoda over the far roofs against the low sun, a weeping cherry in bloom, and someone in a white kimono walking away under a red paper umbrella. Sakura petals come down in three depths, turning as they fall. Move the pointer over the margins to blow the petals away from it and make the lanterns flare, and press to send a gust through them. With quiet sound: an evening breeze, soft plucked notes, and a far temple bell.',
+    alt: 'A stone-paved lane in Kyoto at sunset between wooden townhouses with tiled roofs and paper lanterns, a five-story pagoda against an orange and blue sky, pink weeping cherry blossom at the top left, a person in a white kimono with a red paper umbrella walking away, and petals falling',
+    shader: true,
+    tint: '#1a1016',
+    opacity: 0.45,
+    roles: { accent: '#ff8fa3', danger: '#ff5a5a', success: '#8fd6a0', warning: '#ffc56b', pro: '#9db8ff' },
+    anchors: { 'surface-0': '#1c1218', 'surface-1': '#231720', 'surface-2': '#2a1c28', 'surface-3': '#312130', 'text-primary': '#f8eef0', 'text-secondary': '#dcc8d0', 'text-muted': '#aa94a2' },
+    sound: {
+      ambience: {
+        reverb: 0.6,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.28, filter: { type: 'bandpass', hz: 320, to: 800 }, tremolo: { hz: 0.06, depth: 0.55 } },
+          { wave: 'sine', notes: ['D4', 'E4', 'G4', 'A4', 'B4', 'D5', 'E5'], scatter: 0.05, attack: 0.003, release: 1.4, gain: 0.11 },
+          { wave: 'sine', notes: ['D3'], scatter: 0.012, attack: 0.01, release: 4, gain: 0.12 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['D5', 'E5', 'G5', 'A5', 'B5'], glide: -1, attack: 0.003, release: 0.7, gain: 0.2 }, { wave: 'pink', attack: 0.02, release: 0.25, gain: 0.12, filter: { type: 'bandpass', hz: 1500 } }] },
+        send: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['A4', 'D5', 'E5'], step: 0.08, attack: 0.003, release: 0.5, gain: 0.18 }] },
+        done: { reverb: 0.8, layers: [{ wave: 'sine', notes: ['D3'], attack: 0.01, release: 3, gain: 0.2 }, { wave: 'sine', notes: ['A4', 'D5'], step: 0.15, attack: 0.004, release: 1.4, gain: 0.12 }] },
+        ask: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['B4', 'E5'], step: 0.2, attack: 0.003, release: 0.9, gain: 0.17 }] },
+        error: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.3 }] },
+      },
+    },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',

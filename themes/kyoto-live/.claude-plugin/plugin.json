@@ -1,0 +1,15 @@
+{
+  "name": "kyoto-live",
+  "version": "0.1.0",
+  "description": "A lane in old Kyoto at sunset, drawn live on your graphics card: wooden townhouses running away down both sides under tiled roofs, paper lanterns lit along them, a stone-paved street, a five-story pagoda over the far roofs against the low sun, a weeping cherry in bloom, and someone in a white kimono walking away under a red paper umbrella. Sakura petals come down in three depths, turning as they fall. Move the pointer over the margins to blow the petals away from it and make the lanterns flare, and press to send a gust through them. With quiet sound: an evening breeze, soft plucked notes, and a far temple bell.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
