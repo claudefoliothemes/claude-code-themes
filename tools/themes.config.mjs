@@ -1331,6 +1331,35 @@ export const THEMES = [
     },
   },
   {
+    name: 'blueprint-live',
+    label: 'Blueprint Live',
+    description: 'A sheet of blueprint paper, ruled in a fine grid inside a drawn border, with a machine drafted on it by hand in white pencil and kept moving live on your graphics card: two gears in mesh that turn, a connecting rod driving a piston up and down a cylinder drawn in section, a wind turbine on a lattice tower with its blades going around, an airship crossing the top of the sheet, and a title block in the corner. The lines are redrawn a few times a second, each time a hair differently, like hand-drawn animation. Move the pointer and an amber crosshair goes with it right across the sheet, and press to send a ring out from it. With quiet sound: a still drafting room, pencil strokes, and a soft tick.',
+    alt: 'A dark blue blueprint with a white grid and border, and white hand-drawn line drawings of two meshed gears over a piston in a hatched cylinder, a wind turbine on a lattice tower, an airship, a dashed circle with an amber radius, and a title block in the corner',
+    shader: true,
+    tint: '#081a40',
+    opacity: 0.4,
+    roles: { accent: '#ffc75c', danger: '#ff7a8a', success: '#8fe0b8', warning: '#ffb35c', pro: '#b9a8ff' },
+    anchors: { 'surface-0': '#0a1c44', 'surface-1': '#0d2352', 'surface-2': '#112a5f', 'surface-3': '#15316c', 'text-primary': '#eef4ff', 'text-secondary': '#c6d5f0', 'text-muted': '#8ea3cc' },
+    sound: {
+      ambience: {
+        reverb: 0.45,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.16, filter: { type: 'bandpass', hz: 140, to: 300 }, tremolo: { hz: 0.05, depth: 0.4 } },
+          { wave: 'pink', scatter: 0.22, attack: 0.02, release: 0.2, gain: 0.06, filter: { type: 'bandpass', hz: 2200 } },
+          { wave: 'sine', notes: ['E6'], scatter: 0.5, attack: 0.001, release: 0.04, gain: 0.03 },
+          { wave: 'sine', notes: ['D4', 'A4', 'D5', 'F5'], scatter: 0.03, attack: 0.01, release: 1.6, gain: 0.06 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['E6'], attack: 0.001, release: 0.05, gain: 0.2 }, { wave: 'pink', attack: 0.005, release: 0.1, gain: 0.2, filter: { type: 'bandpass', hz: 2400 } }] },
+        send: { reverb: 0.3, layers: [{ wave: 'pink', attack: 0.02, release: 0.22, gain: 0.22, filter: { type: 'bandpass', hz: 1600, to: 3000 } }, { wave: 'sine', notes: ['A5', 'D6'], step: 0.08, attack: 0.003, release: 0.3, gain: 0.14 }] },
+        done: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['D5', 'F5', 'A5', 'D6'], step: 0.11, attack: 0.004, release: 1.2, gain: 0.15 }] },
+        ask: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['A5', 'D6'], step: 0.16, attack: 0.003, release: 0.6, gain: 0.17 }] },
+        error: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['D4'], glide: -5, attack: 0.01, release: 0.5, gain: 0.28 }] },
+      },
+    },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',
@@ -1459,6 +1488,36 @@ export const THEMES = [
     opacity: 0.6,
     roles: { accent: '#1f6fd0', danger: '#c53030', success: '#2f855a', warning: '#b7791f', pro: '#6b46c1' },
     anchors: { 'surface-0': '#e6f0fa', 'surface-1': '#f2f8fd', 'surface-2': '#f9fcfe', 'text-primary': '#16263a', 'text-secondary': '#384a60', 'text-muted': '#54667c' },
+  },
+  {
+    // A light theme drawn live: needs the app in light mode.
+    name: 'notebook-doodles-live',
+    label: 'Notebook Doodles Live',
+    mode: 'light',
+    description: 'A light theme: a sheet of ruled notebook paper with the doodles of a long class on it in blue ballpoint and a red pen, kept moving live on your graphics card. A stick figure walks and waves, a heart beats, a paper plane flies around a ringed planet, a game of tic-tac-toe plays itself out a move at a time, a face blinks, and a little boat sails along a wavy line at the foot of the page, with a star, a cube, and sparkles in between. The lines are redrawn a few times a second, each time a hair differently, like hand-drawn animation. Move the pointer and the paper plane leaves its planet to circle it, and press to send a red ring across the page. With quiet sound: a still room and the scratch of a pen.',
+    alt: 'A sheet of white ruled notebook paper with a red margin line and blue ballpoint doodles: a waving stick figure, a star, a red hatched heart, a cube, a ringed planet with a paper plane, a tic-tac-toe game, a smiling face, and a small boat on a wavy line',
+    shader: true,
+    tint: '#f6f5ef',
+    opacity: 0.38,
+    roles: { accent: '#2440b3', danger: '#c53030', success: '#2f7d4f', warning: '#a86a12', pro: '#5a4fb0' },
+    anchors: { 'surface-0': '#eceae2', 'surface-1': '#f6f5ef', 'surface-2': '#fbfaf6', 'text-primary': '#22252e', 'text-secondary': '#444856', 'text-muted': '#62677a' },
+    sound: {
+      ambience: {
+        reverb: 0.3,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.12, filter: { type: 'bandpass', hz: 220, to: 420 }, tremolo: { hz: 0.05, depth: 0.4 } },
+          { wave: 'pink', scatter: 0.25, attack: 0.015, release: 0.14, gain: 0.055, filter: { type: 'bandpass', hz: 3000 } },
+          { wave: 'sine', notes: ['D5', 'E5', 'G5', 'A5', 'B5'], scatter: 0.03, attack: 0.004, release: 1.2, gain: 0.07 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.2, layers: [{ wave: 'pink', attack: 0.008, release: 0.1, gain: 0.24, filter: { type: 'bandpass', hz: 2800 } }, { wave: 'sine', notes: ['G5', 'A5', 'B5'], attack: 0.004, release: 0.35, gain: 0.12 }] },
+        send: { reverb: 0.2, layers: [{ wave: 'pink', attack: 0.02, release: 0.25, gain: 0.2, filter: { type: 'bandpass', hz: 900, to: 2600 } }] },
+        done: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D5', 'G5', 'B5'], step: 0.11, attack: 0.004, release: 1.1, gain: 0.15 }] },
+        ask: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['B5', 'G5', 'B5'], step: 0.13, attack: 0.003, release: 0.5, gain: 0.16 }] },
+        error: { reverb: 0.2, layers: [{ wave: 'sine', notes: ['D4'], glide: -5, attack: 0.01, release: 0.5, gain: 0.26 }] },
+      },
+    },
   },
   {
     // A light theme drawn live: needs the app in light mode.

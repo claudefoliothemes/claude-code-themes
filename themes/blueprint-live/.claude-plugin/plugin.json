@@ -1,0 +1,15 @@
+{
+  "name": "blueprint-live",
+  "version": "0.1.0",
+  "description": "A sheet of blueprint paper, ruled in a fine grid inside a drawn border, with a machine drafted on it by hand in white pencil and kept moving live on your graphics card: two gears in mesh that turn, a connecting rod driving a piston up and down a cylinder drawn in section, a wind turbine on a lattice tower with its blades going around, an airship crossing the top of the sheet, and a title block in the corner. The lines are redrawn a few times a second, each time a hair differently, like hand-drawn animation. Move the pointer and an amber crosshair goes with it right across the sheet, and press to send a ring out from it. With quiet sound: a still drafting room, pencil strokes, and a soft tick.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

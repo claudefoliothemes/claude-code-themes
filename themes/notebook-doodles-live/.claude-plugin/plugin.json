@@ -1,0 +1,15 @@
+{
+  "name": "notebook-doodles-live",
+  "version": "0.1.0",
+  "description": "A light theme: a sheet of ruled notebook paper with the doodles of a long class on it in blue ballpoint and a red pen, kept moving live on your graphics card. A stick figure walks and waves, a heart beats, a paper plane flies around a ringed planet, a game of tic-tac-toe plays itself out a move at a time, a face blinks, and a little boat sails along a wavy line at the foot of the page, with a star, a cube, and sparkles in between. The lines are redrawn a few times a second, each time a hair differently, like hand-drawn animation. Move the pointer and the paper plane leaves its planet to circle it, and press to send a red ring across the page. With quiet sound: a still room and the scratch of a pen.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

@@ -807,6 +807,22 @@
       }
     },
     {
+      "name": "blueprint-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/blueprint-live-0.1.0.zip",
+        "sha256": "ab6f68794c0617921f7b7f662e25aef5890832db94d9f40af6e9ac37113246b0"
+      }
+    },
+    {
+      "name": "notebook-doodles-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/notebook-doodles-live-0.1.0.zip",
+        "sha256": "015c90f4faa26a165e13268827951ee9f63b171c199b4ce41f5183557035e547"
+      }
+    },
+    {
       "name": "morning-light",
       "source": {
         "source": "archive",
