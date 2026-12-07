@@ -1,0 +1,15 @@
+{
+  "name": "ninja-village-live",
+  "version": "0.1.0",
+  "description": "A hidden ninja village at dusk, drawn live on your graphics card: a great sandstone cliff with five giant faces carved into it, trees along its top against a sunset sky, rows of houses under roofs of red, teal, ochre, and slate tile with windows coming on one by one, a tiered tower with green roofs, a string of paper lanterns across the rooftops, chimney smoke, birds, and leaves blowing through on the wind. Move the pointer over the margins to blow the leaves away from it and make the lanterns and windows flare, and press to send a gust through them. With quiet sound: an evening wind, soft plucked notes, and a far bell.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

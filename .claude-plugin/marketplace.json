@@ -815,6 +815,22 @@
       }
     },
     {
+      "name": "ninja-village-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/ninja-village-live-0.1.0.zip",
+        "sha256": "c5558532dc5aa049cc01caca292a9f3cfa21799c149ef92c06b9976928ddd146"
+      }
+    },
+    {
+      "name": "christmas-chalkboard-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/christmas-chalkboard-live-0.1.0.zip",
+        "sha256": "a3174e2fbc36dad3ed7af9428276579594507f811948c0e4375747159dc2ad48"
+      }
+    },
+    {
       "name": "notebook-doodles-live",
       "source": {
         "source": "archive",

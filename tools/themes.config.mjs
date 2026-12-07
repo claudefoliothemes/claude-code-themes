@@ -1360,6 +1360,62 @@ export const THEMES = [
     },
   },
   {
+    name: 'ninja-village-live',
+    label: 'Ninja Village Live',
+    description: 'A hidden ninja village at dusk, drawn live on your graphics card: a great sandstone cliff with five giant faces carved into it, trees along its top against a sunset sky, rows of houses under roofs of red, teal, ochre, and slate tile with windows coming on one by one, a tiered tower with green roofs, a string of paper lanterns across the rooftops, chimney smoke, birds, and leaves blowing through on the wind. Move the pointer over the margins to blow the leaves away from it and make the lanterns and windows flare, and press to send a gust through them. With quiet sound: an evening wind, soft plucked notes, and a far bell.',
+    alt: 'An anime-style village at dusk under an orange sandstone cliff with five large carved stone faces, trees along the cliff top, colorful tiled rooftops with lit windows, a green-roofed tower, and a string of glowing paper lanterns',
+    shader: true,
+    tint: '#140f1c',
+    opacity: 0.42,
+    roles: { accent: '#ffb04a', danger: '#ff7a7a', success: '#8fdc9c', warning: '#ffc56b', pro: '#c4a8ff' },
+    anchors: { 'surface-0': '#17111f', 'surface-1': '#1d1627', 'surface-2': '#241c30', 'surface-3': '#2b2239', 'text-primary': '#f6efe6', 'text-secondary': '#d9cdc4', 'text-muted': '#a3958f' },
+    sound: {
+      ambience: {
+        reverb: 0.6,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.2, filter: { type: 'bandpass', hz: 260, to: 620 }, tremolo: { hz: 0.07, depth: 0.5 } },
+          { wave: 'sine', notes: ['D5', 'F5', 'G5', 'A5', 'C6'], scatter: 0.05, attack: 0.004, release: 1.6, gain: 0.08 },
+          { wave: 'sine', notes: ['D3'], scatter: 0.008, attack: 0.01, release: 3.2, gain: 0.1 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['A5', 'C6', 'D6'], attack: 0.003, release: 0.4, gain: 0.16 }] },
+        send: { reverb: 0.4, layers: [{ wave: 'pink', attack: 0.03, release: 0.3, gain: 0.2, filter: { type: 'bandpass', hz: 700, to: 2200 } }, { wave: 'sine', notes: ['D5', 'A5'], step: 0.08, attack: 0.003, release: 0.4, gain: 0.14 }] },
+        done: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['D5', 'F5', 'A5', 'D6'], step: 0.12, attack: 0.004, release: 1.4, gain: 0.15 }] },
+        ask: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['A5', 'G5', 'A5'], step: 0.14, attack: 0.003, release: 0.6, gain: 0.16 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -4, attack: 0.01, release: 0.8, gain: 0.3 }] },
+      },
+    },
+  },
+  {
+    name: 'christmas-chalkboard-live',
+    label: 'Christmas Chalkboard Live',
+    description: 'A black chalkboard in a wooden frame with Christmas chalked over it in white, red, green, and gold, drawn live on your graphics card: a string of colored bulbs looped along the top that glow and fade each at its own pace, a brick fireplace with a flickering fire, two stockings, a garland with berries, and two candles on the mantel, a Christmas tree in scalloped tiers with ornaments, twinkling lights, a star, and presents under it, and chalk snowflakes coming down. The lines are redrawn a few times a second, each time a hair differently, like hand-drawn animation. Move the pointer and a chalk circle goes with it and the bulbs near it brighten, and press to send a ring of chalk across the board. With quiet sound: a hushed room, a crackle from the fire, and soft bells.',
+    alt: 'A black chalkboard in a wooden frame with a chalk drawing of a string of red, green, and gold Christmas lights, a red brick fireplace with a fire, stockings, a garland, and candles, a green Christmas tree with ornaments, a gold star, and presents, and white snowflakes',
+    shader: true,
+    tint: '#0c0d0f',
+    opacity: 0.4,
+    roles: { accent: '#fad96b', danger: '#ff7a7a', success: '#80db85', warning: '#ffc56b', pro: '#8cccf8' },
+    anchors: { 'surface-0': '#0f1012', 'surface-1': '#151619', 'surface-2': '#1b1c20', 'surface-3': '#212327', 'text-primary': '#f2f2ec', 'text-secondary': '#d0d1cb', 'text-muted': '#979a96' },
+    sound: {
+      ambience: {
+        reverb: 0.5,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.16, filter: { type: 'bandpass', hz: 160, to: 340 }, tremolo: { hz: 0.05, depth: 0.4 } },
+          { wave: 'pink', scatter: 0.5, attack: 0.001, release: 0.04, gain: 0.07, filter: { type: 'bandpass', hz: 2600 } },
+          { wave: 'sine', notes: ['C6', 'E6', 'G6', 'C7'], scatter: 0.04, attack: 0.003, release: 1.6, gain: 0.06 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.3, layers: [{ wave: 'pink', attack: 0.002, release: 0.09, gain: 0.24, filter: { type: 'bandpass', hz: 2600 } }, { wave: 'sine', notes: ['E6', 'G6'], attack: 0.003, release: 0.5, gain: 0.13 }] },
+        send: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['G5', 'C6', 'E6'], step: 0.07, attack: 0.003, release: 0.5, gain: 0.15 }] },
+        done: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['C6', 'E6', 'G6', 'C7'], step: 0.11, attack: 0.003, release: 1.5, gain: 0.14 }] },
+        ask: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['G6', 'E6', 'G6'], step: 0.14, attack: 0.003, release: 0.6, gain: 0.15 }] },
+        error: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['C4'], glide: -5, attack: 0.01, release: 0.5, gain: 0.28 }] },
+      },
+    },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',
