@@ -325,6 +325,13 @@ for (const t of THEMES) {
   if (media !== 1 || !svg.includes('@media (prefers-reduced-motion:reduce)')) failures.push(`${t.name}: an @media rule other than reduced-motion`)
   if (svg.includes('shape-rendering')) failures.push(`${t.name}: shape-rendering`)
   if (svg.length > 131072) failures.push(`${t.name}: ${svg.length} characters, over 131072`)
+  // A tag that names an attribute twice is not valid SVG: the app refuses the whole picture,
+  // and the theme's animation with it. Two themes shipped that way before this check.
+  for (const tag of svg.match(/<[a-zA-Z][^<>]*>/g) ?? []) {
+    const names = [...tag.matchAll(/\s([a-zA-Z_:][-a-zA-Z0-9_:.]*)\s*=\s*("[^"]*"|'[^']*')/g)].map((m) => m[1])
+    const twice = names.find((n, i) => names.indexOf(n) !== i)
+    if (twice) { failures.push(`${t.name}: the attribute ${twice} appears twice in ${tag.slice(0, 80)}`); break }
+  }
   t.svg = svg
 }
 if (failures.length) {

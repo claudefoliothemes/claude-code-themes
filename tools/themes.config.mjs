@@ -1390,6 +1390,7 @@ export const THEMES = [
   {
     name: 'christmas-chalkboard-live',
     label: 'Christmas Chalkboard Live',
+    version: '0.1.1', // its own version: 0.1.1 fixed the fallback picture, which named attributes twice and was refused by the app
     description: 'A black chalkboard in a wooden frame with Christmas chalked over it in white, red, green, and gold, drawn live on your graphics card: a string of colored bulbs looped along the top that glow and fade each at its own pace, a brick fireplace with a flickering fire, two stockings, a garland with berries, and two candles on the mantel, a Christmas tree in scalloped tiers with ornaments, twinkling lights, a star, and presents under it, and chalk snowflakes coming down. The lines are redrawn a few times a second, each time a hair differently, like hand-drawn animation. Move the pointer and a chalk circle goes with it and the bulbs near it brighten, and press to send a ring of chalk across the board. With quiet sound: a hushed room, a crackle from the fire, and soft bells.',
     alt: 'A black chalkboard in a wooden frame with a chalk drawing of a string of red, green, and gold Christmas lights, a red brick fireplace with a fire, stockings, a garland, and candles, a green Christmas tree with ornaments, a gold star, and presents, and white snowflakes',
     shader: true,

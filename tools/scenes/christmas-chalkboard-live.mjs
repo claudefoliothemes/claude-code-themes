@@ -8,7 +8,9 @@ import { H, W, f, rng, svgDoc } from './_lib.mjs'
 
 export default function scene() {
   const rnd = rng(0xc0a1)
-  const chalk = (colour, width = 3.4) => `fill="none" stroke="${colour}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".9"`
+  // One helper writes every attribute once: a tag that repeats an attribute is not valid SVG, and
+  // the app then refuses the whole picture.
+  const chalk = (colour, width = 3.4, fill = 'none', opacity = 0.9) => `fill="${fill}" stroke="${colour}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="${opacity}"`
   const WHITE = '#eeeeea', RED = '#f55751', GREEN = '#80db85', GOLD = '#fad96b'
   let wire = `M22 80`
   const bulbs = [[], [], []]
@@ -31,16 +33,16 @@ export default function scene() {
     body:
       `<rect width="${W}" height="${H}" fill="url(#x-slate)"/><ellipse cx="900" cy="330" rx="700" ry="90" fill="#fff" fill-opacity=".03"/>` +
       `<path d="${wire}" ${chalk(WHITE, 2.6)}/>` +
-      `<g ${chalk(RED)} fill="${RED}" fill-opacity=".5" style="animation:x-a 1.4s steps(14,end) infinite alternate">${bulbs[0].join('')}</g>` +
-      `<g ${chalk(GREEN)} fill="${GREEN}" fill-opacity=".5" style="animation:x-a 1.9s steps(19,end) infinite alternate">${bulbs[1].join('')}</g>` +
-      `<g ${chalk(GOLD)} fill="${GOLD}" fill-opacity=".5" style="animation:x-a 2.3s steps(23,end) infinite alternate">${bulbs[2].join('')}</g>` +
-      `<path d="${bricks}" ${chalk(RED, 2.4)} stroke-opacity=".7"/>` +
+      `<g ${chalk(RED, 3.4, RED)} fill-opacity=".5" style="animation:x-a 1.4s steps(14,end) infinite alternate">${bulbs[0].join('')}</g>` +
+      `<g ${chalk(GREEN, 3.4, GREEN)} fill-opacity=".5" style="animation:x-a 1.9s steps(19,end) infinite alternate">${bulbs[1].join('')}</g>` +
+      `<g ${chalk(GOLD, 3.4, GOLD)} fill-opacity=".5" style="animation:x-a 2.3s steps(23,end) infinite alternate">${bulbs[2].join('')}</g>` +
+      `<path d="${bricks}" ${chalk(RED, 2.4, 'none', 0.7)}/>` +
       `<g ${chalk(WHITE)}><path d="M262 890V590H522V890M242 590h300v-26h-300zM317 890V760a75 55 0 0 1 150 0V890" fill="#131416"/><path d="M336 868h112M342 880h104"/>` +
       `<path d="M280 564v-48h12v48M492 564v-48h12v48"/><path d="M22 892H${W - 22}"/></g>` +
-      `<g style="transform-origin:392px 878px;animation:x-fire .5s steps(5,end) infinite alternate"><path d="M340 870q10 -60 30 -70q4 30 22 -40q14 60 26 34q22 30 26 76z" ${chalk(GOLD)} fill="${GOLD}" fill-opacity=".25"/><path d="M366 870q12 -44 26 -52q12 30 24 52z" ${chalk(RED)} fill="${RED}" fill-opacity=".3"/></g>` +
-      `<g ${chalk(WHITE)} fill="${RED}" fill-opacity=".45"><path d="M311 590h32v62q0 22 -30 22q-26 0 -26 -18q0 -16 24 -18zM441 590h32v48q24 2 24 18q0 18 -26 18q-30 0 -30 -22z"/></g>` +
+      `<g style="transform-origin:392px 878px;animation:x-fire .5s steps(5,end) infinite alternate"><path d="M340 870q10 -60 30 -70q4 30 22 -40q14 60 26 34q22 30 26 76z" ${chalk(GOLD, 3.4, GOLD)} fill-opacity=".25"/><path d="M366 870q12 -44 26 -52q12 30 24 52z" ${chalk(RED, 3.4, RED)} fill-opacity=".3"/></g>` +
+      `<g ${chalk(WHITE, 3.4, RED)} fill-opacity=".45"><path d="M311 590h32v62q0 22 -30 22q-26 0 -26 -18q0 -16 24 -18zM441 590h32v48q24 2 24 18q0 18 -26 18q-30 0 -30 -22z"/></g>` +
       `<path d="${garland}" ${chalk(GREEN, 4.5)}/><g fill="${RED}">${berries}</g><path d="M286 506q-7 -12 0 -22q7 10 0 22zM498 506q-7 -12 0 -22q7 10 0 22z" fill="${GOLD}"/>` +
-      `<g ${chalk(GREEN)} fill="${GREEN}" fill-opacity=".1"><path d="${tier(800, 610, 130)}"/><path d="${tier(690, 500, 105)}"/><path d="${tier(580, 400, 80)}"/><path d="${tier(480, 315, 56)}"/></g>` +
+      `<g ${chalk(GREEN, 3.4, GREEN)} fill-opacity=".1"><path d="${tier(800, 610, 130)}"/><path d="${tier(690, 500, 105)}"/><path d="${tier(580, 400, 80)}"/><path d="${tier(480, 315, 56)}"/></g>` +
       `<path d="M1435 800v50M1461 800v50M1418 850h60l-8 40h-44z" ${chalk(WHITE)}/><path d="M1378 716l150 42M1396 628l112 -30M1412 520l82 22" ${chalk(WHITE, 2.6)} stroke-dasharray="6 9"/>` +
       balls.map(([x, y, c]) => `<circle cx="${x}" cy="${y}" r="11.5" fill="${c}" fill-opacity=".8" stroke="${c}" stroke-width="3"/>`).join('') +
       `<g style="transform-origin:1448px 285px;animation:x-a 1.2s steps(12,end) infinite alternate"><path d="M1418 285h60M1448 255v60M1429 266l38 38M1467 266l-38 38" ${chalk(GOLD, 4)}/></g>` +
