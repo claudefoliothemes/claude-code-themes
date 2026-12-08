@@ -831,6 +831,22 @@
       }
     },
     {
+      "name": "shanghai-future-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/shanghai-future-live-0.1.0.zip",
+        "sha256": "c7f29186033f497a728890d9258548618186ffb413ce08b79b8c947eba013877"
+      }
+    },
+    {
+      "name": "ink-mountains-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/ink-mountains-live-0.1.0.zip",
+        "sha256": "903ea996184e9dae18e74537a676af7ec3c35dad17b9f249175be7fb04161a3e"
+      }
+    },
+    {
       "name": "notebook-doodles-live",
       "source": {
         "source": "archive",

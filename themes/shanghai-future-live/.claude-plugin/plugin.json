@@ -1,0 +1,15 @@
+{
+  "name": "shanghai-future-live",
+  "version": "0.1.0",
+  "description": "Pudong from across the Huangpu River, some decades on, drawn live on your graphics card: the Oriental Pearl Tower with its spheres lit in colors that drift, Jin Mao Tower in gold tiers, Shanghai Tower with a band of light winding up its twist, and the Shanghai World Financial Center, over rows of towers with neon edges, lit windows, and walls of moving light. Flying traffic runs in lanes across the sky, two searchlights sweep from the tower tops, a climber rides a far-off space elevator, a maglev train crosses on the shore, and the whole city lies mirrored in the river. Move the pointer over the margins to wake the windows near it and ripple the water, and press to send a wave of light through the city. With quiet sound: a deep city hum and soft glassy tones.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

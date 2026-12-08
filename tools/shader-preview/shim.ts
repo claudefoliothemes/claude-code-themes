@@ -22,3 +22,11 @@ export const shader = (o: { passes: unknown[] }) => o.passes[o.passes.length - 1
 
 // A table is plain rows here; a row of four reads as x, y, z, w.
 export const table = (rows: number[][]) => ({ at: (i: number) => { const r = rows[Math.max(0, Math.min(rows.length - 1, Math.floor(i)))]!; return { x: r[0]!, y: r[1]!, z: r[2]!, w: r[3]! } }, length: rows.length })
+
+// The numbers a mod sets while its shader plays (`Shader`'s `values`). A preview has no mod, so a
+// clock's hands stand at eight minutes past ten, and any other name is at its low end.
+const HOUR_TURN = ((10 + 8 / 60) / 12) * 2 * Math.PI
+const MINUTE_TURN = (8 / 60) * 2 * Math.PI
+const PREVIEW_VALUES: Record<string, number> = { hourX: Math.sin(HOUR_TURN), hourY: Math.cos(HOUR_TURN), minuteX: Math.sin(MINUTE_TURN), minuteY: Math.cos(MINUTE_TURN) }
+export const values = (ranges: Record<string, readonly [number, number]>): Record<string, number> =>
+  Object.fromEntries(Object.keys(ranges).map(name => [name, PREVIEW_VALUES[name] ?? ranges[name]![0]]))

@@ -1,0 +1,15 @@
+{
+  "name": "ink-mountains-live",
+  "version": "0.1.0",
+  "description": "A light theme: a Chinese ink landscape on warm rice paper, painted live on your graphics card. Three ranges of peaks in washes of grey fade down into mist, tall stone pillars stand at either side, a pine leans from the top of one and a small pavilion with red posts sits on another, a waterfall runs down the far cliff, a pale red sun hangs over the peaks, cranes cross the sky, and a boat is poled along the water, with a red seal in the corner. Mist drifts through the valleys, and the brushwork is redrawn a few times a second, each time a hair differently. Move the pointer to part the mist around it and set rings going on the water, and press to drop ink that blooms and fades. With quiet sound: wind in the valley, a slow plucked string, and a far bell.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

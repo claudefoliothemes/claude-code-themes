@@ -125,7 +125,38 @@ const SOUND: Sound = ${toTs(t.sound)}
 // Set once a Claude Code from before theme sound has refused it.
 let isSoundRefused = false
 `
-const lifecycleFor = (t) => { const base = t.monitor ? monitorLifecycle : lifecycle; return t.sound ? soundLifecycle(base) : base }
+// A shader theme with a clock in it (config `wallClock`) sets the hands from this computer's
+// time. The shader takes them as `values`; once a minute the backdrop is asked to draw again, and
+// a redraw that changes only those numbers keeps the shader running and eases the hands on.
+const wallClockLifecycle = (text) => text.replace(START, () => `    await applyLook($)
+    if (!isTicking) {
+      isTicking = true
+      $.clock.every(60_000, () => $.ui.invalidate('ui.render'))
+    }
+
+    return next(e)
+  })`)
+const wallClockBlock = `
+// Where the scene's clock hands point at this computer's time: each hand as the two parts of its
+// direction (across, then up), which is what the shader's \`values\` take.
+const clockHands = (): { hourX: number; hourY: number; minuteX: number; minuteY: number } => {
+  const now = new Date()
+  const minute = now.getMinutes() + now.getSeconds() / 60
+  const hourTurn = (((now.getHours() % 12) + minute / 60) / 12) * 2 * Math.PI
+  const minuteTurn = (minute / 60) * 2 * Math.PI
+
+  return { hourX: Math.sin(hourTurn), hourY: Math.cos(hourTurn), minuteX: Math.sin(minuteTurn), minuteY: Math.cos(minuteTurn) }
+}
+// Set once the minute timer is running, so a second session.start does not start another.
+let isTicking = false
+`
+const lifecycleFor = (t) => {
+  if (t.wallClock && (t.monitor || !t.shader)) throw new Error(`${t.name}: wallClock is for shader themes without a monitor`)
+  const base = t.monitor ? monitorLifecycle : lifecycle
+  const withSound = t.sound ? soundLifecycle(base) : base
+
+  return t.wallClock ? wallClockLifecycle(withSound) : withSound
+}
 
 const sceneRegister = (t) => `${t.monitor ? "import { atom, read, update } from 'claude-code'\n" : ''}import type { ${t.shader ? 'ElementConstructor, ' : ''}EngineInterface, Register, ThemeSetArgs } from 'claude-code'
 
@@ -178,7 +209,7 @@ const withCalendar = (scene: string, now: Date): string => {
   return source.split('__TZ__').join(clean(tz)).split('__SEASON__').join(season)
 }
 ` : ''}
-${t.monitor ? MONITOR_TOP + '\n' : ''}${lifecycleFor(t)}
+${t.wallClock ? wallClockBlock : ''}${t.monitor ? MONITOR_TOP + '\n' : ''}${lifecycleFor(t)}
 ${t.monitor ? MONITOR_HOOKS : ''}
   // Drawn once, as a plain image (cheaper than isInteractive's frame); the scene's own CSS moves it.
   // Never redraw it on a timer: each redraw blanks the backdrop and slows the app.
@@ -197,9 +228,9 @@ ${t.shader ? `    const still = <Svg source={SCENE} alt="${t.alt}" />
     // back to it under Reduce Motion or on a weak GPU, so it is a finished picture by itself.
     // The engine finds the file by reading this source: the element must be named Shader and the
     // path written out as a string.
-    const { Shader } = $.ui.resolve(e) as unknown as { Shader?: ElementConstructor<{ module: string }> }
+    const { Shader } = $.ui.resolve(e) as unknown as { Shader?: ElementConstructor<{ module: string${t.wallClock ? '; values?: Record<string, number>' : ''} }> }
 
-    return Shader === undefined ? still : <Shader module="./shader.ts">{still}</Shader>` : `
+    return Shader === undefined ? still : <Shader module="./shader.ts"${t.wallClock ? ' values={clockHands()}' : ''}>{still}</Shader>` : `
     return <Svg source={${t.clock ? 'atLocalTime()' : 'SCENE'}} alt="${t.alt}" />`}
   })
 }

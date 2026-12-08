@@ -1417,6 +1417,34 @@ export const THEMES = [
     },
   },
   {
+    name: 'shanghai-future-live',
+    label: 'Future Shanghai Live',
+    description: 'Pudong from across the Huangpu River, some decades on, drawn live on your graphics card: the Oriental Pearl Tower with its spheres lit in colors that drift, Jin Mao Tower in gold tiers, Shanghai Tower with a band of light winding up its twist, and the Shanghai World Financial Center, over rows of towers with neon edges, lit windows, and walls of moving light. Flying traffic runs in lanes across the sky, two searchlights sweep from the tower tops, a climber rides a far-off space elevator, a maglev train crosses on the shore, and the whole city lies mirrored in the river. Move the pointer over the margins to wake the windows near it and ripple the water, and press to send a wave of light through the city. With quiet sound: a deep city hum and soft glassy tones.',
+    alt: 'A futuristic Shanghai skyline at night across a river, with the Oriental Pearl Tower glowing violet, a gold tiered tower, a tall twisted glass tower with a cyan band of light, a blue tower with an opening at its top, neon-edged buildings, streaks of flying traffic, and reflections in the water',
+    shader: true,
+    tint: '#0a0720',
+    opacity: 0.42,
+    roles: { accent: '#39e6ff', danger: '#ff5a7a', success: '#5fe0a0', warning: '#ffc34d', pro: '#ff5ac8' },
+    anchors: { 'surface-0': '#0b0822', 'surface-1': '#100c2c', 'surface-2': '#161136', 'surface-3': '#1c1640', 'text-primary': '#f1f0ff', 'text-secondary': '#cfcbe8', 'text-muted': '#9690bb' },
+    sound: {
+      ambience: {
+        reverb: 0.6,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.18, filter: { type: 'bandpass', hz: 90, to: 220 }, tremolo: { hz: 0.06, depth: 0.4 } },
+          { wave: 'sine', drone: true, notes: ['D2'], gain: 0.06 },
+          { wave: 'sine', notes: ['D5', 'F#5', 'A5', 'C#6', 'E6'], scatter: 0.04, attack: 0.02, release: 2.2, gain: 0.06 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['A5', 'E6'], attack: 0.003, release: 0.3, gain: 0.16 }] },
+        send: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D5', 'A5', 'D6'], step: 0.06, attack: 0.003, release: 0.4, gain: 0.15 }] },
+        done: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['D5', 'F#5', 'A5', 'E6'], step: 0.11, attack: 0.004, release: 1.5, gain: 0.15 }] },
+        ask: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['E6', 'A5', 'E6'], step: 0.13, attack: 0.003, release: 0.6, gain: 0.16 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',
@@ -1545,6 +1573,36 @@ export const THEMES = [
     opacity: 0.6,
     roles: { accent: '#1f6fd0', danger: '#c53030', success: '#2f855a', warning: '#b7791f', pro: '#6b46c1' },
     anchors: { 'surface-0': '#e6f0fa', 'surface-1': '#f2f8fd', 'surface-2': '#f9fcfe', 'text-primary': '#16263a', 'text-secondary': '#384a60', 'text-muted': '#54667c' },
+  },
+  {
+    // A light theme drawn live: needs the app in light mode.
+    name: 'ink-mountains-live',
+    label: 'Ink Mountains Live',
+    mode: 'light',
+    description: 'A light theme: a Chinese ink landscape on warm rice paper, painted live on your graphics card. Three ranges of peaks in washes of grey fade down into mist, tall stone pillars stand at either side, a pine leans from the top of one and a small pavilion with red posts sits on another, a waterfall runs down the far cliff, a pale red sun hangs over the peaks, cranes cross the sky, and a boat is poled along the water, with a red seal in the corner. Mist drifts through the valleys, and the brushwork is redrawn a few times a second, each time a hair differently. Move the pointer to part the mist around it and set rings going on the water, and press to drop ink that blooms and fades. With quiet sound: wind in the valley, a slow plucked string, and a far bell.',
+    alt: 'A Chinese ink wash landscape on cream paper with grey mountain ranges in mist, dark stone pillars, a pine tree, a small pavilion with red posts, a pale red sun, cranes, a small boat on the water, and a red seal',
+    shader: true,
+    tint: '#f3eedd',
+    opacity: 0.3,
+    roles: { accent: '#b3392a', danger: '#c53030', success: '#2f7d4f', warning: '#a86a12', pro: '#4a4f9e' },
+    anchors: { 'surface-0': '#e8e1cc', 'surface-1': '#f3eedd', 'surface-2': '#faf6ea', 'text-primary': '#1f2024', 'text-secondary': '#42444b', 'text-muted': '#62646c' },
+    sound: {
+      ambience: {
+        reverb: 0.65,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.16, filter: { type: 'bandpass', hz: 240, to: 560 }, tremolo: { hz: 0.06, depth: 0.5 } },
+          { wave: 'sine', notes: ['D4', 'E4', 'G4', 'A4', 'C5', 'D5'], scatter: 0.04, attack: 0.003, release: 2.2, gain: 0.09 },
+          { wave: 'sine', notes: ['D3'], scatter: 0.007, attack: 0.01, release: 3.5, gain: 0.09 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['A4', 'C5', 'D5'], attack: 0.003, release: 0.5, gain: 0.16 }] },
+        send: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D4', 'A4'], step: 0.09, attack: 0.003, release: 0.6, gain: 0.16 }] },
+        done: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['D4', 'G4', 'A4', 'D5'], step: 0.13, attack: 0.004, release: 1.6, gain: 0.15 }] },
+        ask: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['A4', 'G4', 'A4'], step: 0.15, attack: 0.003, release: 0.7, gain: 0.16 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -4, attack: 0.01, release: 0.8, gain: 0.28 }] },
+      },
+    },
   },
   {
     // A light theme drawn live: needs the app in light mode.
