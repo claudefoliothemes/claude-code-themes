@@ -1,0 +1,15 @@
+{
+  "name": "rune-stones-live",
+  "version": "0.1.0",
+  "description": "A ring of standing stones on a northern moor at night, drawn live on your graphics card: each stone is cut with a column of runes that glow blue-green, the light climbing each stone in a slow pulse, under a full moon and stars, with far mountains, mist drifting along the ground, and motes of light rising out of the grass. Move the pointer over the margins and the runes near it flare, and press to send a ring across the moor that lights each rune as it passes. With quiet sound: wind over the moor, a low drone, and far glassy tones.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

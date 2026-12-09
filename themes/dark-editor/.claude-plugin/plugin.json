@@ -1,0 +1,15 @@
+{
+  "name": "dark-editor",
+  "version": "0.1.0",
+  "description": "A still theme in the colors of a familiar code editor in its default dark look: a charcoal gray page, slightly lighter side panels, soft gray text, and blue accents, with green, gold, red, and purple for the role colors. Nothing moves, so it costs nothing to run.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

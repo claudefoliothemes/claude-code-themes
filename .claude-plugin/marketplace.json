@@ -839,6 +839,22 @@
       }
     },
     {
+      "name": "rune-stones-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/rune-stones-live-0.1.0.zip",
+        "sha256": "650cded9166eccd1d76b55236dab730dd03d009d369cd0c4f238192794ba5fdc"
+      }
+    },
+    {
+      "name": "dark-editor",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/dark-editor-0.1.0.zip",
+        "sha256": "466f21a77d756a25692157f7e0edfa4dacb2a17bfa8fc999ef1200145e6f631a"
+      }
+    },
+    {
       "name": "ink-mountains-live",
       "source": {
         "source": "archive",

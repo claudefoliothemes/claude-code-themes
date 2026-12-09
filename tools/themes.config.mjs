@@ -1445,6 +1445,34 @@ export const THEMES = [
     },
   },
   {
+    name: 'rune-stones-live',
+    label: 'Rune Stones Live',
+    description: 'A ring of standing stones on a northern moor at night, drawn live on your graphics card: each stone is cut with a column of runes that glow blue-green, the light climbing each stone in a slow pulse, under a full moon and stars, with far mountains, mist drifting along the ground, and motes of light rising out of the grass. Move the pointer over the margins and the runes near it flare, and press to send a ring across the moor that lights each rune as it passes. With quiet sound: wind over the moor, a low drone, and far glassy tones.',
+    alt: 'Five dark standing stones on a misty moor at night under a full moon, each carved with a column of glowing blue-green runes',
+    shader: true,
+    tint: '#060d14',
+    opacity: 0.4,
+    roles: { accent: '#48f2e6', danger: '#ff6b7a', success: '#7fe0a0', warning: '#ffcf6b', pro: '#a8b4ff' },
+    anchors: { 'surface-0': '#07101a', 'surface-1': '#0b1622', 'surface-2': '#101d2b', 'surface-3': '#152434', 'text-primary': '#eaf6f6', 'text-secondary': '#c2d6d8', 'text-muted': '#8aa3a8' },
+    sound: {
+      ambience: {
+        reverb: 0.7,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.2, filter: { type: 'bandpass', hz: 200, to: 520 }, tremolo: { hz: 0.07, depth: 0.55 } },
+          { wave: 'sine', drone: true, notes: ['E2'], gain: 0.07 },
+          { wave: 'sine', notes: ['E5', 'G5', 'B5', 'D6'], scatter: 0.03, attack: 0.05, release: 3, gain: 0.06 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['B5', 'E6'], attack: 0.004, release: 0.5, gain: 0.15 }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['E5', 'B5'], step: 0.09, attack: 0.004, release: 0.6, gain: 0.15 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['E5', 'G5', 'B5', 'E6'], step: 0.13, attack: 0.005, release: 1.8, gain: 0.14 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['D6', 'B5', 'D6'], step: 0.15, attack: 0.004, release: 0.7, gain: 0.15 }] },
+        error: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['E3'], glide: -4, attack: 0.01, release: 0.8, gain: 0.28 }] },
+      },
+    },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',
@@ -1675,6 +1703,17 @@ export const THEMES = [
     opacity: 0.6,
     roles: { accent: '#b5602a', danger: '#c53030', success: '#2f855a', warning: '#b7791f', pro: '#6b46c1' },
     anchors: { 'surface-0': '#efe7da', 'surface-1': '#f7f1e7', 'surface-2': '#fcf9f3', 'text-primary': '#2a2420', 'text-secondary': '#4d443c', 'text-muted': '#665c52' },
+  },
+  {
+    // A still theme in the colours of a code editor's default dark look: no scene.
+    name: 'dark-editor',
+    label: 'Dark Editor',
+    description: 'A still theme in the colors of a familiar code editor in its default dark look: a charcoal gray page, slightly lighter side panels, soft gray text, and blue accents, with green, gold, red, and purple for the role colors. Nothing moves, so it costs nothing to run.',
+    ground: { color: '#1e1e1e' },
+    tint: '#1e1e1e',
+    opacity: 0.7,
+    roles: { accent: '#3794ff', danger: '#f14c4c', success: '#89d185', warning: '#cca700', pro: '#c586c0' },
+    anchors: { 'surface-0': '#1e1e1e', 'surface-1': '#252526', 'surface-2': '#2d2d30', 'surface-3': '#333333', 'text-primary': '#d4d4d4', 'text-secondary': '#bbbbbb', 'text-muted': '#a0a0a0' },
   },
   {
     // A still, true-black theme for OLED screens: no scene, so black pixels stay off.
