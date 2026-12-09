@@ -1473,6 +1473,36 @@ export const THEMES = [
     },
   },
   {
+    name: 'new-year-live',
+    label: 'New Year Live',
+    description: 'New Year fireworks over a city at night, drawn live on your graphics card: shells climb on a trail of sparks and burst into rings of color that hang, droop, and fade, each one a different color and place from the last. A clock tower keeps the real time on your computer, so its hands reach twelve when yours do, and a sign spells HAPPY NEW YEAR in gold, rose, and blue light that chases along its letters, over a skyline of lit windows. Move the pointer and it carries a sparkler, and press to send up a burst right where it is. With quiet sound: a far crowd, soft booms, and bells.',
+    alt: 'Fireworks bursting in gold, green, and violet over a night skyline, with a lit HAPPY NEW YEAR sign at the left and a clock tower with a glowing face at the right',
+    shader: true,
+    wallClock: true,
+    tint: '#0a0718',
+    opacity: 0.4,
+    roles: { accent: '#ffd15c', danger: '#ff6b7a', success: '#7fe0a0', warning: '#ffb84d', pro: '#c9a6ff' },
+    anchors: { 'surface-0': '#0b0819', 'surface-1': '#100c22', 'surface-2': '#16112c', 'surface-3': '#1c1636', 'text-primary': '#f6f1ff', 'text-secondary': '#d4cbe6', 'text-muted': '#9d93b8' },
+    sound: {
+      ambience: {
+        reverb: 0.7,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.16, filter: { type: 'bandpass', hz: 300, to: 900 }, tremolo: { hz: 0.09, depth: 0.5 } },
+          { wave: 'pink', scatter: 0.28, attack: 0.004, release: 0.9, gain: 0.16, filter: { type: 'lowpass', hz: 140 } },
+          { wave: 'pink', scatter: 0.5, attack: 0.001, release: 0.05, gain: 0.05, filter: { type: 'bandpass', hz: 3600 } },
+          { wave: 'sine', notes: ['C6', 'E6', 'G6'], scatter: 0.02, attack: 0.003, release: 2, gain: 0.05 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'pink', attack: 0.003, release: 0.5, gain: 0.3, filter: { type: 'lowpass', hz: 180 } }, { wave: 'pink', attack: 0.001, release: 0.25, gain: 0.12, filter: { type: 'bandpass', hz: 3200 } }] },
+        send: { reverb: 0.5, layers: [{ wave: 'pink', attack: 0.05, release: 0.35, gain: 0.2, filter: { type: 'bandpass', hz: 600, to: 2600 } }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['C5', 'E5', 'G5', 'C6'], step: 0.12, attack: 0.004, release: 1.8, gain: 0.15 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['G5', 'E5', 'G5'], step: 0.14, attack: 0.003, release: 0.7, gain: 0.16 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['C3'], glide: -4, attack: 0.01, release: 0.8, gain: 0.28 }] },
+      },
+    },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',

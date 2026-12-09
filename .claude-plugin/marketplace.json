@@ -847,6 +847,14 @@
       }
     },
     {
+      "name": "new-year-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/new-year-live-0.1.0.zip",
+        "sha256": "75b12a786f677a73d5abdaa8c49339d5b16f4e6b3da4071f33d037aab6679c26"
+      }
+    },
+    {
       "name": "dark-editor",
       "source": {
         "source": "archive",

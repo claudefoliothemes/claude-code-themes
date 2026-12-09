@@ -1,0 +1,15 @@
+{
+  "name": "new-year-live",
+  "version": "0.1.0",
+  "description": "New Year fireworks over a city at night, drawn live on your graphics card: shells climb on a trail of sparks and burst into rings of color that hang, droop, and fade, each one a different color and place from the last. A clock tower keeps the real time on your computer, so its hands reach twelve when yours do, and a sign spells HAPPY NEW YEAR in gold, rose, and blue light that chases along its letters, over a skyline of lit windows. Move the pointer and it carries a sparkler, and press to send up a burst right where it is. With quiet sound: a far crowd, soft booms, and bells.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

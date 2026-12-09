@@ -30,3 +30,6 @@ const MINUTE_TURN = (8 / 60) * 2 * Math.PI
 const PREVIEW_VALUES: Record<string, number> = { hourX: Math.sin(HOUR_TURN), hourY: Math.cos(HOUR_TURN), minuteX: Math.sin(MINUTE_TURN), minuteY: Math.cos(MINUTE_TURN) }
 export const values = (ranges: Record<string, readonly [number, number]>): Record<string, number> =>
   Object.fromEntries(Object.keys(ranges).map(name => [name, PREVIEW_VALUES[name] ?? ranges[name]![0]]))
+
+// The angle of a direction, as the shader's two-argument atan gives it.
+export const atan = (y: number, x: number) => Math.atan2(y, x)
