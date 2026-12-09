@@ -855,6 +855,14 @@
       }
     },
     {
+      "name": "solarized-editor",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/solarized-editor-0.1.0.zip",
+        "sha256": "21e5251ea79cfce09d719d219d8ec5b283c85e503b36007f588368389527d7eb"
+      }
+    },
+    {
       "name": "ink-mountains-live",
       "source": {
         "source": "archive",

@@ -1716,6 +1716,17 @@ export const THEMES = [
     anchors: { 'surface-0': '#1e1e1e', 'surface-1': '#252526', 'surface-2': '#2d2d30', 'surface-3': '#333333', 'text-primary': '#d4d4d4', 'text-secondary': '#bbbbbb', 'text-muted': '#a0a0a0' },
   },
   {
+    // A still theme in the Solarized Dark palette (Ethan Schoonover, MIT), as a code editor wears it: no scene.
+    name: 'solarized-editor',
+    label: 'Solarized Editor',
+    description: 'A still theme in the Solarized Dark palette, the deep blue-green many people run their code editor in: a dark teal page, slightly lighter panels, soft gray-green text, and cyan accents, with its green, yellow, red, and violet for the role colors. Nothing moves, so it costs nothing to run.',
+    ground: { color: '#002b36' },
+    tint: '#002b36',
+    opacity: 0.7,
+    roles: { accent: '#2aa198', danger: '#f0605d', success: '#a4b82a', warning: '#d2a21a', pro: '#8c90dd' },
+    anchors: { 'surface-0': '#002b36', 'surface-1': '#04323d', 'surface-2': '#073642', 'surface-3': '#0d4250', 'text-primary': '#d5dcdc', 'text-secondary': '#a9b7b7', 'text-muted': '#8fa3a5' },
+  },
+  {
     // A still, true-black theme for OLED screens: no scene, so black pixels stay off.
     name: 'oled-black',
     label: 'OLED Black',

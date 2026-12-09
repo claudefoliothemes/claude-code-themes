@@ -1,0 +1,15 @@
+{
+  "name": "solarized-editor",
+  "version": "0.1.0",
+  "description": "A still theme in the Solarized Dark palette, the deep blue-green many people run their code editor in: a dark teal page, slightly lighter panels, soft gray-green text, and cyan accents, with its green, yellow, red, and violet for the role colors. Nothing moves, so it costs nothing to run.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
