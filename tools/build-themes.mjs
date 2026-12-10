@@ -356,6 +356,9 @@ for (const t of THEMES) {
   if (media !== 1 || !svg.includes('@media (prefers-reduced-motion:reduce)')) failures.push(`${t.name}: an @media rule other than reduced-motion`)
   if (svg.includes('shape-rendering')) failures.push(`${t.name}: shape-rendering`)
   if (svg.length > 131072) failures.push(`${t.name}: ${svg.length} characters, over 131072`)
+  // The app reads a slash and an asterisk side by side as the start of a comment and refuses the
+  // whole picture. A scene made of text characters can hold that pair by accident.
+  if (svg.includes('/*') || svg.includes('*/')) failures.push(`${t.name}: a slash next to an asterisk, which the app reads as a comment`)
   // A tag that names an attribute twice is not valid SVG: the app refuses the whole picture,
   // and the theme's animation with it. Two themes shipped that way before this check.
   for (const tag of svg.match(/<[a-zA-Z][^<>]*>/g) ?? []) {

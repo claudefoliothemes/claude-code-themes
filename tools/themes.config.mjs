@@ -1615,6 +1615,62 @@ export const THEMES = [
     },
   },
   {
+    name: 'ascii-campfire-live',
+    label: 'ASCII Campfire Live',
+    description: 'A camp at night drawn entirely in the characters of a terminal, live on your graphics card: a fire of dots, colons, plus signs, and at signs that climbs and breaks apart, logs of equals signs, sparks that are single asterisks, pines built from slashes, hashes, and carets, a tent, far mountains of slashes and backslashes, grass of commas and quotes, and stars that are periods and plus signs under a moon of letter Os. The fire lights what stands near it, and its light wavers. Hold the pointer in the flames to feed them, move it anywhere else and it is a lantern that lights the characters around it, and press to throw a puff of fire up. With quiet sound: a crackling fire, night air, and a few soft notes.',
+    alt: 'A night campsite drawn in text characters: an orange fire of symbols, green pine trees made of slashes and hashes, a tent, blue mountain outlines, stars, and a moon of letter Os on a black background',
+    shader: true,
+    tint: '#05060a',
+    opacity: 0.36,
+    roles: { accent: '#ffa63d', danger: '#ff5f56', success: '#5fd97a', warning: '#ffd166', pro: '#9fb4f2' },
+    anchors: { 'surface-0': '#07080d', 'surface-1': '#0b0d14', 'surface-2': '#10121b', 'surface-3': '#151823', 'text-primary': '#f1efe6', 'text-secondary': '#cfccc0', 'text-muted': '#96958c' },
+    sound: {
+      ambience: {
+        reverb: 0.35,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.2, filter: { type: 'bandpass', hz: 700, to: 2600 }, tremolo: { hz: 9, depth: 0.75 } },
+          { wave: 'pink', drone: true, gain: 0.12, filter: { type: 'bandpass', hz: 160, to: 380 }, tremolo: { hz: 0.07, depth: 0.5 } },
+          { wave: 'sine', notes: ['A3', 'C4', 'E4', 'G4', 'A4'], scatter: 0.02, attack: 0.02, release: 2.6, gain: 0.06 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.3, layers: [{ wave: 'pink', attack: 0.002, release: 0.12, gain: 0.2, filter: { type: 'bandpass', hz: 2400 } }, { wave: 'sine', notes: ['E5'], attack: 0.003, release: 0.3, gain: 0.1 }] },
+        send: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['A4', 'C5', 'E5'], step: 0.08, attack: 0.004, release: 0.5, gain: 0.15 }] },
+        done: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['A4', 'C5', 'E5', 'A5'], step: 0.13, attack: 0.006, release: 1.6, gain: 0.14 }] },
+        ask: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['E5', 'G5'], step: 0.2, attack: 0.004, release: 0.8, gain: 0.16 }] },
+        error: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['A2'], glide: -5, attack: 0.01, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
+    name: 'split-flap-live',
+    label: 'Split-Flap Live',
+    description: 'The departure board of an old airport, the kind built of rows of little hinged flaps, drawn live on your graphics card, where every flight goes somewhere worth going today: Deep Work, First Draft, Small Wins, Tests Passing, Ship It, Log Off, Good Rest, each with a time, a gate, and a status in white, amber, or green. Every few seconds the board moves up a line: the flaps of one row at a time fall over in a wave from left to right, each old top half tipping forward over the new one, and the next flight shows. The lamp over the board follows your pointer, and a press sends a wave of flaps falling out from the spot. With quiet sound: the hum of a big hall and the clatter of flaps.',
+    alt: 'A dark split-flap departure board titled DEPARTURES with rows such as DEEP WORK, FIRST DRAFT, and SMALL WINS, each with a time, a gate, and a status like ON TIME, BOARDING in amber, or LANDED in green',
+    shader: true,
+    tint: '#06070a',
+    opacity: 0.64,
+    roles: { accent: '#ffb833', danger: '#ff5f56', success: '#73eb80', warning: '#ffd166', pro: '#8fb8ff' },
+    anchors: { 'surface-0': '#08090c', 'surface-1': '#0c0e12', 'surface-2': '#111318', 'surface-3': '#16191f', 'text-primary': '#f2eedd', 'text-secondary': '#d0ccbc', 'text-muted': '#989588' },
+    sound: {
+      ambience: {
+        reverb: 0.8,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.14, filter: { type: 'bandpass', hz: 180, to: 520 }, tremolo: { hz: 0.05, depth: 0.4 } },
+          { wave: 'pink', attack: 0.001, release: 0.03, gain: 0.07, scatter: 0.6, filter: { type: 'bandpass', hz: 3200 } },
+          { wave: 'sine', notes: ['G4', 'C5', 'E5'], scatter: 0.008, attack: 0.01, release: 2.5, gain: 0.04 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'pink', attack: 0.001, release: 0.05, gain: 0.22, filter: { type: 'bandpass', hz: 2800 } }, { wave: 'pink', attack: 0.03, release: 0.06, gain: 0.14, filter: { type: 'bandpass', hz: 3600 } }] },
+        send: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['G4', 'C5', 'E5'], step: 0.16, attack: 0.01, release: 0.9, gain: 0.15 }] },
+        done: { reverb: 0.8, layers: [{ wave: 'sine', notes: ['C5', 'E5', 'G5', 'C6'], step: 0.18, attack: 0.01, release: 1.8, gain: 0.14 }] },
+        ask: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['E5', 'C5'], step: 0.25, attack: 0.01, release: 1, gain: 0.16 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['C3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',

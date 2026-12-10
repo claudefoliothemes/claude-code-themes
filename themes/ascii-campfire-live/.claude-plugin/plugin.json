@@ -1,0 +1,15 @@
+{
+  "name": "ascii-campfire-live",
+  "version": "0.1.0",
+  "description": "A camp at night drawn entirely in the characters of a terminal, live on your graphics card: a fire of dots, colons, plus signs, and at signs that climbs and breaks apart, logs of equals signs, sparks that are single asterisks, pines built from slashes, hashes, and carets, a tent, far mountains of slashes and backslashes, grass of commas and quotes, and stars that are periods and plus signs under a moon of letter Os. The fire lights what stands near it, and its light wavers. Hold the pointer in the flames to feed them, move it anywhere else and it is a lantern that lights the characters around it, and press to throw a puff of fire up. With quiet sound: a crackling fire, night air, and a few soft notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

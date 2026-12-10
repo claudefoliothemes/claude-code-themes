@@ -1,0 +1,15 @@
+{
+  "name": "split-flap-live",
+  "version": "0.1.0",
+  "description": "The departure board of an old airport, the kind built of rows of little hinged flaps, drawn live on your graphics card, where every flight goes somewhere worth going today: Deep Work, First Draft, Small Wins, Tests Passing, Ship It, Log Off, Good Rest, each with a time, a gate, and a status in white, amber, or green. Every few seconds the board moves up a line: the flaps of one row at a time fall over in a wave from left to right, each old top half tipping forward over the new one, and the next flight shows. The lamp over the board follows your pointer, and a press sends a wave of flaps falling out from the spot. With quiet sound: the hum of a big hall and the clatter of flaps.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

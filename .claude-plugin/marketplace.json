@@ -887,6 +887,22 @@
       }
     },
     {
+      "name": "ascii-campfire-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/ascii-campfire-live-0.1.0.zip",
+        "sha256": "34e3ff16c9448a46bcdecb838c978745ad54c51347fba5a6f14b8db20cc40357"
+      }
+    },
+    {
+      "name": "split-flap-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/split-flap-live-0.1.0.zip",
+        "sha256": "46db867ae65a9e6e33f38b20cff46dde35e46db1e6eaf7cbf869f88504186967"
+      }
+    },
+    {
       "name": "dark-editor",
       "source": {
         "source": "archive",

@@ -44,8 +44,9 @@ ihdr[9] = 2
 // A shader whose buffers remember (a fluid, a trail) has to be played, not just asked: it is
 // stepped at 30 frames a second from a few seconds before the first frame, on buffers 1.5 times
 // coarser than the app's to keep the run to minutes. A small buffer that is a plain function of
-// time needs none of this and is worked out as it is read.
-const played = draw.advance !== undefined && draw.texels !== undefined && draw.texels() > 4096
+// time (a row of fireflies, say, under 1024 texels) needs none of this and is worked out as it
+// is read.
+const played = draw.advance !== undefined && draw.texels !== undefined && draw.texels() > 1024
 const STEP = 1 / 30
 let clock = Math.max(0, Number(start) - 14)
 if (played) preview.coarse = 1.5
