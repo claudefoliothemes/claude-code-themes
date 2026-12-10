@@ -1,0 +1,15 @@
+{
+  "name": "frosted-window-live",
+  "version": "0.1.0",
+  "description": "A village on a snowy night seen through a cold window, drawn live on your graphics card: houses with lit windows under snow, a Christmas tree in the square, street lamps, a string of colored bulbs, and snow coming down. Frost has grown in from the edges of the glass in feathers, and where it lies the village behind is blurred, so every lamp and bulb swells into a soft disc of light. The frost is alive, creeping in and drawing back as the night turns colder and warmer. Hold the pointer on the glass and its warmth melts a clear patch to look through, then watch the frost grow back from the rim; press to breathe on the glass and fog a wide hole in the ice. With quiet sound: a soft winter wind and far bells.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

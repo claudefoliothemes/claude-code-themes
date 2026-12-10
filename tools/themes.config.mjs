@@ -1587,6 +1587,34 @@ export const THEMES = [
     },
   },
   {
+    name: 'frosted-window-live',
+    label: 'Frosted Window Live',
+    description: 'A village on a snowy night seen through a cold window, drawn live on your graphics card: houses with lit windows under snow, a Christmas tree in the square, street lamps, a string of colored bulbs, and snow coming down. Frost has grown in from the edges of the glass in feathers, and where it lies the village behind is blurred, so every lamp and bulb swells into a soft disc of light. The frost is alive, creeping in and drawing back as the night turns colder and warmer. Hold the pointer on the glass and its warmth melts a clear patch to look through, then watch the frost grow back from the rim; press to breathe on the glass and fog a wide hole in the ice. With quiet sound: a soft winter wind and far bells.',
+    alt: 'A snowy village at night with lit windows, a Christmas tree, street lamps, and colored string lights, seen through a window with feathery frost around the edges that blurs the lights behind it',
+    shader: true,
+    tint: '#070a18',
+    opacity: 0.42,
+    roles: { accent: '#ffc56b', danger: '#ff6b6b', success: '#6fdc8c', warning: '#ffd27a', pro: '#9db8ff' },
+    anchors: { 'surface-0': '#090c1d', 'surface-1': '#0d1126', 'surface-2': '#12172f', 'surface-3': '#171d38', 'text-primary': '#f2f4ff', 'text-secondary': '#cdd3ea', 'text-muted': '#959dbd' },
+    sound: {
+      ambience: {
+        reverb: 0.7,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.24, filter: { type: 'bandpass', hz: 260, to: 700 }, tremolo: { hz: 0.07, depth: 0.6 } },
+          { wave: 'sine', drone: true, notes: ['D2'], gain: 0.05 },
+          { wave: 'sine', notes: ['D5', 'F#5', 'A5', 'B5', 'D6'], scatter: 0.025, attack: 0.004, release: 3, gain: 0.06 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['A5', 'D6', 'F#6'], step: 0.03, attack: 0.003, release: 0.7, gain: 0.15 }, { wave: 'pink', attack: 0.02, release: 0.4, gain: 0.07, filter: { type: 'bandpass', hz: 1800 } }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['D5', 'A5', 'D6'], step: 0.08, attack: 0.004, release: 0.6, gain: 0.15 }] },
+        done: { reverb: 0.8, layers: [{ wave: 'sine', notes: ['D5', 'F#5', 'A5', 'D6'], step: 0.14, attack: 0.006, release: 2, gain: 0.14 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['A5', 'E6'], step: 0.2, attack: 0.004, release: 0.9, gain: 0.16 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',

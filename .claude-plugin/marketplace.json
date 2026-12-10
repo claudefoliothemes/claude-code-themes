@@ -879,6 +879,14 @@
       }
     },
     {
+      "name": "frosted-window-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/frosted-window-live-0.1.0.zip",
+        "sha256": "5365664636ac5881bd99cad94dd3ffd6161acbdea10e3a97c69655720816532b"
+      }
+    },
+    {
       "name": "dark-editor",
       "source": {
         "source": "archive",
