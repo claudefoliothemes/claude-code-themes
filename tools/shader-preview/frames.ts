@@ -1,14 +1,15 @@
 // node tools/shader-preview/frames.ts <shader name> <out dir> <count> [fps] [start seconds]
 // Runs a theme shader on the CPU and writes <count> PNG frames (f000.png ...), so a preview can
 // show what the shader draws without the app or a GPU. It works for the shaders in this repo
-// because they are written with plain numbers; ./shim.ts stands in for 'claude-code/shader'.
+// because they are written with plain numbers; ./shim.ts stands in for 'claude-code/shader',
+// buffers that last between frames included.
 // Run with a Node that strips TypeScript types (22.18 or newer).
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import { crc32, deflateSync } from 'node:zlib'
 
-import { setTime, size } from './shim.ts'
+import { preview, setTime, size } from './shim.ts'
 
 const HERE = dirname(fileURLToPath(import.meta.url))
 const [name, outDir, count = '1', fps = '10', start = '20.05'] = process.argv.slice(2)
@@ -17,7 +18,8 @@ if (!name || !outDir) throw new Error('usage: frames.ts <shader name> <out dir> 
 // The shader imports 'claude-code/shader'; a copy that imports the stand-in runs here.
 const copy = join(HERE, `_${name}.ts`)
 writeFileSync(copy, readFileSync(join(HERE, '..', 'shaders', `${name}.ts`), 'utf8').replaceAll("'claude-code/shader'", "'./shim.ts'"))
-const draw = (await import(pathToFileURL(copy).href)).default as (p: { point: { x: number; y: number }; px: number }) => number[]
+type Draw = ((p: { point: { x: number; y: number }; px: number }) => number[]) & { advance?: (seconds: number) => void; texels?: () => number }
+const draw = (await import(pathToFileURL(copy).href)).default as Draw
 rmSync(copy)
 
 // The preview window is 1600 x 1000 points; the frames are drawn at 1280 x 800.
@@ -39,8 +41,25 @@ ihdr.writeUInt32BE(H, 4)
 ihdr[8] = 8
 ihdr[9] = 2
 
+// A shader whose buffers remember (a fluid, a trail) has to be played, not just asked: it is
+// stepped at 30 frames a second from a few seconds before the first frame, on buffers 1.5 times
+// coarser than the app's to keep the run to minutes. A small buffer that is a plain function of
+// time needs none of this and is worked out as it is read.
+const played = draw.advance !== undefined && draw.texels !== undefined && draw.texels() > 4096
+const STEP = 1 / 30
+let clock = Math.max(0, Number(start) - 14)
+if (played) preview.coarse = 1.5
+const playTo = (seconds: number) => {
+  while (clock < seconds - 1e-6) {
+    clock = Math.min(seconds, clock + STEP)
+    setTime(clock)
+    draw.advance!(STEP)
+  }
+}
+
 mkdirSync(outDir, { recursive: true })
 for (let i = 0; i < Number(count); i++) {
+  if (played) playTo(Number(start) + i / Number(fps))
   setTime(Number(start) + i / Number(fps))
   const raw = Buffer.alloc((W * 3 + 1) * H)
   for (let j = 0; j < H; j++) for (let k = 0; k < W; k++) {

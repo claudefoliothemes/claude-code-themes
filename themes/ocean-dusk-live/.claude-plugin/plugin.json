@@ -1,0 +1,15 @@
+{
+  "name": "ocean-dusk-live",
+  "version": "0.1.0",
+  "description": "The open sea a few minutes after sunset, drawn live on your graphics card as a small 3D scene: the sun low on the horizon, a band of orange under mauve and deep blue, long clouds lit pink from below, the first stars, and a far sailboat. The swell mirrors the whole sky the way real water does, more the flatter you look across it, with a broken path of gold running from the sun to the foot of the window and the far water fading into the glow. Move the pointer over the water to set off slow ripples around it, and press to send one ring out across the swell. With quiet sound: slow surf, a low drone, and a far bell.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

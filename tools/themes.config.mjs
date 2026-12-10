@@ -1503,6 +1503,62 @@ export const THEMES = [
     },
   },
   {
+    name: 'liquid-light-live',
+    label: 'Liquid Light Live',
+    description: 'Colored ink turning in dark water, worked out live on your graphics card as a real fluid: ribbons of magenta, violet, cyan, green, and gold fold around each other and never repeat, with a wet shine along their edges and a soft glow around the brightest parts, like the oil-and-water light shows of the sixties. The colors drift around the wheel over a few minutes. Move the pointer over the margins to drag the water along and leave a ribbon of color behind it, and press to drop a bloom of ink that pushes the rest outward; a stir keeps turning long after the pointer has left. With quiet sound: a low warm drone and slow glassy tones.',
+    alt: 'Glossy ribbons of green, cyan, violet, and magenta ink swirling and folding into each other in dark water',
+    shader: true,
+    tint: '#06050f',
+    opacity: 0.5,
+    roles: { accent: '#4fe3d2', danger: '#ff6b8a', success: '#6fe08a', warning: '#ffd06b', pro: '#c58bff' },
+    anchors: { 'surface-0': '#08071a', 'surface-1': '#0d0b22', 'surface-2': '#12102b', 'surface-3': '#181534', 'text-primary': '#f3f1ff', 'text-secondary': '#d0cce6', 'text-muted': '#9891b8' },
+    sound: {
+      ambience: {
+        reverb: 0.75,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.14, filter: { type: 'bandpass', hz: 140, to: 360 }, tremolo: { hz: 0.05, depth: 0.5 } },
+          { wave: 'sine', drone: true, notes: ['C2'], gain: 0.07 },
+          { wave: 'sine', notes: ['G4', 'C5', 'D5', 'E5', 'G5', 'B5'], scatter: 0.035, attack: 0.4, release: 3.5, gain: 0.07 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['E5', 'G5', 'B5'], glide: -2, attack: 0.004, release: 0.7, gain: 0.17 }, { wave: 'pink', attack: 0.004, release: 0.18, gain: 0.08, filter: { type: 'bandpass', hz: 700 } }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['C5', 'G5', 'D6'], step: 0.08, attack: 0.004, release: 0.6, gain: 0.15 }] },
+        done: { reverb: 0.8, layers: [{ wave: 'sine', notes: ['C5', 'E5', 'G5', 'B5'], step: 0.14, attack: 0.01, release: 2, gain: 0.14 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['G5', 'D6'], step: 0.2, attack: 0.004, release: 0.9, gain: 0.16 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['C3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
+    name: 'ocean-dusk-live',
+    label: 'Ocean Dusk Live',
+    description: 'The open sea a few minutes after sunset, drawn live on your graphics card as a small 3D scene: the sun low on the horizon, a band of orange under mauve and deep blue, long clouds lit pink from below, the first stars, and a far sailboat. The swell mirrors the whole sky the way real water does, more the flatter you look across it, with a broken path of gold running from the sun to the foot of the window and the far water fading into the glow. Move the pointer over the water to set off slow ripples around it, and press to send one ring out across the swell. With quiet sound: slow surf, a low drone, and a far bell.',
+    alt: 'A calm sea at dusk with the sun low on an orange horizon, a gold path of light on the rippled water, pink clouds, stars in a deep blue sky, and a small sailboat in silhouette',
+    shader: true,
+    tint: '#0a0a18',
+    opacity: 0.46,
+    roles: { accent: '#ffb061', danger: '#ff6b7a', success: '#7fd9a8', warning: '#ffd27a', pro: '#b9a4ff' },
+    anchors: { 'surface-0': '#0b0c1e', 'surface-1': '#101127', 'surface-2': '#151630', 'surface-3': '#1b1c3a', 'text-primary': '#f7f1e8', 'text-secondary': '#d6cfdc', 'text-muted': '#9d97b4' },
+    sound: {
+      ambience: {
+        reverb: 0.6,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.3, filter: { type: 'bandpass', hz: 300, to: 900 }, tremolo: { hz: 0.09, depth: 0.7 } },
+          { wave: 'pink', drone: true, gain: 0.1, filter: { type: 'bandpass', hz: 120, to: 260 }, tremolo: { hz: 0.05, depth: 0.5 } },
+          { wave: 'sine', notes: ['A4', 'E5'], scatter: 0.012, attack: 0.004, release: 3.2, gain: 0.05 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['A5', 'E5'], glide: -3, attack: 0.003, release: 0.5, gain: 0.17 }, { wave: 'pink', attack: 0.004, release: 0.25, gain: 0.1, filter: { type: 'bandpass', hz: 900 } }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['E5', 'A5', 'C#6'], step: 0.09, attack: 0.004, release: 0.6, gain: 0.15 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['A4', 'E5', 'A5', 'C#6'], step: 0.14, attack: 0.008, release: 1.8, gain: 0.14 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['E5', 'B5'], step: 0.2, attack: 0.004, release: 0.9, gain: 0.16 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['A2'], glide: -5, attack: 0.01, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',
