@@ -1559,6 +1559,34 @@ export const THEMES = [
     },
   },
   {
+    name: 'firefly-night-live',
+    label: 'Firefly Night Live',
+    description: 'A cedar forest on a summer night, drawn live on your graphics card the way a long exposure shows it: deep blue-green air, mist between the trunks, ferns along the ground, and fireflies everywhere low over it. Each light stays where it was for a few seconds, so a firefly that winks while it hovers leaves a bright dot, one that winks on the wing leaves a row of dashes, and the ones that glow as they fly draw long curling lines, all in the yellow-green of the real thing, with far ones winking deeper in the wood. Move the pointer and the fireflies nearby drift over and circle it, and press to scatter them, all flashing at once. With quiet sound: crickets, a low night hum, and soft chimes.',
+    alt: 'Yellow-green firefly trails and dots low among dark cedar trunks in a misty blue-green forest at night',
+    shader: true,
+    tint: '#040d0e',
+    opacity: 0.4,
+    roles: { accent: '#c9ee5c', danger: '#ff7a6b', success: '#7fe08f', warning: '#ffd76b', pro: '#9fd0ff' },
+    anchors: { 'surface-0': '#06110f', 'surface-1': '#0a1816', 'surface-2': '#0e1f1c', 'surface-3': '#132623', 'text-primary': '#eef6ea', 'text-secondary': '#c9d8cb', 'text-muted': '#8fa69a' },
+    sound: {
+      ambience: {
+        reverb: 0.5,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.12, filter: { type: 'bandpass', hz: 180, to: 420 }, tremolo: { hz: 0.06, depth: 0.5 } },
+          { wave: 'pink', drone: true, gain: 0.035, filter: { type: 'bandpass', hz: 4200, to: 5200 }, tremolo: { hz: 7, depth: 0.9 } },
+          { wave: 'sine', notes: ['E5', 'G5', 'A5', 'B5', 'D6'], scatter: 0.03, attack: 0.02, release: 2.4, gain: 0.05 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['B5', 'E6', 'G6'], step: 0.03, attack: 0.003, release: 0.5, gain: 0.15 }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['E5', 'A5', 'B5'], step: 0.08, attack: 0.004, release: 0.6, gain: 0.15 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['E5', 'G5', 'B5', 'E6'], step: 0.13, attack: 0.006, release: 1.8, gain: 0.14 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['A5', 'D6'], step: 0.2, attack: 0.004, release: 0.9, gain: 0.16 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['E3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',

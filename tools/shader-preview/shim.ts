@@ -101,7 +101,11 @@ class Buf {
     else { const lo = Math.floor(l), f = l - lo; this.bilinear(this.level(lo), uv, out, 1 - f); if (f > 0) this.bilinear(this.level(lo + 1), uv, out, f) }
     return vec4(out[0]!, out[1]!, out[2]!, out[3]!)
   }
+  baked = false
   step() {
+    // A buffer made once is worked out on its first frame and kept.
+    if (this.o.once && this.baked) return
+    this.baked = true
     const [w, h] = this.dims()
     if (!this.tex || this.tex.w !== w || this.tex.h !== h) this.tex = { w, h, d: new Float32Array(w * h * 4) }
     for (let n = 0; n < (this.o.repeat ?? 1); n++) {

@@ -1,0 +1,15 @@
+{
+  "name": "firefly-night-live",
+  "version": "0.1.0",
+  "description": "A cedar forest on a summer night, drawn live on your graphics card the way a long exposure shows it: deep blue-green air, mist between the trunks, ferns along the ground, and fireflies everywhere low over it. Each light stays where it was for a few seconds, so a firefly that winks while it hovers leaves a bright dot, one that winks on the wing leaves a row of dashes, and the ones that glow as they fly draw long curling lines, all in the yellow-green of the real thing, with far ones winking deeper in the wood. Move the pointer and the fireflies nearby drift over and circle it, and press to scatter them, all flashing at once. With quiet sound: crickets, a low night hum, and soft chimes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
