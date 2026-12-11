@@ -1,0 +1,15 @@
+{
+  "name": "knit-sweater-live",
+  "version": "0.1.0",
+  "description": "The front of a Nordic winter sweater, close enough to count the stitches, knitted live on your graphics card: bands of snowflakes on deep red, pines under gold stars on midnight blue, reindeer on forest green, and hearts, with zigzag borders between, every stitch a little V of wool with its own shadow and fuzz. Snow falls through the bands a stitch at a time, the stars on the pines glint, and the knitting breathes very slightly. Run the pointer over it and the wool under it plumps up and catches the light, and press to send a ring out through the stitches. With quiet sound: a fire in the next room and a few soft bells.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

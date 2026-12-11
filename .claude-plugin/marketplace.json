@@ -919,6 +919,30 @@
       }
     },
     {
+      "name": "knit-sweater-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/knit-sweater-live-0.1.0.zip",
+        "sha256": "0b73b07a650c3752e995616ad4d10d61c2a53e6fd1f5da210af9495dfa5c3f8a"
+      }
+    },
+    {
+      "name": "fairy-lights-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/fairy-lights-live-0.1.0.zip",
+        "sha256": "7be013ad5afd2776cec7bd8a96f2a95abb63e60ffcc5e6a8c788ada42b3a5453"
+      }
+    },
+    {
+      "name": "linocut-cabin-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/linocut-cabin-live-0.1.0.zip",
+        "sha256": "efeb992aa6e8b455cd06b9e3366ffd1fb03c986023366198e7ffb6bbff9e8512"
+      }
+    },
+    {
       "name": "dark-editor",
       "source": {
         "source": "archive",

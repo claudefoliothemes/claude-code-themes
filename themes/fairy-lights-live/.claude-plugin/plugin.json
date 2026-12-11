@@ -1,0 +1,15 @@
+{
+  "name": "fairy-lights-live",
+  "version": "0.1.0",
+  "description": "Strings of warm lights seen the way a camera sees them when it is focused on something else, drawn live on your graphics card: big soft discs of gold and amber, a few rose and pale blue, in four depths, each with the bright rim an out-of-focus light has, drifting slowly past each other and glimmering. Two strings hang across in focus, their small bulbs sharp against the blur. Bring the pointer near and the lights around it pull into focus, shrinking to bright points, and press to send a ripple of brightness out through all of them. Quiet and uncluttered behind your work. With quiet sound: a warm hum and slow, soft tones.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "linocut-cabin-live",
+  "version": "0.1.0",
+  "description": "A cabin in the snow on a clear night, printed live on your graphics card as if from a carved block: black ink wherever the knife left the block alone, cream paper wherever it cut. The sky is cut in rings around a full moon, the stars are small four-pointed nicks, the far hill and the snow are ruled with contour lines, the pines carry strips of snow on their boughs, and the cabin is planked, with one window printed in orange that also falls on the snow outside. The smoke is a ribbon of curling lines that climbs and drifts, the rings in the sky spread very slowly, and snow comes down. The pointer is a lantern that prints a patch of orange rays wherever it goes, and a press sends one orange ring out over the print. With quiet sound: wind in the pines, and a slow low tune.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
