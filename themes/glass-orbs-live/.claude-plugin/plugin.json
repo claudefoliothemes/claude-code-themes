@@ -1,0 +1,15 @@
+{
+  "name": "glass-orbs-live",
+  "version": "0.1.0",
+  "description": "Seven balls of clear glass drifting in the dark over slow pools of colored light, drawn live on your graphics card: violet, teal, coral, and blue that move and trade places. Each ball is a real lens. It turns the light behind it upside down and bends it, splits its edges a little into colors, and carries a bright window of a highlight, a thin bright rim, and a faint glow where it gathers light beneath itself. The pointer is an eighth ball that goes where you take it, the others ease out of its way, and a press swells it for a moment. Calm and uncluttered behind your work. With quiet sound: a soft low hum and glassy tones.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

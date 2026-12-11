@@ -1,0 +1,15 @@
+{
+  "name": "paper-mountains-live",
+  "version": "0.1.0",
+  "description": "A light theme: a mountain valley at sundown, cut from colored paper and stacked, drawn live on your graphics card. A round sun in rings of paler and paler paper, two clouds, and eight ranges one in front of another, peach and coral at the back, rose and violet in the middle, slate blue at the front where the pines are. Every sheet throws a soft shadow on the one behind and has the tooth of paper in it. Move the pointer and the whole stack shifts with it, near sheets further than far ones, the way layers do when you move your head, and press to make the sheets bob. With quiet sound: soft wind, and a few warm notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

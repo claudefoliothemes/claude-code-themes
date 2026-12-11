@@ -903,6 +903,22 @@
       }
     },
     {
+      "name": "koi-pond-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/koi-pond-live-0.1.0.zip",
+        "sha256": "c655904f312905929624c863b60513e506daf1d7efafbb119e5fd513574dc2fa"
+      }
+    },
+    {
+      "name": "glass-orbs-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/glass-orbs-live-0.1.0.zip",
+        "sha256": "8bd80ce260e5845019ce219b1701e355a7fac092e1f2a4790e9155c2a5bd4434"
+      }
+    },
+    {
       "name": "dark-editor",
       "source": {
         "source": "archive",
@@ -916,6 +932,14 @@
         "source": "archive",
         "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/solarized-editor-0.1.0.zip",
         "sha256": "21e5251ea79cfce09d719d219d8ec5b283c85e503b36007f588368389527d7eb"
+      }
+    },
+    {
+      "name": "paper-mountains-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/paper-mountains-live-0.1.0.zip",
+        "sha256": "89eee2d026ee77ffb9abdc421c55af08cb5369470c8f756d7b1e0ac5cf538b70"
       }
     },
     {

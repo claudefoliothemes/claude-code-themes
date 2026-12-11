@@ -1671,6 +1671,62 @@ export const THEMES = [
     },
   },
   {
+    name: 'koi-pond-live',
+    label: 'Koi Pond Live',
+    description: 'A garden pond seen from straight above at dusk, drawn live on your graphics card: dark green water with a net of light moving on the bottom, lily pads around the edges, three of them in flower, and six koi that really swim, each with its own coat: white with red, all gold, white with red and black, black on white, and orange. Their bodies bend as they go, their tails fan, and they keep clear of each other and of the banks. Bring the pointer to the water and the koi come over and circle it, the way they come to a hand with food, while slow rings spread from it; press and they dart away from the spot. With quiet sound: still water, a far wind chime, and a plop now and then.',
+    alt: 'Six koi in white, red, gold, black, and orange swimming in dark green water seen from above, with lily pads and pink lotus flowers around the edges',
+    shader: true,
+    tint: '#04100f',
+    opacity: 0.4,
+    roles: { accent: '#ff8a4a', danger: '#ff6b6b', success: '#5fd98f', warning: '#ffd166', pro: '#8fd3e8' },
+    anchors: { 'surface-0': '#061412', 'surface-1': '#0a1b19', 'surface-2': '#0f2320', 'surface-3': '#142b27', 'text-primary': '#f0f6ee', 'text-secondary': '#cadacf', 'text-muted': '#8ea89c' },
+    sound: {
+      ambience: {
+        reverb: 0.7,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.12, filter: { type: 'bandpass', hz: 240, to: 620 }, tremolo: { hz: 0.06, depth: 0.5 } },
+          { wave: 'sine', notes: ['D5', 'E5', 'G5', 'A5', 'B5', 'D6'], scatter: 0.022, attack: 0.004, release: 3.2, gain: 0.07 },
+          { wave: 'sine', notes: ['G2', 'A2'], scatter: 0.006, glide: -7, attack: 0.004, release: 0.35, gain: 0.1 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['G5', 'B5'], glide: -2, attack: 0.003, release: 0.5, gain: 0.16 }, { wave: 'pink', attack: 0.004, release: 0.2, gain: 0.08, filter: { type: 'bandpass', hz: 1100 } }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['D5', 'G5', 'B5'], step: 0.08, attack: 0.004, release: 0.6, gain: 0.15 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['D5', 'G5', 'B5'], step: 0.14, attack: 0.008, release: 1.8, gain: 0.14 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['G5', 'B5'], step: 0.2, attack: 0.004, release: 0.9, gain: 0.16 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
+    name: 'glass-orbs-live',
+    label: 'Glass Orbs Live',
+    description: 'Seven balls of clear glass drifting in the dark over slow pools of colored light, drawn live on your graphics card: violet, teal, coral, and blue that move and trade places. Each ball is a real lens. It turns the light behind it upside down and bends it, splits its edges a little into colors, and carries a bright window of a highlight, a thin bright rim, and a faint glow where it gathers light beneath itself. The pointer is an eighth ball that goes where you take it, the others ease out of its way, and a press swells it for a moment. Calm and uncluttered behind your work. With quiet sound: a soft low hum and glassy tones.',
+    alt: 'Clear glass spheres with bright highlights floating over soft pools of violet, teal, coral, and blue light on a dark background',
+    shader: true,
+    tint: '#05060c',
+    opacity: 0.44,
+    roles: { accent: '#3fd6c4', danger: '#ff6b7a', success: '#5fd98f', warning: '#ffd166', pro: '#b48cff' },
+    anchors: { 'surface-0': '#07080f', 'surface-1': '#0b0d17', 'surface-2': '#10121e', 'surface-3': '#151826', 'text-primary': '#f2f3fb', 'text-secondary': '#cfd2e4', 'text-muted': '#969ab4' },
+    sound: {
+      ambience: {
+        reverb: 0.8,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.1, filter: { type: 'bandpass', hz: 150, to: 380 }, tremolo: { hz: 0.05, depth: 0.5 } },
+          { wave: 'sine', drone: true, notes: ['E2'], gain: 0.06 },
+          { wave: 'sine', notes: ['E5', 'G#5', 'B5', 'C#6', 'E6'], scatter: 0.025, attack: 0.01, release: 3.4, gain: 0.07 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['G#5', 'B5'], glide: -2, attack: 0.003, release: 0.5, gain: 0.16 }, { wave: 'pink', attack: 0.004, release: 0.2, gain: 0.08, filter: { type: 'bandpass', hz: 1100 } }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['E5', 'G#5', 'B5'], step: 0.08, attack: 0.004, release: 0.6, gain: 0.15 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['E5', 'G#5', 'B5'], step: 0.14, attack: 0.008, release: 1.8, gain: 0.14 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['G#5', 'B5'], step: 0.2, attack: 0.004, release: 0.9, gain: 0.16 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',
@@ -1799,6 +1855,35 @@ export const THEMES = [
     opacity: 0.6,
     roles: { accent: '#1f6fd0', danger: '#c53030', success: '#2f855a', warning: '#b7791f', pro: '#6b46c1' },
     anchors: { 'surface-0': '#e6f0fa', 'surface-1': '#f2f8fd', 'surface-2': '#f9fcfe', 'text-primary': '#16263a', 'text-secondary': '#384a60', 'text-muted': '#54667c' },
+  },
+  {
+    // A light theme drawn live: needs the app in light mode.
+    name: 'paper-mountains-live',
+    label: 'Paper Mountains Live',
+    mode: 'light',
+    description: 'A light theme: a mountain valley at sundown, cut from colored paper and stacked, drawn live on your graphics card. A round sun in rings of paler and paler paper, two clouds, and eight ranges one in front of another, peach and coral at the back, rose and violet in the middle, slate blue at the front where the pines are. Every sheet throws a soft shadow on the one behind and has the tooth of paper in it. Move the pointer and the whole stack shifts with it, near sheets further than far ones, the way layers do when you move your head, and press to make the sheets bob. With quiet sound: soft wind, and a few warm notes.',
+    alt: 'Layered paper-cut mountains in peach, coral, rose, violet, and slate blue under a pale paper sun and two paper clouds, each layer with a soft shadow',
+    shader: true,
+    tint: '#fbf3e6',
+    opacity: 0.34,
+    roles: { accent: '#c2452f', danger: '#c53030', success: '#2f7d4f', warning: '#a86a12', pro: '#5a4a9e' },
+    anchors: { 'surface-0': '#f1e6d4', 'surface-1': '#f8f0e2', 'surface-2': '#fdf8ee', 'text-primary': '#221d24', 'text-secondary': '#463f4a', 'text-muted': '#665f6a' },
+    sound: {
+      ambience: {
+        reverb: 0.6,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.14, filter: { type: 'bandpass', hz: 280, to: 760 }, tremolo: { hz: 0.06, depth: 0.55 } },
+          { wave: 'sine', notes: ['C4', 'E4', 'G4', 'A4', 'C5', 'E5'], scatter: 0.02, attack: 0.02, release: 2.8, gain: 0.07 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['E5', 'G5'], glide: -2, attack: 0.003, release: 0.5, gain: 0.16 }, { wave: 'pink', attack: 0.004, release: 0.2, gain: 0.08, filter: { type: 'bandpass', hz: 1100 } }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['C5', 'E5', 'G5'], step: 0.08, attack: 0.004, release: 0.6, gain: 0.15 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['C5', 'E5', 'G5'], step: 0.14, attack: 0.008, release: 1.8, gain: 0.14 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['E5', 'G5'], step: 0.2, attack: 0.004, release: 0.9, gain: 0.16 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.28 }] },
+      },
+    },
   },
   {
     // A light theme drawn live: needs the app in light mode.

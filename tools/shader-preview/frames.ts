@@ -17,7 +17,13 @@ if (!name || !outDir) throw new Error('usage: frames.ts <shader name> <out dir> 
 
 // The shader imports 'claude-code/shader'; a copy that imports the stand-in runs here.
 const copy = join(HERE, `_${name}.ts`)
-writeFileSync(copy, readFileSync(join(HERE, '..', 'shaders', `${name}.ts`), 'utf8').replaceAll("'claude-code/shader'", "'./shim.ts'"))
+const source = readFileSync(join(HERE, '..', 'shaders', `${name}.ts`), 'utf8')
+writeFileSync(copy, source.replaceAll("'claude-code/shader'", "'./shim.ts'"))
+// A buffer that reads itself (it names its type to do so) has to be played, however small.
+const remembers = [...source.matchAll(/const (\w+): Buffer = buffer\(/g)].some((m) => {
+  const body = source.slice(m.index, source.indexOf('\n})', m.index))
+  return body.includes(`${m[1]}.at(`) || body.includes(`${m[1]}.sample(`)
+})
 type Draw = ((p: { point: { x: number; y: number }; px: number }) => number[]) & { advance?: (seconds: number) => void; texels?: () => number }
 const draw = (await import(pathToFileURL(copy).href)).default as Draw
 rmSync(copy)
@@ -46,7 +52,7 @@ ihdr[9] = 2
 // coarser than the app's to keep the run to minutes. A small buffer that is a plain function of
 // time (a row of fireflies, say, under 1024 texels) needs none of this and is worked out as it
 // is read.
-const played = draw.advance !== undefined && draw.texels !== undefined && draw.texels() > 1024
+const played = draw.advance !== undefined && draw.texels !== undefined && (remembers || draw.texels() > 1024)
 const STEP = 1 / 30
 let clock = Math.max(0, Number(start) - 14)
 if (played) preview.coarse = 1.5

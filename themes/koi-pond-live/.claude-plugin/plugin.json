@@ -1,0 +1,15 @@
+{
+  "name": "koi-pond-live",
+  "version": "0.1.0",
+  "description": "A garden pond seen from straight above at dusk, drawn live on your graphics card: dark green water with a net of light moving on the bottom, lily pads around the edges, three of them in flower, and six koi that really swim, each with its own coat: white with red, all gold, white with red and black, black on white, and orange. Their bodies bend as they go, their tails fan, and they keep clear of each other and of the banks. Bring the pointer to the water and the koi come over and circle it, the way they come to a hand with food, while slow rings spread from it; press and they dart away from the spot. With quiet sound: still water, a far wind chime, and a plop now and then.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
