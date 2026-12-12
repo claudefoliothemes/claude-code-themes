@@ -1,0 +1,15 @@
+{
+  "name": "manga-night-live",
+  "version": "0.1.0",
+  "description": "A page from a manga, one wide panel in black ink and screentone, drawn live on your graphics card: rooftops at night under a huge full moon, a utility pole with its wires sagging across the sky, a water tank and an aerial, far blocks of flats with a few windows lit, clouds laid in dotted tone, stars that are little four-pointed glints, and a cat on the nearest roof ridge whose tail swings. Down the right-hand side run the three characters of the sound effect a manga uses for a quiet night. Clouds drift, a far window goes on or off now and then, and every so often a shooting star crosses. The pointer draws focus lines, a burst of white streaks aimed at wherever it is, and a press makes the burst bigger for a moment. With quiet sound: night air, far traffic, and a wind chime.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

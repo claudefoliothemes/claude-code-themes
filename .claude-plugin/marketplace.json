@@ -943,6 +943,22 @@
       }
     },
     {
+      "name": "orrery-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/orrery-live-0.1.0.zip",
+        "sha256": "208aa4c1bf4072fdc6e6e9f1e05fdb7054bd5df5500565c2e915e9aa15c27885"
+      }
+    },
+    {
+      "name": "manga-night-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/manga-night-live-0.1.0.zip",
+        "sha256": "30a227a2d797c44121cc70cac01379a13b6289db2121a25c1563d4874337ab5a"
+      }
+    },
+    {
       "name": "dark-editor",
       "source": {
         "source": "archive",

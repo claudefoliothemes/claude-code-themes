@@ -1811,6 +1811,62 @@ export const THEMES = [
     },
   },
   {
+    name: 'orrery-live',
+    label: 'Orrery Live',
+    description: 'The solar system as an old brass orrery would lay it out, engraved in gold on deep blue and drawn live on your graphics card: the Sun in the middle with its rays, and eight planets each on its own ring, going round at their true pace relative to each other, sped up so Earth takes a minute and Mercury a quarter of that. The Moon circles Earth, Saturn wears its ring, a belt of rubble lies between Mars and Jupiter, and a comet swings in on a long path with its tail always pointing away from the Sun. Each planet is lit on the side that faces the Sun, and a scale of ticks runs round the rim. Bring the pointer near a ring and that ring brightens, and press to send a ripple out from the Sun across the whole system. With quiet sound: a deep hum and slow tones like a music box.',
+    alt: 'A top-down diagram of the solar system in gold lines on dark blue: a rayed Sun at the center, eight planets on concentric rings, Saturn with its ring, an asteroid belt, a comet with a tail, and a ticked scale around the rim',
+    shader: true,
+    tint: '#050814',
+    opacity: 0.42,
+    roles: { accent: '#e6b85c', danger: '#ff6b6b', success: '#6fd9a0', warning: '#ffd98a', pro: '#8fb4ff' },
+    anchors: { 'surface-0': '#070b1a', 'surface-1': '#0b1022', 'surface-2': '#10162b', 'surface-3': '#151c34', 'text-primary': '#f2f0e6', 'text-secondary': '#cfd0d8', 'text-muted': '#9397ad' },
+    sound: {
+      ambience: {
+        reverb: 0.85,
+        layers: [
+          { wave: 'sine', drone: true, notes: ['C2'], gain: 0.07 },
+          { wave: 'pink', drone: true, gain: 0.07, filter: { type: 'bandpass', hz: 120, to: 300 }, tremolo: { hz: 0.04, depth: 0.5 } },
+          { wave: 'sine', notes: ['C5', 'E5', 'G5', 'B5', 'D6', 'G6'], scatter: 0.02, attack: 0.003, release: 3.4, gain: 0.06 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['G5', 'D6'], glide: -2, attack: 0.003, release: 0.5, gain: 0.16 }, { wave: 'pink', attack: 0.004, release: 0.2, gain: 0.08, filter: { type: 'bandpass', hz: 1100 } }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['C5', 'G5', 'D6'], step: 0.08, attack: 0.004, release: 0.6, gain: 0.15 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['C5', 'G5', 'D6'], step: 0.14, attack: 0.008, release: 1.8, gain: 0.14 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['G5', 'D6'], step: 0.2, attack: 0.004, release: 0.9, gain: 0.16 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
+    name: 'manga-night-live',
+    label: 'Manga Night Live',
+    description: 'A page from a manga, one wide panel in black ink and screentone, drawn live on your graphics card: rooftops at night under a huge full moon, a utility pole with its wires sagging across the sky, a water tank and an aerial, far blocks of flats with a few windows lit, clouds laid in dotted tone, stars that are little four-pointed glints, and a cat on the nearest roof ridge whose tail swings. Down the right-hand side run the three characters of the sound effect a manga uses for a quiet night. Clouds drift, a far window goes on or off now and then, and every so often a shooting star crosses. The pointer draws focus lines, a burst of white streaks aimed at wherever it is, and a press makes the burst bigger for a moment. With quiet sound: night air, far traffic, and a wind chime.',
+    alt: 'A black and white manga-style panel of rooftops at night: a large full moon with screentone shading, a utility pole and wires, apartment blocks with lit windows, a black cat sitting on a roof ridge, and Japanese sound-effect characters down the right side',
+    shader: true,
+    tint: '#07070a',
+    opacity: 0.56,
+    roles: { accent: '#f2ead8', danger: '#ff6b6b', success: '#7fd99a', warning: '#ffd98a', pro: '#b9c2ff' },
+    anchors: { 'surface-0': '#0a0a0e', 'surface-1': '#0f0f14', 'surface-2': '#14141a', 'surface-3': '#1a1a21', 'text-primary': '#f4f2ec', 'text-secondary': '#d3d0c8', 'text-muted': '#9a978f' },
+    sound: {
+      ambience: {
+        reverb: 0.6,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.14, filter: { type: 'bandpass', hz: 180, to: 520 }, tremolo: { hz: 0.06, depth: 0.5 } },
+          { wave: 'pink', drone: true, gain: 0.03, filter: { type: 'bandpass', hz: 3800, to: 4600 }, tremolo: { hz: 6, depth: 0.85 } },
+          { wave: 'sine', notes: ['E5', 'G5', 'A5', 'B5', 'D6'], scatter: 0.014, attack: 0.003, release: 2.8, gain: 0.05 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['A5', 'B5'], glide: -2, attack: 0.003, release: 0.5, gain: 0.16 }, { wave: 'pink', attack: 0.004, release: 0.2, gain: 0.08, filter: { type: 'bandpass', hz: 1100 } }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['E5', 'A5', 'B5'], step: 0.08, attack: 0.004, release: 0.6, gain: 0.15 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['E5', 'A5', 'B5'], step: 0.14, attack: 0.008, release: 1.8, gain: 0.14 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['A5', 'B5'], step: 0.2, attack: 0.004, release: 0.9, gain: 0.16 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',

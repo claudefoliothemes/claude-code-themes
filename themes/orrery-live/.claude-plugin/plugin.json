@@ -1,0 +1,15 @@
+{
+  "name": "orrery-live",
+  "version": "0.1.0",
+  "description": "The solar system as an old brass orrery would lay it out, engraved in gold on deep blue and drawn live on your graphics card: the Sun in the middle with its rays, and eight planets each on its own ring, going round at their true pace relative to each other, sped up so Earth takes a minute and Mercury a quarter of that. The Moon circles Earth, Saturn wears its ring, a belt of rubble lies between Mars and Jupiter, and a comet swings in on a long path with its tail always pointing away from the Sun. Each planet is lit on the side that faces the Sun, and a scale of ticks runs round the rim. Bring the pointer near a ring and that ring brightens, and press to send a ripple out from the Sun across the whole system. With quiet sound: a deep hum and slow tones like a music box.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
