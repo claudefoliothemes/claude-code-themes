@@ -959,6 +959,22 @@
       }
     },
     {
+      "name": "art-deco-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/art-deco-live-0.1.0.zip",
+        "sha256": "b8ceb634ee2d7aca68b3bcba223db40ea3fd864e7b33927256b4998b0fa4cc74"
+      }
+    },
+    {
+      "name": "bauhaus-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/bauhaus-live-0.1.0.zip",
+        "sha256": "4937aec3ad5cb2c0a36b1c4a720bd2294caab7f9ff07a24725b3ab111d75d75e"
+      }
+    },
+    {
       "name": "dark-editor",
       "source": {
         "source": "archive",

@@ -1867,6 +1867,61 @@ export const THEMES = [
     },
   },
   {
+    name: 'art-deco-live',
+    label: 'Art Deco Live',
+    description: 'A 1920s poster of a city in gold line on black, drawn live on your graphics card: stepped towers with fluted fronts and spires, the tallest in the middle, a sunburst fanning out behind them under two great arcs, and a band of scalloped fans along the foot. A sheen crosses the gold every few seconds, as if the whole print were foil. Searchlights sweep the sky from behind the far towers, windows come on and go off, and small diamond stars twinkle. A beam from the middle spire follows your pointer, and a press sends a ring of gleam out across the gold. With quiet sound: a low hum and slow notes like a vibraphone in a far room.',
+    alt: 'An Art Deco poster in gold lines on black: a symmetrical skyline of stepped skyscrapers with spires and lit windows, a sunburst of rays behind them under a beaded arc, and a border of scalloped fan shapes along the bottom',
+    shader: true,
+    tint: '#070605',
+    opacity: 0.44,
+    roles: { accent: '#e2b866', danger: '#ff6b6b', success: '#7fd9a0', warning: '#ffd98a', pro: '#c9b8ff' },
+    anchors: { 'surface-0': '#0b0a08', 'surface-1': '#100e0b', 'surface-2': '#16130f', 'surface-3': '#1c1913', 'text-primary': '#f4efe2', 'text-secondary': '#d6cfbf', 'text-muted': '#9c9484' },
+    sound: {
+      ambience: {
+        reverb: 0.8,
+        layers: [
+          { wave: 'sine', drone: true, notes: ['D2'], gain: 0.06 },
+          { wave: 'pink', drone: true, gain: 0.08, filter: { type: 'bandpass', hz: 160, to: 420 }, tremolo: { hz: 0.05, depth: 0.5 } },
+          { wave: 'sine', notes: ['D4', 'F#4', 'A4', 'C#5', 'E5', 'A5'], scatter: 0.018, attack: 0.004, release: 3.2, gain: 0.06, tremolo: { hz: 5.5, depth: 0.35 } },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['A5', 'E6'], glide: -2, attack: 0.003, release: 0.5, gain: 0.16 }, { wave: 'pink', attack: 0.004, release: 0.2, gain: 0.08, filter: { type: 'bandpass', hz: 1100 } }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['D5', 'A5', 'E6'], step: 0.08, attack: 0.004, release: 0.6, gain: 0.15 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['D5', 'A5', 'E6'], step: 0.14, attack: 0.008, release: 1.8, gain: 0.14 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['A5', 'E6'], step: 0.2, attack: 0.004, release: 0.9, gain: 0.16 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
+    name: 'bauhaus-live',
+    label: 'Bauhaus Live',
+    description: 'A wall of square tiles in the manner of a 1920s design-school poster, drawn live on your graphics card: quarter discs, half discs, whole discs, rings, halves cut on the diagonal, and grids of dots, each in two flat colors out of five (cream, brick red, mustard, blue, and black) on charcoal. Every few seconds a tile somewhere turns a quarter, and every half minute a wave of turning runs from corner to corner across the whole wall, each tile a moment after the one before it. Move your pointer across the wall and the tiles under it spin, then settle square again, and a press sends a ring of turning out from where it landed. With quiet sound: room tone and a few soft wooden notes.',
+    alt: 'A grid of square tiles holding flat geometric shapes, quarter circles, semicircles, rings, triangles, and dot grids, in cream, red, mustard yellow, blue, and black on a charcoal background',
+    shader: true,
+    tint: '#0b0b0e',
+    opacity: 0.6,
+    roles: { accent: '#e6aa30', danger: '#ff6b5c', success: '#7fd9a0', warning: '#ffd98a', pro: '#8fb4ff' },
+    anchors: { 'surface-0': '#0e0e11', 'surface-1': '#131317', 'surface-2': '#19191e', 'surface-3': '#1f1f25', 'text-primary': '#f3efe6', 'text-secondary': '#d4d0c6', 'text-muted': '#9a968d' },
+    sound: {
+      ambience: {
+        reverb: 0.5,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.07, filter: { type: 'bandpass', hz: 200, to: 480 }, tremolo: { hz: 0.05, depth: 0.4 } },
+          { wave: 'sine', notes: ['C4', 'D4', 'G4', 'A4', 'C5', 'E5'], scatter: 0.022, attack: 0.002, release: 0.7, gain: 0.07 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['G5', 'D6'], glide: -2, attack: 0.003, release: 0.5, gain: 0.16 }, { wave: 'pink', attack: 0.004, release: 0.2, gain: 0.08, filter: { type: 'bandpass', hz: 1100 } }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['C5', 'G5', 'D6'], step: 0.08, attack: 0.004, release: 0.6, gain: 0.15 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['C5', 'G5', 'D6'], step: 0.14, attack: 0.008, release: 1.8, gain: 0.14 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['G5', 'D6'], step: 0.2, attack: 0.004, release: 0.9, gain: 0.16 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',

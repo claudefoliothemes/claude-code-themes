@@ -1,0 +1,15 @@
+{
+  "name": "art-deco-live",
+  "version": "0.1.0",
+  "description": "A 1920s poster of a city in gold line on black, drawn live on your graphics card: stepped towers with fluted fronts and spires, the tallest in the middle, a sunburst fanning out behind them under two great arcs, and a band of scalloped fans along the foot. A sheen crosses the gold every few seconds, as if the whole print were foil. Searchlights sweep the sky from behind the far towers, windows come on and go off, and small diamond stars twinkle. A beam from the middle spire follows your pointer, and a press sends a ring of gleam out across the gold. With quiet sound: a low hum and slow notes like a vibraphone in a far room.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

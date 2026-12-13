@@ -1,0 +1,15 @@
+{
+  "name": "bauhaus-live",
+  "version": "0.1.0",
+  "description": "A wall of square tiles in the manner of a 1920s design-school poster, drawn live on your graphics card: quarter discs, half discs, whole discs, rings, halves cut on the diagonal, and grids of dots, each in two flat colors out of five (cream, brick red, mustard, blue, and black) on charcoal. Every few seconds a tile somewhere turns a quarter, and every half minute a wave of turning runs from corner to corner across the whole wall, each tile a moment after the one before it. Move your pointer across the wall and the tiles under it spin, then settle square again, and a press sends a ring of turning out from where it landed. With quiet sound: room tone and a few soft wooden notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
