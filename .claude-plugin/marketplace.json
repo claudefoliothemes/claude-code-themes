@@ -975,6 +975,22 @@
       }
     },
     {
+      "name": "low-poly-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/low-poly-live-0.1.0.zip",
+        "sha256": "ef8fb88ba0600f2a780f507af6102d07f8bc8c7ee849e709476b5610f1b9c8c8"
+      }
+    },
+    {
+      "name": "circuit-board-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/circuit-board-live-0.1.0.zip",
+        "sha256": "f70e93136fe414044d6db792cde556702a569a0242795fb56a899e1eaa94af7c"
+      }
+    },
+    {
       "name": "dark-editor",
       "source": {
         "source": "archive",

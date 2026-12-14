@@ -1,0 +1,15 @@
+{
+  "name": "low-poly-live",
+  "version": "0.1.0",
+  "description": "A mountain lake at dusk built out of flat triangles, the way a low-poly model is, drawn live on your graphics card: an indigo sky running down through magenta to orange, a big orange sun low on the left, four ranges of peaks one behind another with their sunward slopes lit warm and the far slopes in shadow, and still water at the foot holding the sun's reflection. Light moves slowly across the faces like a breeze, the water glints, the sun breathes, and small stars twinkle high up. The faces near your pointer catch the light, and a press sends a ring of brightness out across the whole model. With quiet sound: soft wind and slow, clear notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

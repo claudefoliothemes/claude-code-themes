@@ -1922,6 +1922,62 @@ export const THEMES = [
     },
   },
   {
+    name: 'low-poly-live',
+    label: 'Low Poly Live',
+    description: 'A mountain lake at dusk built out of flat triangles, the way a low-poly model is, drawn live on your graphics card: an indigo sky running down through magenta to orange, a big orange sun low on the left, four ranges of peaks one behind another with their sunward slopes lit warm and the far slopes in shadow, and still water at the foot holding the sun\'s reflection. Light moves slowly across the faces like a breeze, the water glints, the sun breathes, and small stars twinkle high up. The faces near your pointer catch the light, and a press sends a ring of brightness out across the whole model. With quiet sound: soft wind and slow, clear notes.',
+    alt: 'A low-poly landscape made of flat triangles: a purple and orange dusk sky, an orange sun low on the left, ranges of faceted mountains with pink sunlit slopes, and a dark lake with an orange reflection',
+    shader: true,
+    tint: '#0d0920',
+    opacity: 0.45,
+    roles: { accent: '#ff9d72', danger: '#ff6b6b', success: '#7fd9a0', warning: '#ffd98a', pro: '#c9a8ff' },
+    anchors: { 'surface-0': '#120c26', 'surface-1': '#17102e', 'surface-2': '#1d1537', 'surface-3': '#241a41', 'text-primary': '#f5eff7', 'text-secondary': '#d8cfe0', 'text-muted': '#a094b3' },
+    sound: {
+      ambience: {
+        reverb: 0.85,
+        layers: [
+          { wave: 'sine', drone: true, notes: ['A2'], gain: 0.05 },
+          { wave: 'pink', drone: true, gain: 0.1, filter: { type: 'bandpass', hz: 220, to: 620 }, tremolo: { hz: 0.05, depth: 0.6 } },
+          { wave: 'sine', notes: ['A4', 'C#5', 'E5', 'F#5', 'A5', 'C#6'], scatter: 0.016, attack: 0.01, release: 3.6, gain: 0.06 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['E5', 'A5'], glide: -2, attack: 0.003, release: 0.5, gain: 0.16 }, { wave: 'pink', attack: 0.004, release: 0.2, gain: 0.08, filter: { type: 'bandpass', hz: 1100 } }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['A4', 'E5', 'A5'], step: 0.08, attack: 0.004, release: 0.6, gain: 0.15 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['A4', 'E5', 'A5'], step: 0.14, attack: 0.008, release: 1.8, gain: 0.14 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['E5', 'A5'], step: 0.2, attack: 0.004, release: 0.9, gain: 0.16 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
+    name: 'circuit-board-live',
+    label: 'Circuit Board Live',
+    description: 'A printed circuit board seen from above, drawn live on your graphics card: dark teal, with long straight traces that turn on the diagonal, gold rings where a trace ends or branches, black chips with silver legs, and small lamps soldered on here and there. Pulses of light run along the traces, each row and column at its own speed, with a bright head and a fading tail, and the lamps blink green, amber, and red. Bring your pointer near and the traces around it power up, and press to send a ring of current out across the board. With quiet sound: a low electric hum and faint, high blips.',
+    alt: 'A dark teal circuit board from above: thin lines of traces with diagonal bends, gold ring pads, black chips with silver pins, small green, amber, and red lamps, and bright cyan pulses moving along the traces',
+    shader: true,
+    tint: '#020b0d',
+    opacity: 0.42,
+    roles: { accent: '#4fe3d6', danger: '#ff6b6b', success: '#5fe08a', warning: '#ffc46b', pro: '#9fb8ff' },
+    anchors: { 'surface-0': '#04100f', 'surface-1': '#071615', 'surface-2': '#0b1d1c', 'surface-3': '#102524', 'text-primary': '#eaf6f4', 'text-secondary': '#c3d6d3', 'text-muted': '#869e9b' },
+    sound: {
+      ambience: {
+        reverb: 0.5,
+        layers: [
+          { wave: 'sine', drone: true, notes: ['B1'], gain: 0.06 },
+          { wave: 'pink', drone: true, gain: 0.025, filter: { type: 'bandpass', hz: 3200, to: 4200 }, tremolo: { hz: 0.08, depth: 0.5 } },
+          { wave: 'sine', notes: ['B5', 'D6', 'F#6', 'A6', 'B6'], scatter: 0.03, attack: 0.002, release: 0.22, gain: 0.035 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['F#5', 'B5'], glide: -2, attack: 0.003, release: 0.5, gain: 0.16 }, { wave: 'pink', attack: 0.004, release: 0.2, gain: 0.08, filter: { type: 'bandpass', hz: 1100 } }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['B4', 'F#5', 'B5'], step: 0.08, attack: 0.004, release: 0.6, gain: 0.15 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['B4', 'F#5', 'B5'], step: 0.14, attack: 0.008, release: 1.8, gain: 0.14 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['F#5', 'B5'], step: 0.2, attack: 0.004, release: 0.9, gain: 0.16 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',

@@ -1,0 +1,2 @@
+/** The low-poly-live backdrop: one SVG document. */
+export declare const SCENE: string

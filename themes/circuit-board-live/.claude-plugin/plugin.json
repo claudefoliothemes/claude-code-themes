@@ -1,0 +1,15 @@
+{
+  "name": "circuit-board-live",
+  "version": "0.1.0",
+  "description": "A printed circuit board seen from above, drawn live on your graphics card: dark teal, with long straight traces that turn on the diagonal, gold rings where a trace ends or branches, black chips with silver legs, and small lamps soldered on here and there. Pulses of light run along the traces, each row and column at its own speed, with a bright head and a fading tail, and the lamps blink green, amber, and red. Bring your pointer near and the traces around it power up, and press to send a ring of current out across the board. With quiet sound: a low electric hum and faint, high blips.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
