@@ -1978,6 +1978,62 @@ export const THEMES = [
     },
   },
   {
+    name: 'neon-words-live',
+    label: 'Neon Words Live',
+    description: 'A dark brick wall at night with a neon sign that says something worth hearing, drawn live on your graphics card: KEEP GOING, ONE STEP AT A TIME, YOU\'VE GOT THIS, PROGRESS ADDS UP, and eight more. Every twenty seconds the sign goes out, stutters, and strikes again with the next words in another color, and the bricks around it take on that color. A neon coffee cup, lightning bolt, star, and moon hang elsewhere on the wall, and one of them buzzes now and then. Your pointer is a lamp held up to the wall, and a press makes every tube surge and sends a ring of light out over the bricks. With quiet sound: the low hum of a transformer and a few soft, warm notes.',
+    alt: 'A dark brick wall lit by a glowing neon sign of encouraging words in two lines, with a neon coffee cup, lightning bolt, star, and crescent moon in amber, cyan, pink, and violet around it',
+    shader: true,
+    tint: '#08060c',
+    opacity: 0.36,
+    roles: { accent: '#ff7ab0', danger: '#ff6b6b', success: '#6fe39c', warning: '#ffc46b', pro: '#c79bff' },
+    anchors: { 'surface-0': '#0c0a10', 'surface-1': '#121016', 'surface-2': '#18151d', 'surface-3': '#1f1b25', 'text-primary': '#f6f1f6', 'text-secondary': '#d5cdd8', 'text-muted': '#9b92a1' },
+    sound: {
+      ambience: {
+        reverb: 0.6,
+        layers: [
+          { wave: 'sine', drone: true, notes: ['B1'], gain: 0.05, tremolo: { hz: 7, depth: 0.12 } },
+          { wave: 'pink', drone: true, gain: 0.05, filter: { type: 'bandpass', hz: 140, to: 360 }, tremolo: { hz: 0.05, depth: 0.5 } },
+          { wave: 'sine', notes: ['E4', 'G#4', 'B4', 'D#5', 'F#5'], scatter: 0.014, attack: 0.02, release: 3.2, gain: 0.055 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.4, layers: [{ wave: 'pink', attack: 0.001, release: 0.06, gain: 0.16, filter: { type: 'bandpass', hz: 2400 } }, { wave: 'sine', notes: ['B4', 'E5'], attack: 0.003, release: 0.5, gain: 0.14 }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['E5', 'G#5', 'B5'], step: 0.08, attack: 0.004, release: 0.6, gain: 0.15 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['E5', 'G#5', 'B5', 'E6'], step: 0.12, attack: 0.006, release: 1.6, gain: 0.14 }] },
+        ask: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['B5', 'E6'], step: 0.2, attack: 0.004, release: 0.8, gain: 0.15 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
+    name: 'christmas-glass-live',
+    label: 'Christmas Glass Live',
+    description: 'A stained glass window at Christmas, every piece held in dark lead and lit from behind, drawn live on your graphics card: a tree hung with round glass ornaments, presents at its foot and an eight-pointed star on top, the star\'s rays cutting the night sky into panes that run from gold through teal and cobalt to indigo, snowy hills, and a little church with its windows lit, all inside a border of red, green, and gold squares. Daylight drifts slowly across behind the glass, snow falls outside and shows through as soft specks, the star breathes, the ornaments twinkle, and the church windows flicker. Your pointer is a lantern held behind the window, and a press sends a ring of light out through every pane. With quiet sound: a soft hush of air and slow bells.',
+    alt: 'A stained glass window of a Christmas night: a green tree with colored ornaments and a glowing gold star, presents, snowy hills, and a small brick church, under a sky of blue and violet panes, inside a red, green, and gold border',
+    shader: true,
+    tint: '#070a1a',
+    opacity: 0.46,
+    roles: { accent: '#ffd06b', danger: '#ff7474', success: '#6fd98c', warning: '#ffc46b', pro: '#a9b4ff' },
+    anchors: { 'surface-0': '#0a0e20', 'surface-1': '#0f1429', 'surface-2': '#151b33', 'surface-3': '#1b223d', 'text-primary': '#f5f3ea', 'text-secondary': '#d3d4dc', 'text-muted': '#989db3' },
+    sound: {
+      ambience: {
+        reverb: 0.9,
+        layers: [
+          { wave: 'sine', drone: true, notes: ['G2'], gain: 0.045 },
+          { wave: 'pink', drone: true, gain: 0.07, filter: { type: 'bandpass', hz: 240, to: 560 }, tremolo: { hz: 0.05, depth: 0.5 } },
+          { wave: 'sine', notes: ['G4', 'B4', 'D5', 'G5', 'A5', 'B5'], scatter: 0.016, attack: 0.004, release: 4, gain: 0.06 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['D6', 'G6'], attack: 0.003, release: 0.7, gain: 0.13 }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['G5', 'B5', 'D6'], step: 0.08, attack: 0.003, release: 0.7, gain: 0.15 }] },
+        done: { reverb: 0.8, layers: [{ wave: 'sine', notes: ['D6', 'B5', 'A5', 'G5'], step: 0.16, attack: 0.004, release: 2, gain: 0.14 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['B5', 'D6'], step: 0.2, attack: 0.004, release: 0.9, gain: 0.15 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',

@@ -991,6 +991,22 @@
       }
     },
     {
+      "name": "neon-words-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/neon-words-live-0.1.0.zip",
+        "sha256": "3fe55a9114325b5cbcfd94ebf5c3dc48648ebd6b739cb7de749e4fa1ebdc90e6"
+      }
+    },
+    {
+      "name": "christmas-glass-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/christmas-glass-live-0.1.0.zip",
+        "sha256": "e534c82d80d1b79442c980dad27fd4b27669bd37792ec761ece600a6da01d17c"
+      }
+    },
+    {
       "name": "dark-editor",
       "source": {
         "source": "archive",

@@ -1,0 +1,15 @@
+{
+  "name": "neon-words-live",
+  "version": "0.1.0",
+  "description": "A dark brick wall at night with a neon sign that says something worth hearing, drawn live on your graphics card: KEEP GOING, ONE STEP AT A TIME, YOU'VE GOT THIS, PROGRESS ADDS UP, and eight more. Every twenty seconds the sign goes out, stutters, and strikes again with the next words in another color, and the bricks around it take on that color. A neon coffee cup, lightning bolt, star, and moon hang elsewhere on the wall, and one of them buzzes now and then. Your pointer is a lamp held up to the wall, and a press makes every tube surge and sends a ring of light out over the bricks. With quiet sound: the low hum of a transformer and a few soft, warm notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

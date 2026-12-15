@@ -1,0 +1,15 @@
+{
+  "name": "christmas-glass-live",
+  "version": "0.1.0",
+  "description": "A stained glass window at Christmas, every piece held in dark lead and lit from behind, drawn live on your graphics card: a tree hung with round glass ornaments, presents at its foot and an eight-pointed star on top, the star's rays cutting the night sky into panes that run from gold through teal and cobalt to indigo, snowy hills, and a little church with its windows lit, all inside a border of red, green, and gold squares. Daylight drifts slowly across behind the glass, snow falls outside and shows through as soft specks, the star breathes, the ornaments twinkle, and the church windows flicker. Your pointer is a lantern held behind the window, and a press sends a ring of light out through every pane. With quiet sound: a soft hush of air and slow bells.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
