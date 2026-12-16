@@ -2034,6 +2034,88 @@ export const THEMES = [
     },
   },
   {
+    name: 'sashiko-live',
+    label: 'Sashiko Live',
+    description: 'A quilt of indigo patches worked all over in white running stitch, the way old Japanese work clothes were mended, drawn live on your graphics card: overlapping waves, hemp leaves, linked circles, nested squares, crosses, a diamond lattice, and plain rows, each patch in a pattern of its own and a few in red or gold thread. Every so often a patch is unpicked and sewn again, the stitches going in one after another from corner to corner with the newest catching the light, and slow folds of light pass over the cloth. Your pointer is a lamp held over the quilt, and a press sends a ripple out through the fabric. With quiet sound: a soft hush and a few plucked notes.',
+    alt: 'A patchwork quilt of indigo cloth squares covered in white, red, and gold running stitches in traditional Japanese patterns of waves, stars, circles, squares, crosses, and diamonds',
+    shader: true,
+    tint: '#060b1a',
+    opacity: 0.5,
+    roles: { accent: '#e0b36a', danger: '#ff7568', success: '#7fd3a0', warning: '#ffc979', pro: '#a3b8f0' },
+    anchors: { 'surface-0': '#090f20', 'surface-1': '#0e1529', 'surface-2': '#141c33', 'surface-3': '#1a243e', 'text-primary': '#f1efe8', 'text-secondary': '#cfd2da', 'text-muted': '#949bae' },
+    sound: {
+      ambience: {
+        reverb: 0.6,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.07, filter: { type: 'bandpass', hz: 200, to: 460 }, tremolo: { hz: 0.05, depth: 0.5 } },
+          { wave: 'sine', notes: ['D4', 'E4', 'G4', 'A4', 'C5', 'D5'], scatter: 0.016, attack: 0.002, release: 1.8, gain: 0.065 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['A5', 'D6'], glide: -2, attack: 0.003, release: 0.5, gain: 0.16 }, { wave: 'pink', attack: 0.004, release: 0.2, gain: 0.08, filter: { type: 'bandpass', hz: 1100 } }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['D5', 'A5', 'D6'], step: 0.08, attack: 0.004, release: 0.6, gain: 0.15 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['D5', 'A5', 'D6'], step: 0.14, attack: 0.008, release: 1.8, gain: 0.14 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['A5', 'D6'], step: 0.2, attack: 0.004, release: 0.9, gain: 0.16 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
+    name: 'cyanotype-live',
+    label: 'Cyanotype Live',
+    description: 'A botanist\'s sun print, drawn live on your graphics card: ferns, leafy sprigs, lacy flower heads, and a few open daisies laid on paper brushed with blue, so that everything they covered stayed white. The brush strokes show in the blue, paler plants stand behind the sharp ones, and the paper is bare where the brush stopped short of the edge. The plants sway as if the print still had a breeze in it, and seeds float up past them. The stems lean away from your pointer, and a press sends a ripple through the print as though it were back in its rinsing bath. With quiet sound: light wind and slow, clear notes.',
+    alt: 'A botanical cyanotype print with pale blue-white ferns, sprigs of leaves, lacy round flower heads, and daisies on deep Prussian blue, with a ragged border of bare paper',
+    shader: true,
+    tint: '#04102a',
+    opacity: 0.42,
+    roles: { accent: '#9fd4f0', danger: '#ff7f78', success: '#86dcb0', warning: '#ffd28a', pro: '#b7c3ff' },
+    anchors: { 'surface-0': '#071634', 'surface-1': '#0b1c3e', 'surface-2': '#112449', 'surface-3': '#172d56', 'text-primary': '#eff6fa', 'text-secondary': '#c8d9e6', 'text-muted': '#8fa6bd' },
+    sound: {
+      ambience: {
+        reverb: 0.8,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.1, filter: { type: 'bandpass', hz: 260, to: 700 }, tremolo: { hz: 0.06, depth: 0.6 } },
+          { wave: 'sine', notes: ['F4', 'A4', 'C5', 'E5', 'G5', 'A5'], scatter: 0.014, attack: 0.012, release: 3.4, gain: 0.055 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['A5', 'C6'], glide: -2, attack: 0.003, release: 0.5, gain: 0.16 }, { wave: 'pink', attack: 0.004, release: 0.2, gain: 0.08, filter: { type: 'bandpass', hz: 1100 } }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['F5', 'A5', 'C6'], step: 0.08, attack: 0.004, release: 0.6, gain: 0.15 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['F5', 'A5', 'C6'], step: 0.14, attack: 0.008, release: 1.8, gain: 0.14 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['A5', 'C6'], step: 0.2, attack: 0.004, release: 0.9, gain: 0.16 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
+    name: 'space-age-live',
+    label: 'Space Age Live',
+    description: 'A travel poster from the 1950s idea of the future, in flat teal, orange, mustard, and cream, drawn live on your graphics card: a great banded planet with a tilted ring, a red-finned rocket going round it on a long dashed orbit, atomic starbursts on thin rays, a cratered moon, and at the foot a moon colony of glass domes, needle towers, and landing lights. The planet\'s bands drift, shadows are laid in printed dots, the starbursts twinkle, and the rocket passes behind the planet and out the other side. The starbursts nearest your pointer open up, and a press sends a ring of cream out across the sky. With quiet sound: a low hum and soft, wandering tones.',
+    alt: 'A mid-century style space poster: a large planet banded in orange, cream, mustard, and teal with a tilted ring, a small red and cream rocket, starbursts, a cratered moon, and a colony of domes and towers on a dark teal sky',
+    shader: true,
+    tint: '#05110f',
+    opacity: 0.4,
+    roles: { accent: '#f0a848', danger: '#ff7558', success: '#6fd0b0', warning: '#ffcf7a', pro: '#9fc4e8' },
+    anchors: { 'surface-0': '#08181b', 'surface-1': '#0c1f23', 'surface-2': '#11282c', 'surface-3': '#173237', 'text-primary': '#f6efdf', 'text-secondary': '#d5d1c0', 'text-muted': '#95a09a' },
+    sound: {
+      ambience: {
+        reverb: 0.85,
+        layers: [
+          { wave: 'sine', drone: true, notes: ['E2'], gain: 0.05, tremolo: { hz: 0.2, depth: 0.3 } },
+          { wave: 'pink', drone: true, gain: 0.04, filter: { type: 'bandpass', hz: 140, to: 320 }, tremolo: { hz: 0.04, depth: 0.5 } },
+          { wave: 'sine', notes: ['E4', 'G#4', 'A#4', 'C5', 'D5', 'F#5'], scatter: 0.014, attack: 0.06, release: 2.8, glide: 2, gain: 0.05 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['G#5', 'C6'], glide: -2, attack: 0.003, release: 0.5, gain: 0.16 }, { wave: 'pink', attack: 0.004, release: 0.2, gain: 0.08, filter: { type: 'bandpass', hz: 1100 } }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['E5', 'G#5', 'C6'], step: 0.08, attack: 0.004, release: 0.6, gain: 0.15 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['E5', 'G#5', 'C6'], step: 0.14, attack: 0.008, release: 1.8, gain: 0.14 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['G#5', 'C6'], step: 0.2, attack: 0.004, release: 0.9, gain: 0.16 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',

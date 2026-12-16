@@ -1,0 +1,15 @@
+{
+  "name": "sashiko-live",
+  "version": "0.1.0",
+  "description": "A quilt of indigo patches worked all over in white running stitch, the way old Japanese work clothes were mended, drawn live on your graphics card: overlapping waves, hemp leaves, linked circles, nested squares, crosses, a diamond lattice, and plain rows, each patch in a pattern of its own and a few in red or gold thread. Every so often a patch is unpicked and sewn again, the stitches going in one after another from corner to corner with the newest catching the light, and slow folds of light pass over the cloth. Your pointer is a lamp held over the quilt, and a press sends a ripple out through the fabric. With quiet sound: a soft hush and a few plucked notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

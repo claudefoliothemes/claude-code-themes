@@ -1,0 +1,15 @@
+{
+  "name": "cyanotype-live",
+  "version": "0.1.0",
+  "description": "A botanist's sun print, drawn live on your graphics card: ferns, leafy sprigs, lacy flower heads, and a few open daisies laid on paper brushed with blue, so that everything they covered stayed white. The brush strokes show in the blue, paler plants stand behind the sharp ones, and the paper is bare where the brush stopped short of the edge. The plants sway as if the print still had a breeze in it, and seeds float up past them. The stems lean away from your pointer, and a press sends a ripple through the print as though it were back in its rinsing bath. With quiet sound: light wind and slow, clear notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

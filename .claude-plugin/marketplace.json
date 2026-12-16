@@ -1007,6 +1007,30 @@
       }
     },
     {
+      "name": "space-age-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/space-age-live-0.1.0.zip",
+        "sha256": "ea838baf8b6e343da87379624a13a927624a702f2f9779d5f8a5a06187fcca72"
+      }
+    },
+    {
+      "name": "cyanotype-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/cyanotype-live-0.1.0.zip",
+        "sha256": "cb37c09354a91a77e45ed6affa97590f35b235d2ece6df334ff4e9e04c64ea28"
+      }
+    },
+    {
+      "name": "sashiko-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/sashiko-live-0.1.0.zip",
+        "sha256": "8624ebbffd776990b146fbb312ebb56738949c0e92809edaecab8de84a42e135"
+      }
+    },
+    {
       "name": "dark-editor",
       "source": {
         "source": "archive",
