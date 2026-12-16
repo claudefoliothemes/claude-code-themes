@@ -1,0 +1,15 @@
+{
+  "name": "brick-maze-live",
+  "version": "0.1.0",
+  "description": "A walk with no end through a brick maze at night, seen through your own eyes and drawn live in the big square pixels of a 1990s computer: teal brick with rose-colored bands, a checkered floor, flickering lanterns on some of the walls, a framed picture here and there, and no roof, so the stars and a moon hang overhead and turn as you turn. It goes at a stroll, keeping to the left-hand wall as one is supposed to in a maze, and there is always more of it. Your pointer is a torch, and a press makes every lantern flare. With quiet sound: night air and slow, low notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

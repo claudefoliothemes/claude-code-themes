@@ -1,0 +1,15 @@
+{
+  "name": "retro-pipes-live",
+  "version": "0.1.0",
+  "description": "The kind of thing a computer did when you left it alone in the 1990s, drawn live in three dimensions on your graphics card: pipes in glossy enamel colors growing through the dark a length at a time, turning at brass ball joints, and passing in front of and behind each other until the space is full, then breaking up into squares and starting over. Four grow at once, and each starts again somewhere else in a new color after a while. Your pointer is a lamp among them, and a press sends a flash of light back through the whole tangle. With quiet sound: a low hum and a few hollow, metallic notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

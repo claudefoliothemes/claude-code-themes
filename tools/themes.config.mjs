@@ -2116,6 +2116,88 @@ export const THEMES = [
     },
   },
   {
+    name: 'retro-pipes-live',
+    label: 'Retro Pipes Live',
+    description: 'The kind of thing a computer did when you left it alone in the 1990s, drawn live in three dimensions on your graphics card: pipes in glossy enamel colors growing through the dark a length at a time, turning at brass ball joints, and passing in front of and behind each other until the space is full, then breaking up into squares and starting over. Four grow at once, and each starts again somewhere else in a new color after a while. Your pointer is a lamp among them, and a press sends a flash of light back through the whole tangle. With quiet sound: a low hum and a few hollow, metallic notes.',
+    alt: 'A tangle of glossy 3D pipes in teal, coral, yellow, violet, green, and pink with brass ball joints at each turn, filling a dark space',
+    shader: true,
+    tint: '#05060e',
+    opacity: 0.46,
+    roles: { accent: '#e8b45a', danger: '#ff7060', success: '#6fd0a0', warning: '#ffcf7a', pro: '#a9a0f0' },
+    anchors: { 'surface-0': '#0a0b14', 'surface-1': '#0f111b', 'surface-2': '#151723', 'surface-3': '#1b1e2b', 'text-primary': '#f3f2ee', 'text-secondary': '#d0d0d6', 'text-muted': '#9698a4' },
+    sound: {
+      ambience: {
+        reverb: 0.8,
+        layers: [
+          { wave: 'sine', drone: true, notes: ['C2'], gain: 0.05 },
+          { wave: 'pink', drone: true, gain: 0.04, filter: { type: 'bandpass', hz: 120, to: 280 }, tremolo: { hz: 0.06, depth: 0.5 } },
+          { wave: 'sine', notes: ['C4', 'G4', 'A4', 'D5', 'E5'], scatter: 0.018, attack: 0.002, release: 1.6, gain: 0.055 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['G5', 'C6'], attack: 0.002, release: 0.35, gain: 0.15 }, { wave: 'pink', attack: 0.001, release: 0.05, gain: 0.12, filter: { type: 'bandpass', hz: 2200 } }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['C5', 'G5', 'C6'], step: 0.07, attack: 0.003, release: 0.5, gain: 0.15 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['C5', 'C6', 'G5', 'C6'], step: 0.11, attack: 0.005, release: 1.5, gain: 0.14 }] },
+        ask: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['G5', 'C6'], step: 0.18, attack: 0.003, release: 0.8, gain: 0.15 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
+    name: 'brick-maze-live',
+    label: 'Brick Maze Live',
+    description: 'A walk with no end through a brick maze at night, seen through your own eyes and drawn live in the big square pixels of a 1990s computer: teal brick with rose-colored bands, a checkered floor, flickering lanterns on some of the walls, a framed picture here and there, and no roof, so the stars and a moon hang overhead and turn as you turn. It goes at a stroll, keeping to the left-hand wall as one is supposed to in a maze, and there is always more of it. Your pointer is a torch, and a press makes every lantern flare. With quiet sound: night air and slow, low notes.',
+    alt: 'A first-person view down a pixelated maze corridor at night: teal brick walls with a rose band, a checkered floor, a glowing lantern on one wall, and a starry sky above',
+    shader: true,
+    tint: '#070616',
+    opacity: 0.46,
+    roles: { accent: '#ffb35c', danger: '#ff6f80', success: '#62d3b4', warning: '#ffd27a', pro: '#b0a2ff' },
+    anchors: { 'surface-0': '#0b0a1c', 'surface-1': '#100f24', 'surface-2': '#16152d', 'surface-3': '#1d1c37', 'text-primary': '#f3f0f2', 'text-secondary': '#cfcddb', 'text-muted': '#9592ab' },
+    sound: {
+      ambience: {
+        reverb: 0.85,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.08, filter: { type: 'bandpass', hz: 160, to: 420 }, tremolo: { hz: 0.05, depth: 0.6 } },
+          { wave: 'sine', notes: ['A3', 'C4', 'E4', 'G4', 'B4'], scatter: 0.012, attack: 0.03, release: 3, gain: 0.055 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['E5', 'A5'], attack: 0.002, release: 0.35, gain: 0.15 }, { wave: 'pink', attack: 0.001, release: 0.05, gain: 0.12, filter: { type: 'bandpass', hz: 2200 } }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['A4', 'E5', 'A5'], step: 0.07, attack: 0.003, release: 0.5, gain: 0.15 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['A4', 'A5', 'E5', 'A5'], step: 0.11, attack: 0.005, release: 1.5, gain: 0.14 }] },
+        ask: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['E5', 'A5'], step: 0.18, attack: 0.003, release: 0.8, gain: 0.15 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
+    name: 'light-ribbons-live',
+    label: 'Light Ribbons Live',
+    description: 'Three four-cornered loops of light drifting in the dark, their corners bouncing off the edges of the screen, each leaving a fan of its own earlier shapes behind it that cools from bright to dim, the way an idle monitor passed the time in the 1990s, drawn live on your graphics card. The loops change color slowly as they go, from cyan to violet, rose to amber, and lime to green, and their lines glow a little on the black around them. The corners swing away from your pointer, and a press sends a ring of light out through the trails. With quiet sound: a faint hum and soft, gliding tones.',
+    alt: 'Fans of thin glowing lines in blue, amber, and green sweeping across a black background, each trailing behind a brighter four-cornered shape',
+    shader: true,
+    tint: '#040409',
+    opacity: 0.48,
+    roles: { accent: '#5cd0ff', danger: '#ff6b7f', success: '#84e07a', warning: '#ffc65c', pro: '#b09cff' },
+    anchors: { 'surface-0': '#09090f', 'surface-1': '#0e0e15', 'surface-2': '#14141c', 'surface-3': '#1a1a24', 'text-primary': '#f3f4f7', 'text-secondary': '#cfd1d9', 'text-muted': '#9497a4' },
+    sound: {
+      ambience: {
+        reverb: 0.8,
+        layers: [
+          { wave: 'sine', drone: true, notes: ['A1'], gain: 0.045, tremolo: { hz: 0.15, depth: 0.3 } },
+          { wave: 'sine', notes: ['E4', 'A4', 'B4', 'C#5', 'E5', 'F#5'], scatter: 0.014, attack: 0.08, release: 3, glide: 2, gain: 0.05 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['A5', 'C#6'], attack: 0.002, release: 0.35, gain: 0.15 }, { wave: 'pink', attack: 0.001, release: 0.05, gain: 0.12, filter: { type: 'bandpass', hz: 2200 } }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['E5', 'A5', 'C#6'], step: 0.07, attack: 0.003, release: 0.5, gain: 0.15 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['E5', 'C#6', 'A5', 'C#6'], step: 0.11, attack: 0.005, release: 1.5, gain: 0.14 }] },
+        ask: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['A5', 'C#6'], step: 0.18, attack: 0.003, release: 0.8, gain: 0.15 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',

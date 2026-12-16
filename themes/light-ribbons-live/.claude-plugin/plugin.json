@@ -1,0 +1,15 @@
+{
+  "name": "light-ribbons-live",
+  "version": "0.1.0",
+  "description": "Three four-cornered loops of light drifting in the dark, their corners bouncing off the edges of the screen, each leaving a fan of its own earlier shapes behind it that cools from bright to dim, the way an idle monitor passed the time in the 1990s, drawn live on your graphics card. The loops change color slowly as they go, from cyan to violet, rose to amber, and lime to green, and their lines glow a little on the black around them. The corners swing away from your pointer, and a press sends a ring of light out through the trails. With quiet sound: a faint hum and soft, gliding tones.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
