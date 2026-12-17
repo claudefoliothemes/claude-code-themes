@@ -1,0 +1,15 @@
+{
+  "name": "dracula",
+  "version": "0.1.0",
+  "description": "The Dracula palette for Claude Code: a dark blue-gray page, near-white text, and purple accents, with its green, red, orange, and pink for the role colors. Comes with the same colors for the terminal: after installing, run /theme there and pick it. Nothing moves, so it costs nothing to run. An unofficial port, not made by the Dracula project.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

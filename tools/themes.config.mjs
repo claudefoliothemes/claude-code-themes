@@ -2486,6 +2486,66 @@ export const THEMES = [
     anchors: { 'surface-0': '#efe7da', 'surface-1': '#f7f1e7', 'surface-2': '#fcf9f3', 'text-primary': '#2a2420', 'text-secondary': '#4d443c', 'text-muted': '#665c52' },
   },
   {
+    // A still theme in the Dracula palette (Dracula Theme, MIT).
+    name: 'dracula',
+    label: 'Dracula',
+    description: 'The Dracula palette for Claude Code: a dark blue-gray page, near-white text, and purple accents, with its green, red, orange, and pink for the role colors. Comes with the same colors for the terminal: after installing, run /theme there and pick it. Nothing moves, so it costs nothing to run. An unofficial port, not made by the Dracula project.',
+    ground: { color: '#282a36' },
+    tint: '#282a36',
+    opacity: 0.7,
+    roles: { accent: '#bd93f9', danger: '#ff6e6e', success: '#50fa7b', warning: '#ffb86c', pro: '#ff79c6' },
+    anchors: { 'surface-0': '#282a36', 'surface-1': '#2c2e3b', 'surface-2': '#303240', 'surface-3': '#383a4a', 'text-primary': '#f8f8f2', 'text-secondary': '#d6d7dc', 'text-muted': '#a7b0d0' },
+    terminal: { accent: '#bd93f9', back: '#282a36', raised: '#343746', lifted: '#44475a', text: '#f8f8f2', muted: '#8d99c4', faint: '#6272a4', red: '#ff5555', green: '#50fa7b', yellow: '#f1fa8c', orange: '#ffb86c', purple: '#bd93f9', pink: '#ff79c6', cyan: '#8be9fd', blue: '#8be9fd' },
+  },
+  {
+    // A still theme in the Catppuccin Mocha palette (Catppuccin, MIT).
+    name: 'catppuccin-mocha',
+    label: 'Catppuccin Mocha',
+    description: 'The Catppuccin Mocha palette for Claude Code: a deep plum-gray page, soft lavender-white text, and mauve accents, with its pastel green, red, yellow, and blue for the role colors. Comes with the same colors for the terminal: after installing, run /theme there and pick it. Nothing moves, so it costs nothing to run. An unofficial port, not made by the Catppuccin project.',
+    ground: { color: '#1e1e2e' },
+    tint: '#1e1e2e',
+    opacity: 0.7,
+    roles: { accent: '#cba6f7', danger: '#f38ba8', success: '#a6e3a1', warning: '#f9e2af', pro: '#89b4fa' },
+    anchors: { 'surface-0': '#1e1e2e', 'surface-1': '#242435', 'surface-2': '#2d2e3f', 'surface-3': '#393a4c', 'text-primary': '#cdd6f4', 'text-secondary': '#bac2de', 'text-muted': '#a6adc8' },
+    terminal: { accent: '#cba6f7', back: '#1e1e2e', raised: '#313244', lifted: '#45475a', text: '#cdd6f4', muted: '#9399b2', faint: '#6c7086', red: '#f38ba8', green: '#a6e3a1', yellow: '#f9e2af', orange: '#fab387', purple: '#cba6f7', pink: '#f5c2e7', cyan: '#94e2d5', blue: '#89b4fa' },
+  },
+  {
+    // A still theme in the Gruvbox dark palette (Pavel Pertsev, MIT/X11).
+    name: 'gruvbox',
+    label: 'Gruvbox',
+    description: 'The Gruvbox dark palette for Claude Code: a warm charcoal page, cream text, and orange accents, with its earthy green, red, yellow, and purple for the role colors. Comes with the same colors for the terminal: after installing, run /theme there and pick it. Nothing moves, so it costs nothing to run. An unofficial port, not made by the Gruvbox project.',
+    ground: { color: '#282828' },
+    tint: '#282828',
+    opacity: 0.7,
+    roles: { accent: '#fe8019', danger: '#fb6a5a', success: '#b8bb26', warning: '#fabd2f', pro: '#d3869b' },
+    anchors: { 'surface-0': '#282828', 'surface-1': '#2d2c2c', 'surface-2': '#33302f', 'surface-3': '#3a3735', 'text-primary': '#ebdbb2', 'text-secondary': '#d5c4a1', 'text-muted': '#bdae93' },
+    terminal: { accent: '#fe8019', back: '#282828', raised: '#3c3836', lifted: '#504945', text: '#ebdbb2', muted: '#a89984', faint: '#7c6f64', red: '#fb4934', green: '#b8bb26', yellow: '#fabd2f', orange: '#fe8019', purple: '#d3869b', pink: '#d3869b', cyan: '#8ec07c', blue: '#83a598' },
+  },
+  {
+    // A still theme in the Nord palette (Sven Greb, MIT).
+    name: 'nord',
+    label: 'Nord',
+    description: 'The Nord palette for Claude Code: a cool slate-blue page, snow-white text, and icy blue accents, with its muted green, red, yellow, and purple for the role colors. Comes with the same colors for the terminal: after installing, run /theme there and pick it. Nothing moves, so it costs nothing to run. An unofficial port, not made by the Nord project.',
+    ground: { color: '#2e3440' },
+    tint: '#2e3440',
+    opacity: 0.7,
+    roles: { accent: '#88c0d0', danger: '#e08c95', success: '#a3be8c', warning: '#ebcb8b', pro: '#c9a6c3' },
+    anchors: { 'surface-0': '#2e3440', 'surface-1': '#303643', 'surface-2': '#313845', 'surface-3': '#333947', 'text-primary': '#eceff4', 'text-secondary': '#d8dee9', 'text-muted': '#b4bdcd' },
+    terminal: { accent: '#88c0d0', back: '#2e3440', raised: '#3b4252', lifted: '#434c5e', text: '#eceff4', muted: '#a3aec0', faint: '#6a7690', red: '#d57780', green: '#a3be8c', yellow: '#ebcb8b', orange: '#d08770', purple: '#b48ead', pink: '#b48ead', cyan: '#8fbcbb', blue: '#81a1c1' },
+  },
+  {
+    // A still theme in the Rosé Pine palette (Rosé Pine, MIT).
+    name: 'rose-pine',
+    label: 'Rosé Pine',
+    description: 'The Rosé Pine palette for Claude Code: a dark violet-black page, pale lavender text, and iris accents, with its soft teal, rose, and gold for the role colors. Comes with the same colors for the terminal: after installing, run /theme there and pick it. Nothing moves, so it costs nothing to run. An unofficial port, not made by the Rosé Pine project.',
+    ground: { color: '#191724' },
+    tint: '#191724',
+    opacity: 0.7,
+    roles: { accent: '#c4a7e7', danger: '#eb6f92', success: '#9ccfd8', warning: '#f6c177', pro: '#ebbcba' },
+    anchors: { 'surface-0': '#191724', 'surface-1': '#1f1d2d', 'surface-2': '#252239', 'surface-3': '#39364a', 'text-primary': '#e0def4', 'text-secondary': '#c5c2da', 'text-muted': '#a5a1bd' },
+    terminal: { accent: '#c4a7e7', back: '#191724', raised: '#26233a', lifted: '#403d52', text: '#e0def4', muted: '#908caa', faint: '#6e6a86', red: '#eb6f92', green: '#9ccfd8', yellow: '#f6c177', orange: '#ebbcba', purple: '#c4a7e7', pink: '#eb6f92', cyan: '#9ccfd8', blue: '#9ccfd8' },
+  },
+  {
     // A still theme in the colours of a code editor's default dark look: no scene.
     name: 'dark-editor',
     label: 'Dark Editor',

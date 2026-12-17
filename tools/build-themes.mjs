@@ -341,6 +341,26 @@ test('session start sets the colors and a still ground', async ($, on) => {
 })
 `
 
+// A color theme can carry the same palette for the terminal (`terminal` in the config). It goes in
+// the plugin's themes folder, where Claude Code's /theme picker lists it.
+const blend = (from, to, share) => '#' + [1, 3, 5].map((i) => Math.round(parseInt(from.slice(i, i + 2), 16) * (1 - share) + parseInt(to.slice(i, i + 2), 16) * share).toString(16).padStart(2, '0')).join('')
+const terminalTheme = (t) => {
+  const c = t.terminal
+  const lighter = (color) => blend(color, '#ffffff', 0.35)
+  const overrides = {
+    claude: c.accent, claudeShimmer: lighter(c.accent), text: c.text, inverseText: c.back, inactive: c.muted, inactiveShimmer: lighter(c.muted), subtle: c.faint,
+    suggestion: c.blue, permission: c.blue, permissionShimmer: lighter(c.blue), remember: c.purple,
+    success: c.green, error: c.red, warning: c.yellow, warningShimmer: lighter(c.yellow), merged: c.purple,
+    promptBorder: c.faint, promptBorderShimmer: lighter(c.faint), planMode: c.cyan, autoAccept: c.purple, bashBorder: c.pink, ide: c.blue, fastMode: c.orange, fastModeShimmer: lighter(c.orange),
+    diffAdded: blend(c.back, c.green, 0.2), diffRemoved: blend(c.back, c.red, 0.22), diffAddedDimmed: blend(c.back, c.green, 0.1), diffRemovedDimmed: blend(c.back, c.red, 0.11),
+    diffAddedWord: blend(c.back, c.green, 0.38), diffRemovedWord: blend(c.back, c.red, 0.42),
+    userMessageBackground: c.raised, userMessageBackgroundHover: c.lifted, bashMessageBackgroundColor: c.raised, memoryBackgroundColor: c.raised, selectionBg: c.lifted, composerSidebarBackground: c.raised,
+    rate_limit_fill: c.accent, rate_limit_empty: c.lifted, briefLabelYou: c.blue, briefLabelClaude: c.accent,
+  }
+  for (const name of ['red', 'blue', 'green', 'yellow', 'purple', 'orange', 'pink', 'cyan']) overrides[`${name}_FOR_SUBAGENTS_ONLY`] = c[name]
+  return { name: t.label, base: modeOf(t), overrides }
+}
+
 const failures = []
 for (const t of THEMES) {
   const mode = modeOf(t)
@@ -389,6 +409,10 @@ for (const t of THEMES) {
   copyFileSync(join(TOOLS, 'shared', 'make-colors.d.ts'), join(dir, 'hooks', 'make-colors.d.ts'))
   writeFileSync(join(dir, 'tests', t.ground ? 'theme.test.tsx' : 'backdrop.test.tsx'), t.ground ? stillTest(t) : sceneTest(t))
   if (t.clock) writeFileSync(join(dir, 'tests', 'clock.test.tsx'), clockTest(t))
+  if (t.terminal) {
+    mkdirSync(join(dir, 'themes'), { recursive: true })
+    writeFileSync(join(dir, 'themes', `${t.name}.json`), JSON.stringify(terminalTheme(t), null, 2) + '\n')
+  }
   // A shader theme's GPU scene: tools/shaders/<name>.ts, shipped beside the register module.
   if (t.shader) copyFileSync(join(TOOLS, 'shaders', `${t.name}.ts`), join(dir, 'hooks', 'shader.ts'))
   if (t.monitor) {

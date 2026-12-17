@@ -1063,6 +1063,46 @@
       }
     },
     {
+      "name": "dracula",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/dracula-0.1.0.zip",
+        "sha256": "ba77fe758c3402db907ef7780b343982b29bf0ba466a0601e49441ef98abab90"
+      }
+    },
+    {
+      "name": "catppuccin-mocha",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/catppuccin-mocha-0.1.0.zip",
+        "sha256": "aeffd14da74ff7c5d4045813f27fbe4bb0bb38f987a1a3605599fc4e6a80f931"
+      }
+    },
+    {
+      "name": "gruvbox",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/gruvbox-0.1.0.zip",
+        "sha256": "44e0aff8699bfb27e591130bc46d3b15f20e39788f9455204315690321940e18"
+      }
+    },
+    {
+      "name": "nord",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/nord-0.1.0.zip",
+        "sha256": "bcad98a81e019bf60560a5b0eebba7d877b2fd75b928859eb24b64191b076cee"
+      }
+    },
+    {
+      "name": "rose-pine",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/rose-pine-0.1.0.zip",
+        "sha256": "24e52f32dc8c06edda925959a60eec41f4f5e2bd96b16154be900f6f669eb4c5"
+      }
+    },
+    {
       "name": "dark-editor",
       "source": {
         "source": "archive",

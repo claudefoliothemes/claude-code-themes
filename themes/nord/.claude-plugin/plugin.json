@@ -1,0 +1,15 @@
+{
+  "name": "nord",
+  "version": "0.1.0",
+  "description": "The Nord palette for Claude Code: a cool slate-blue page, snow-white text, and icy blue accents, with its muted green, red, yellow, and purple for the role colors. Comes with the same colors for the terminal: after installing, run /theme there and pick it. Nothing moves, so it costs nothing to run. An unofficial port, not made by the Nord project.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

@@ -23,8 +23,8 @@ const MARKETPLACE = '.claude-plugin/marketplace.json'
 const TAG = `v${VERSION}`
 const publish = process.argv.includes('--publish')
 
-// The files a theme needs at install time: its manifest, icon and hooks. Tests and generated
-// types stay out of the zip.
+// The files a theme needs at install time: its manifest, icon and hooks, and its terminal colors if
+// it has them. Tests and generated types stay out of the zip.
 const filesOf = (dir) => {
   const out = []
   const walk = (d) => {
@@ -35,7 +35,7 @@ const filesOf = (dir) => {
       } else out.push(relative(dir, p).split('\\').join('/'))
     }
   }
-  for (const top of ['.claude-plugin', 'hooks']) walk(join(dir, top))
+  for (const top of ['.claude-plugin', 'hooks', 'themes']) if (existsSync(join(dir, top))) walk(join(dir, top))
   // A theme that keeps state (System Monitor's readings) ships its own type contract, which its
   // manifest names. That folder is the theme's, not the engine's generated one skipped above.
   const contract = join(dir, 'types')

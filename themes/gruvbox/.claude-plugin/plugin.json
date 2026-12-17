@@ -1,0 +1,15 @@
+{
+  "name": "gruvbox",
+  "version": "0.1.0",
+  "description": "The Gruvbox dark palette for Claude Code: a warm charcoal page, cream text, and orange accents, with its earthy green, red, yellow, and purple for the role colors. Comes with the same colors for the terminal: after installing, run /theme there and pick it. Nothing moves, so it costs nothing to run. An unofficial port, not made by the Gruvbox project.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

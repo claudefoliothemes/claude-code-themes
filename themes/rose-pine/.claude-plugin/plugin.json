@@ -1,0 +1,15 @@
+{
+  "name": "rose-pine",
+  "version": "0.1.0",
+  "description": "The Rosé Pine palette for Claude Code: a dark violet-black page, pale lavender text, and iris accents, with its soft teal, rose, and gold for the role colors. Comes with the same colors for the terminal: after installing, run /theme there and pick it. Nothing moves, so it costs nothing to run. An unofficial port, not made by the Rosé Pine project.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
