@@ -2198,6 +2198,33 @@ export const THEMES = [
     },
   },
   {
+    name: 'pearl-inlay-live',
+    label: 'Pearl Inlay Live',
+    description: 'The lid of a Korean lacquer box, the kind inlaid with mother-of-pearl that is called najeonchilgi, drawn live on your graphics card: black lacquer rubbed to a deep shine, and set into it, in thousands of slivers of shell, an old pine, mountains laid strip by strip, curling clouds, running water, a thin border, and a full moon. Every sliver turns from silver to teal to pink as the light goes over it. Three cranes of the same shell fly slowly across the lid. Your pointer is a lamp, and the colors run round it as they would if you tilted the box in your hands; a press sends a ring of light out over the whole lid. With quiet sound: still air and a few plucked, ringing notes.',
+    alt: 'A Korean mother-of-pearl lacquer picture on black: three cranes flying past a full moon, curling clouds, a pine tree, layered mountains, and running water, all in iridescent silver, teal, and pink shell with a patterned border',
+    shader: true,
+    tint: '#070506',
+    opacity: 0.28,
+    roles: { accent: '#9fdcd2', danger: '#ff7161', success: '#7fdcb0', warning: '#ffcb80', pro: '#d3b3e6' },
+    anchors: { 'surface-0': '#0c090b', 'surface-1': '#120e11', 'surface-2': '#181417', 'surface-3': '#1f1a1e', 'text-primary': '#f3f3f1', 'text-secondary': '#d0d0d0', 'text-muted': '#98959a' },
+    sound: {
+      ambience: {
+        reverb: 0.85,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.05, filter: { type: 'bandpass', hz: 180, to: 420 }, tremolo: { hz: 0.05, depth: 0.5 } },
+          { wave: 'sine', notes: ['D4', 'E4', 'G4', 'A4', 'B4', 'D5'], scatter: 0.016, attack: 0.002, release: 2.8, glide: -0.3, gain: 0.065 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['D6', 'A6'], attack: 0.002, release: 0.6, gain: 0.12 }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['G5', 'A5', 'D6'], step: 0.08, attack: 0.002, release: 0.7, gain: 0.15 }] },
+        done: { reverb: 0.8, layers: [{ wave: 'sine', notes: ['D5', 'G5', 'A5', 'D6'], step: 0.15, attack: 0.003, release: 2, gain: 0.14 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['A5', 'D6'], step: 0.2, attack: 0.002, release: 0.9, gain: 0.15 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
     name: 'machine-rising',
     label: 'Machine Rising',
     description: 'A chrome robot endoskeleton with a pulsing red eye looms over a burning future city: searchlights sweep the smoke, hunter drones cross, laser fire flashes, and embers rise.',
