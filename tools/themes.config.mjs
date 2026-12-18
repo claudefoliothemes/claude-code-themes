@@ -795,6 +795,34 @@ export const THEMES = [
     },
   },
   {
+    name: 'digital-rain-v2',
+    label: 'Digital Rain V2',
+    description: 'Digital Rain, done over, drawn live on your graphics card: code falling like real rain at four distances into dark water, with a cold light coming up behind the horizon. It is the same code as Digital Rain, in mirrored katakana, digits, and a few letters, green near the water and sea green higher up, with a violet stream here and there. Every stream slides down whole, goes into the water where its distance meets it, and opens a set of rings there, and the water shows all of it upside down. The rain bends around your pointer and lights up, and a press sends a wave out through it. With quiet sound: soft rain, a low hum, and glassy drops.',
+    alt: 'Strings of glowing green katakana and digits falling like rain into dark water, with their reflections, rings on the surface, and a teal light on the horizon',
+    shader: true,
+    tint: '#030c10',
+    opacity: 0.42,
+    roles: { accent: '#3fe0c0', danger: '#ff6b7d', success: '#5fe0a4', warning: '#f0c869', pro: '#a98fff' },
+    anchors: { 'surface-0': '#030b0f', 'surface-1': '#061217', 'surface-2': '#09181e', 'surface-3': '#0c1e25', 'text-primary': '#e6fbf7', 'text-secondary': '#b4d9d5', 'text-muted': '#7fa8a8' },
+    sound: {
+      ambience: {
+        reverb: 0.7,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.16, filter: { type: 'bandpass', hz: 900, to: 1700 }, tremolo: { hz: 0.08, depth: 0.35 } },
+          { wave: 'sine', drone: true, notes: ['D2'], gain: 0.06, tremolo: { hz: 0.06, depth: 0.5 } },
+          { wave: 'sine', notes: ['A5', 'B5', 'D6', 'E6', 'F#6', 'A6'], scatter: 0.12, attack: 0.002, release: 0.7, glide: 2, gain: 0.045 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['D4', 'A4'], glide: 5, attack: 0.004, release: 0.6, gain: 0.2 }, { wave: 'pink', attack: 0.01, release: 0.5, gain: 0.07, filter: { type: 'bandpass', hz: 1400, to: 500 } }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['A5', 'D6'], step: 0.07, glide: 1, attack: 0.002, release: 0.3, gain: 0.17 }] },
+        done: { reverb: 0.8, layers: [{ wave: 'sine', notes: ['D5', 'F#5', 'A5', 'E6'], step: 0.11, attack: 0.003, release: 1.5, gain: 0.13 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['F#5', 'B5'], step: 0.16, attack: 0.002, release: 0.7, gain: 0.16 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -6, attack: 0.008, release: 0.5, gain: 0.28 }] },
+      },
+    },
+  },
+  {
     name: 'snow-night',
     label: 'Snow Night',
     description: 'Snow falling in three depths over pine hills and a cabin with one lit window, under a moon. Move the pointer over the margins and the flakes swirl away from it like a breath of wind. With quiet sound: winter wind and a far-off bell.',

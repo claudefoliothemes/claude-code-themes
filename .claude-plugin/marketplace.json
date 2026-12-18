@@ -1103,6 +1103,14 @@
       }
     },
     {
+      "name": "digital-rain-v2",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/digital-rain-v2-0.1.0.zip",
+        "sha256": "1593c98bcc1f26adfb28260e50a1cf2b2777462cb46cfd3934b9deadc5dc081d"
+      }
+    },
+    {
       "name": "dark-editor",
       "source": {
         "source": "archive",

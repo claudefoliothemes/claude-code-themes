@@ -1,0 +1,15 @@
+{
+  "name": "digital-rain-v2",
+  "version": "0.1.0",
+  "description": "Digital Rain, done over, drawn live on your graphics card: code falling like real rain at four distances into dark water, with a cold light coming up behind the horizon. It is the same code as Digital Rain, in mirrored katakana, digits, and a few letters, green near the water and sea green higher up, with a violet stream here and there. Every stream slides down whole, goes into the water where its distance meets it, and opens a set of rings there, and the water shows all of it upside down. The rain bends around your pointer and lights up, and a press sends a wave out through it. With quiet sound: soft rain, a low hum, and glassy drops.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
