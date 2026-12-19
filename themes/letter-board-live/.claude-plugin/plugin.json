@@ -1,0 +1,15 @@
+{
+  "name": "letter-board-live",
+  "version": "0.1.0",
+  "description": "A felt letter board on a desk at night, drawn live on your graphics card in pixel art, with a few words to keep you going: KEEP GOING, YOU'RE CLOSER THAN YOU THINK, DONE IS BETTER THAN PERFECT, START WHERE YOU ARE, and nine more. Every eighteen seconds the letters come off and the next saying goes up one letter at a time. Warm fairy lights hang along the ceiling and around the board, rain runs down a window with the city behind it, a mug steams, and a candle burns. Move the pointer over the margins to warm the room and wake the lights near it, and press to light them all and make the letters jump. With quiet sound: soft rain and a music box note now and then.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

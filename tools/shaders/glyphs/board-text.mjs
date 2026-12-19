@@ -1,0 +1,101 @@
+// The letters and the lines of Letter Board Live. Each letter is 5 wide and 7 tall, drawn here by
+// hand as rows of # and dots. A shader has no font and no strings, so both travel as numbers:
+// `node tools/shaders/glyphs/board-text.mjs` rewrites the tables between the two marks in
+// ../letter-board-live.ts, and writes the same letters and lines to ../../scenes/_board-text.mjs
+// for the still picture.
+//   FONT: two rows a letter, as the rain's glyphs are kept: its top four rows of pixels (5 bits
+//         each, the leftmost pixel 16), then its bottom three and a 0. Letter 0 is a space.
+//   TEXT: two rows a line, four lines a saying. A line is 12 letters, two to a number (the first
+//         plus 32 times the second): eight letters in the first row, four in the second, which
+//         then holds how many lines the saying has and whether this line sits half a letter right.
+import { readFileSync, writeFileSync } from 'node:fs'
+import { dirname, join } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const LETTERS = `
+A .###.|#...#|#...#|#####|#...#|#...#|#...#
+B ####.|#...#|#...#|####.|#...#|#...#|####.
+C .###.|#...#|#....|#....|#....|#...#|.###.
+D ####.|#...#|#...#|#...#|#...#|#...#|####.
+E #####|#....|#....|####.|#....|#....|#####
+F #####|#....|#....|####.|#....|#....|#....
+G .###.|#...#|#....|#.###|#...#|#...#|.###.
+H #...#|#...#|#...#|#####|#...#|#...#|#...#
+I .###.|..#..|..#..|..#..|..#..|..#..|.###.
+J ..###|...#.|...#.|...#.|...#.|#..#.|.##..
+K #...#|#..#.|#.#..|##...|#.#..|#..#.|#...#
+L #....|#....|#....|#....|#....|#....|#####
+M #...#|##.##|#.#.#|#.#.#|#...#|#...#|#...#
+N #...#|##..#|#.#.#|#..##|#...#|#...#|#...#
+O .###.|#...#|#...#|#...#|#...#|#...#|.###.
+P ####.|#...#|#...#|####.|#....|#....|#....
+Q .###.|#...#|#...#|#...#|#.#.#|#..#.|.##.#
+R ####.|#...#|#...#|####.|#.#..|#..#.|#...#
+S .####|#....|#....|.###.|....#|....#|####.
+T #####|..#..|..#..|..#..|..#..|..#..|..#..
+U #...#|#...#|#...#|#...#|#...#|#...#|.###.
+V #...#|#...#|#...#|#...#|#...#|.#.#.|..#..
+W #...#|#...#|#...#|#.#.#|#.#.#|##.##|#...#
+X #...#|#...#|.#.#.|..#..|.#.#.|#...#|#...#
+Y #...#|#...#|.#.#.|..#..|..#..|..#..|..#..
+Z #####|....#|...#.|..#..|.#...|#....|#####
+' ..#..|..#..|.#...|.....|.....|.....|.....
+. .....|.....|.....|.....|.....|.##..|.##..
+! ..#..|..#..|..#..|..#..|..#..|.....|..#..
+, .....|.....|.....|.....|.##..|..#..|.#...
+? .###.|#...#|....#|...#.|..#..|.....|..#..
+`.trim().split('\n').map((line) => {
+  const [name, art] = line.split(' ')
+  const rows = art.split('|')
+  if (rows.length !== 7 || rows.some((r) => r.length !== 5)) throw new Error(`bad letter ${name}`)
+  return [name, rows.map((r) => [...r].reduce((n, ch, i) => n + (ch === '#' ? 16 >> i : 0), 0))]
+})
+
+// Our own words, in capitals, at most 12 letters a line and 4 lines.
+export const SAYINGS = [
+  ['KEEP GOING', "YOU'RE", 'CLOSER THAN', 'YOU THINK'],
+  ['ONE SMALL', 'STEP', 'STILL', 'COUNTS'],
+  ['DONE IS', 'BETTER THAN', 'PERFECT'],
+  ['START', 'WHERE', 'YOU ARE'],
+  ['PROGRESS', 'OVER', 'PERFECTION'],
+  ["YOU'VE DONE", 'HARD THINGS', 'BEFORE'],
+  ['BREATHE.', 'THEN BEGIN', 'AGAIN.'],
+  ['MAKE IT', 'WORK. THEN', 'MAKE IT', 'BETTER.'],
+  ['TODAY IS', 'A GOOD DAY', 'TO TRY'],
+  ['LITTLE BY', 'LITTLE', 'BECOMES', 'A LOT'],
+  ['BE PROUD', 'OF HOW FAR', "YOU'VE COME"],
+  ['REST IS', 'PART OF', 'THE WORK'],
+]
+
+const WIDE = 12
+const codeOf = (ch) => {
+  if (ch === ' ') return 0
+  const at = LETTERS.findIndex(([name]) => name === ch)
+  if (at < 0) throw new Error(`no letter for ${ch}`)
+  return at + 1
+}
+const font = [[0, 0, 0, 0, 0, 0, 0], ...LETTERS.map(([, rows]) => rows)]
+const text = SAYINGS.flatMap((saying) => {
+  if (saying.length > 4) throw new Error(`too many lines: ${saying[0]}`)
+  return [0, 1, 2, 3].map((n) => {
+    const line = saying[n] ?? ''
+    if (line.length > WIDE) throw new Error(`too long: ${line}`)
+    const spare = WIDE - line.length
+    const padded = (' '.repeat(Math.floor(spare / 2)) + line).padEnd(WIDE)
+    const pairs = [0, 1, 2, 3, 4, 5].map((k) => codeOf(padded[k * 2]) + 32 * codeOf(padded[k * 2 + 1]))
+    return [pairs.slice(0, 4), [pairs[4], pairs[5], saying.length, spare % 2]]
+  })
+})
+
+const here = dirname(fileURLToPath(import.meta.url))
+const file = join(here, '..', 'letter-board-live.ts')
+const source = readFileSync(file, 'utf8')
+const START = '// board table: start\n', END = '// board table: end\n'
+const a = source.indexOf(START), b = source.indexOf(END)
+if (a < 0 || b < a) throw new Error('marks not found in letter-board-live.ts')
+const rows = (list) => list.map((r) => `  [${r.join(', ')}],`).join('\n')
+writeFileSync(file, source.slice(0, a + START.length) +
+  `const SAYINGS = ${SAYINGS.length}\nconst FONT = table([\n${rows(font.flatMap((r) => [r.slice(0, 4), [...r.slice(4), 0]]))}\n])\nconst TEXT = table([\n${rows(text.flat())}\n])\n` + source.slice(b))
+writeFileSync(join(here, '..', '..', 'scenes', '_board-text.mjs'),
+  `// Generated by tools/shaders/glyphs/board-text.mjs. FONT_ROWS: a letter's seven rows, 5 bits a row, the leftmost pixel 16.\nexport const FONT_ROWS = ${JSON.stringify(Object.fromEntries(LETTERS))}\nexport const SAYINGS = ${JSON.stringify(SAYINGS)}\n`)
+console.log(`${font.length} letters and ${SAYINGS.length} sayings written`)

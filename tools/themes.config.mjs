@@ -795,6 +795,63 @@ export const THEMES = [
     },
   },
   {
+    name: 'christmas-eve-live',
+    label: 'Christmas Eve Live',
+    description: 'Christmas Eve, drawn live on your graphics card in pixel art: a brick fireplace with a real flickering fire that lights the room, three stockings on the mantel, a wreath, a cat asleep on the rug, snow falling past a moonlit window, and a tree with twinkling lights, ornaments, a star, and presents under it. A string of colored bulbs hangs along the ceiling. Move the pointer over the margins to warm the room and wake the lights near it, and press to make the fire flare and every light come on at once. With quiet sound: a crackling fire and soft bells.',
+    alt: 'A pixel-art living room on Christmas Eve: a brick fireplace with a fire, stockings, and a wreath, a cat asleep on a red rug, a snowy window, a lit Christmas tree with presents, and colored lights along the ceiling',
+    shader: true,
+    tint: '#1f1218',
+    opacity: 0.46,
+    roles: { accent: '#ff7a5c', danger: '#ff5a5f', success: '#5fd38a', warning: '#ffd166', pro: '#c8a6ff' },
+    anchors: { 'surface-0': '#201319', 'surface-1': '#27181f', 'surface-2': '#2e1d25', 'surface-3': '#35222b', 'text-primary': '#fbf0e8', 'text-secondary': '#e2d0cc', 'text-muted': '#ae9a9a' },
+    sound: {
+      ambience: {
+        reverb: 0.35,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.2, filter: { type: 'bandpass', hz: 220, to: 480 }, tremolo: { hz: 0.13, depth: 0.5 } },
+          { wave: 'pink', scatter: 3.2, attack: 0.001, release: 0.04, gain: 0.2, filter: { type: 'highpass', hz: 2400 } },
+          { wave: 'pink', scatter: 0.5, attack: 0.002, release: 0.12, gain: 0.16, filter: { type: 'bandpass', hz: 900, to: 1800 } },
+          { wave: 'sine', notes: ['E6', 'G6', 'A6', 'C7', 'D7'], scatter: 0.05, attack: 0.002, release: 1.6, gain: 0.035 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.6, layers: [{ wave: 'pink', attack: 0.004, release: 0.5, gain: 0.2, filter: { type: 'bandpass', hz: 500, to: 1600 } }, { wave: 'sine', notes: ['E6', 'G6', 'C7'], step: 0.05, attack: 0.002, release: 0.9, gain: 0.11 }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['G5', 'C6'], step: 0.08, attack: 0.002, release: 0.6, gain: 0.15 }] },
+        done: { reverb: 0.8, layers: [{ wave: 'sine', notes: ['C5', 'E5', 'G5', 'C6', 'E6'], step: 0.12, attack: 0.003, release: 1.8, gain: 0.13 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['E6', 'C6'], step: 0.2, attack: 0.002, release: 0.9, gain: 0.14 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['C3'], glide: -5, attack: 0.01, release: 0.5, gain: 0.26 }] },
+      },
+    },
+  },
+  {
+    name: 'letter-board-live',
+    label: 'Letter Board Live',
+    description: 'A felt letter board on a desk at night, drawn live on your graphics card in pixel art, with a few words to keep you going: KEEP GOING, YOU\'RE CLOSER THAN YOU THINK, DONE IS BETTER THAN PERFECT, START WHERE YOU ARE, and nine more. Every eighteen seconds the letters come off and the next saying goes up one letter at a time. Warm fairy lights hang along the ceiling and around the board, rain runs down a window with the city behind it, a mug steams, and a candle burns. Move the pointer over the margins to warm the room and wake the lights near it, and press to light them all and make the letters jump. With quiet sound: soft rain and a music box note now and then.',
+    alt: 'A pixel-art desk at night with a black felt letter board in an oak frame that reads KEEP GOING, YOU ARE CLOSER THAN YOU THINK, ringed with warm fairy lights, beside a plant and a candle, with a rainy city window, books, and a steaming mug',
+    shader: true,
+    tint: '#14111f',
+    opacity: 0.42,
+    roles: { accent: '#ffc46b', danger: '#ff6b78', success: '#6fd8a0', warning: '#ffb35c', pro: '#b79bff' },
+    anchors: { 'surface-0': '#15121f', 'surface-1': '#1b1727', 'surface-2': '#211c2f', 'surface-3': '#282237', 'text-primary': '#f6f1ea', 'text-secondary': '#d6cfd8', 'text-muted': '#9c94a8' },
+    sound: {
+      ambience: {
+        reverb: 0.5,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.2, filter: { type: 'bandpass', hz: 1100, to: 2400 }, tremolo: { hz: 0.09, depth: 0.3 } },
+          { wave: 'pink', drone: true, gain: 0.1, filter: { type: 'bandpass', hz: 180, to: 320 }, tremolo: { hz: 0.05, depth: 0.4 } },
+          { wave: 'sine', notes: ['C5', 'E5', 'G5', 'A5', 'C6', 'E6'], scatter: 0.04, attack: 0.002, release: 1.8, gain: 0.05 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['C6', 'G6'], step: 0.05, attack: 0.002, release: 0.7, gain: 0.13 }, { wave: 'pink', attack: 0.001, release: 0.03, gain: 0.14, filter: { type: 'highpass', hz: 2800 } }] },
+        send: { reverb: 0.4, layers: [{ wave: 'pink', attack: 0.001, release: 0.03, gain: 0.16, filter: { type: 'highpass', hz: 2600 } }, { wave: 'sine', notes: ['E5', 'A5'], step: 0.08, attack: 0.002, release: 0.5, gain: 0.13 }] },
+        done: { reverb: 0.8, layers: [{ wave: 'sine', notes: ['C5', 'E5', 'G5', 'C6'], step: 0.13, attack: 0.003, release: 1.7, gain: 0.13 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['A5', 'E6'], step: 0.18, attack: 0.002, release: 0.8, gain: 0.14 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['C3'], glide: -5, attack: 0.01, release: 0.5, gain: 0.26 }] },
+      },
+    },
+  },
+  {
     name: 'digital-rain-v2',
     label: 'Digital Rain V2',
     description: 'Digital Rain, done over, drawn live on your graphics card: code falling like real rain at four distances into dark water, with a cold light coming up behind the horizon. It is the same code as Digital Rain, in mirrored katakana, digits, and a few letters, green near the water and sea green higher up, with a violet stream here and there. Every stream slides down whole, goes into the water where its distance meets it, and opens a set of rings there, and the water shows all of it upside down. The rain bends around your pointer and lights up, and a press sends a wave out through it. With quiet sound: soft rain, a low hum, and glassy drops.',

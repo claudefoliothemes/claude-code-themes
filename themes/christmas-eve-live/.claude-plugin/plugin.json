@@ -1,0 +1,15 @@
+{
+  "name": "christmas-eve-live",
+  "version": "0.1.0",
+  "description": "Christmas Eve, drawn live on your graphics card in pixel art: a brick fireplace with a real flickering fire that lights the room, three stockings on the mantel, a wreath, a cat asleep on the rug, snow falling past a moonlit window, and a tree with twinkling lights, ornaments, a star, and presents under it. A string of colored bulbs hangs along the ceiling. Move the pointer over the margins to warm the room and wake the lights near it, and press to make the fire flare and every light come on at once. With quiet sound: a crackling fire and soft bells.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
