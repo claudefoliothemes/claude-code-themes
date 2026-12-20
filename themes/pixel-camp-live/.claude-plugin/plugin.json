@@ -1,0 +1,15 @@
+{
+  "name": "pixel-camp-live",
+  "version": "0.1.0",
+  "description": "Pixel Camp, drawn live on your graphics card: a campfire in a ring of stones that really flickers and lights the camp, sparks climbing into the dark, a tent lit from inside, a lantern on a post, tall pines with an owl that blinks, a lake under a full moon, mountains, twinkling stars, a shooting star now and then, and fireflies wandering through the grass. Move the pointer over the margins to stir the fire and draw the fireflies' light, and press to make the fire flare and throw up a shower of sparks. With quiet sound: a crackling fire, crickets, and an owl.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

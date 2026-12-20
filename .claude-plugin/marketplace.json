@@ -1127,6 +1127,22 @@
       }
     },
     {
+      "name": "pixel-camp-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/pixel-camp-live-0.1.0.zip",
+        "sha256": "9164dff4c89e04c703270ff62470b7858d40ae71e2979efd62e3b3c491083963"
+      }
+    },
+    {
+      "name": "jellyfish-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/jellyfish-live-0.1.0.zip",
+        "sha256": "eb08eb6d3c559756724c6a51783504de0722dda5497868a272305c28c7842e77"
+      }
+    },
+    {
       "name": "dark-editor",
       "source": {
         "source": "archive",

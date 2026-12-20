@@ -1,0 +1,15 @@
+{
+  "name": "jellyfish-live",
+  "version": "0.1.0",
+  "description": "Deep water at night, drawn live on your graphics card, with jellyfish rising through it at three distances, each lit from inside in aqua, violet, rose, or sea green: a clear ribbed bell with a bright heart that pulses as it swims, and long tentacles rippling behind. Faint shafts of light come down from the surface, and the water is full of sea sparkle, the plankton that glows when it is stirred. A few specks wink by themselves; move the pointer over the margins and they light up around it, and press to send a ring of light out through the water and make every jellyfish flare. With quiet sound: deep water, slow bubbles, and soft glass tones.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
