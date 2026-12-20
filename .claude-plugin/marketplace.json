@@ -1143,6 +1143,22 @@
       }
     },
     {
+      "name": "sky-clock-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/sky-clock-live-0.1.0.zip",
+        "sha256": "87030b122481e63e22065ac12885996ed2227e158c4090d24b77f2e98fc1ba3a"
+      }
+    },
+    {
+      "name": "braille-stars-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/braille-stars-live-0.1.0.zip",
+        "sha256": "ada7a044453beef87ba27259490a1d33cf942c25175bb767bedea05c67a68f3b"
+      }
+    },
+    {
       "name": "dark-editor",
       "source": {
         "source": "archive",

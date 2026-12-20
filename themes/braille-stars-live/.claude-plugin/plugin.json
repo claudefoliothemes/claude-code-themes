@@ -1,0 +1,15 @@
+{
+  "name": "braille-stars-live",
+  "version": "0.1.0",
+  "description": "Braille Stars, drawn live on your graphics card: a night sky set in braille, where every star is a dot of a braille cell on the grid a terminal would print, thick along a band like the Milky Way. The stars twinkle, each at its own pace, a shooting star crosses every few seconds and lights the dots it passes, and a constellation at the top right spells \"stars\" in braille letters. Move the pointer over the margins to fill in the dots around it, and press to send a ring out through the grid. With quiet sound: a low hum and far-off glassy pings.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

@@ -150,6 +150,20 @@ const clockHands = (): { hourX: number; hourY: number; minuteX: number; minuteY:
 // Set once the minute timer is running, so a second session.start does not start another.
 let isTicking = false
 `
+// A shader theme whose sky follows the day (config `wallClock: 'day'`) takes one hand instead:
+// where this computer's time stands on a 24-hour dial, midnight at the top.
+const dayClockBlock = `
+// Where this computer's time of day stands on a 24-hour dial, midnight at the top, as the two
+// parts of its direction (across, then up), which is what the shader's \`values\` take.
+const clockHands = (): { dayX: number; dayY: number } => {
+  const now = new Date()
+  const turn = ((now.getHours() + now.getMinutes() / 60 + now.getSeconds() / 3600) / 24) * 2 * Math.PI
+
+  return { dayX: Math.sin(turn), dayY: Math.cos(turn) }
+}
+// Set once the minute timer is running, so a second session.start does not start another.
+let isTicking = false
+`
 const lifecycleFor = (t) => {
   if (t.wallClock && (t.monitor || !t.shader)) throw new Error(`${t.name}: wallClock is for shader themes without a monitor`)
   const base = t.monitor ? monitorLifecycle : lifecycle
@@ -209,7 +223,7 @@ const withCalendar = (scene: string, now: Date): string => {
   return source.split('__TZ__').join(clean(tz)).split('__SEASON__').join(season)
 }
 ` : ''}
-${t.wallClock ? wallClockBlock : ''}${t.monitor ? MONITOR_TOP + '\n' : ''}${lifecycleFor(t)}
+${t.wallClock === 'day' ? dayClockBlock : t.wallClock ? wallClockBlock : ''}${t.monitor ? MONITOR_TOP + '\n' : ''}${lifecycleFor(t)}
 ${t.monitor ? MONITOR_HOOKS : ''}
   // Drawn once, as a plain image (cheaper than isInteractive's frame); the scene's own CSS moves it.
   // Never redraw it on a timer: each redraw blanks the backdrop and slows the app.
@@ -222,7 +236,7 @@ ${t.monitor ? MONITOR_HOOKS : ''}
     }
 
     const { Svg } = $.ui.resolve(e)
-${t.shader ? `    const still = <Svg source={SCENE} alt="${t.alt}" />
+${t.shader ? `    const still = <Svg source={${t.clock ? 'atLocalTime()' : 'SCENE'}} alt="${t.alt}" />
     // A shader (./shader.ts) draws the scene live on the GPU and answers the pointer. A Claude Code
     // from before shaders gives no Shader, and the Svg is then the whole scene; the app also falls
     // back to it under Reduce Motion or on a weak GPU, so it is a finished picture by itself.

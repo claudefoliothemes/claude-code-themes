@@ -1,0 +1,15 @@
+{
+  "name": "sky-clock-live",
+  "version": "0.1.0",
+  "description": "Sky Clock, drawn live on your graphics card: a valley whose sky keeps your computer's time. The sun rises behind the hills at six, crosses the window, and sets at seven in the evening, and the moon takes the night. The sky turns from rose at dawn to blue, to orange and violet at dusk, to a dark full of twinkling stars, while clouds drift by in the color of the hour. A cabin on the hill lights its windows in the evening and keeps a thread of smoke going, and fireflies come out after dark. Move the pointer over the margins to thin the clouds and brighten the stars, and press to send a ring of light across the sky. With quiet sound: a soft wind and slow, warm notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

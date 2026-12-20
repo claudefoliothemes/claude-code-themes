@@ -155,8 +155,18 @@ export const table = (rows: number[][]) => ({ at: (i: number): any => { const r 
 const HOUR_TURN = ((10 + 8 / 60) / 12) * 2 * Math.PI
 const MINUTE_TURN = (8 / 60) * 2 * Math.PI
 const PREVIEW_VALUES: Record<string, number> = { hourX: Math.sin(HOUR_TURN), hourY: Math.cos(HOUR_TURN), minuteX: Math.sin(MINUTE_TURN), minuteY: Math.cos(MINUTE_TURN) }
-export const values = (ranges: Record<string, readonly [number, number]>): Record<string, number> =>
-  Object.fromEntries(Object.keys(ranges).map(name => [name, PREVIEW_VALUES[name] ?? ranges[name]![0]]))
+// A sky that follows the day (dayX, dayY: the time on a 24-hour dial) runs a whole day in twelve
+// seconds here, starting at half past seven in the morning, so a preview shows every hour.
+const dayTurn = () => (((7.5 + (time - 20.05) * 2) / 24) % 1) * 2 * Math.PI
+export const values = (ranges: Record<string, readonly [number, number]>): Record<string, number> => {
+  const set: Record<string, number> = {}
+  for (const name of Object.keys(ranges)) {
+    if (name === 'dayX') Object.defineProperty(set, name, { get: () => Math.sin(dayTurn()), enumerable: true })
+    else if (name === 'dayY') Object.defineProperty(set, name, { get: () => Math.cos(dayTurn()), enumerable: true })
+    else set[name] = PREVIEW_VALUES[name] ?? ranges[name]![0]
+  }
+  return set
+}
 
 // The angle of a direction, as the shader's two-argument atan gives it.
 export const atan = (y: number, x: number) => Math.atan2(y, x)
