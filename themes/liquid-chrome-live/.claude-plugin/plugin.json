@@ -1,0 +1,15 @@
+{
+  "name": "liquid-chrome-live",
+  "version": "0.1.0",
+  "description": "A pool of black liquid metal in a dark studio, folding over itself very slowly, drawn live on your graphics card. It has no color of its own: everything in it is a reflection of white, cold blue, and rose lights hung around the room, and where it turns steeply away it picks up the thin colors of oil on water. The metal lies calmer behind the chat and folds more toward the edges. Move the pointer over the margins to push a dent into it and watch the metal well up around your finger, and press to drop a weight in and send ripples across the whole pool. With quiet sound: a deep hum and soft metallic tones.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

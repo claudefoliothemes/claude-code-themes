@@ -1,0 +1,15 @@
+{
+  "name": "kintsugi-live",
+  "version": "0.1.0",
+  "description": "A dark glazed bowl that was dropped once and mended with gold, seen up close and lit live on your graphics card. The cracks run out from the place it struck, and each one is filled with a raised bead of gold. A few of the pieces came from other bowls: indigo with waves, celadon with linked rings, and gray raku with a fine crackle. Every piece sits at its own slight angle, so the light of a drifting lamp breaks at the seams, gold dust glints, and now and then a warm glow runs out through the cracks. Move the pointer over the margins to hold a second lamp to it, and press to melt the gold and send the glow outward. With quiet sound: a low room tone and slow singing-bowl notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

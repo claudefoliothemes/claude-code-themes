@@ -795,6 +795,62 @@ export const THEMES = [
     },
   },
   {
+    name: 'kintsugi-live',
+    label: 'Kintsugi Live',
+    description: 'A dark glazed bowl that was dropped once and mended with gold, seen up close and lit live on your graphics card. The cracks run out from the place it struck, and each one is filled with a raised bead of gold. A few of the pieces came from other bowls: indigo with waves, celadon with linked rings, and gray raku with a fine crackle. Every piece sits at its own slight angle, so the light of a drifting lamp breaks at the seams, gold dust glints, and now and then a warm glow runs out through the cracks. Move the pointer over the margins to hold a second lamp to it, and press to melt the gold and send the glow outward. With quiet sound: a low room tone and slow singing-bowl notes.',
+    alt: 'Black glazed ceramic covered in branching cracks filled with shining gold that spread from one point at the right, with some pieces in patterned indigo, green, and gray',
+    shader: true,
+    tint: '#080a10',
+    opacity: 0.34,
+    roles: { accent: '#e2b04e', danger: '#ff6f6a', success: '#7fcfa6', warning: '#f0b45c', pro: '#8fa8e8' },
+    anchors: { 'surface-0': '#0a0c13', 'surface-1': '#0f121b', 'surface-2': '#141823', 'surface-3': '#1a1f2c', 'text-primary': '#f4eee0', 'text-secondary': '#d3cbb9', 'text-muted': '#9f988a' },
+    sound: {
+      ambience: {
+        reverb: 0.85,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.16, filter: { type: 'bandpass', hz: 100, to: 210 }, tremolo: { hz: 0.04, depth: 0.4 } },
+          { wave: 'sine', notes: ['D3', 'A3'], scatter: 0.018, attack: 0.02, release: 4, gain: 0.09 },
+          { wave: 'sine', notes: ['D5', 'E5', 'A5', 'B5'], scatter: 0.022, attack: 0.006, release: 3, gain: 0.04 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.85, layers: [{ wave: 'sine', notes: ['A5', 'E6'], step: 0.03, attack: 0.002, release: 1.6, gain: 0.13 }, { wave: 'sine', notes: ['D4'], attack: 0.004, release: 2, gain: 0.1 }] },
+        send: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['A5'], attack: 0.003, release: 0.6, gain: 0.14 }] },
+        done: { reverb: 0.85, layers: [{ wave: 'sine', notes: ['D4', 'A4', 'E5', 'A5'], step: 0.16, attack: 0.004, release: 2.4, gain: 0.13 }] },
+        ask: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['E5', 'B5'], step: 0.22, attack: 0.004, release: 1.2, gain: 0.14 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -4, attack: 0.004, release: 0.7, gain: 0.26 }] },
+      },
+    },
+  },
+  {
+    name: 'liquid-chrome-live',
+    label: 'Liquid Chrome Live',
+    description: 'A pool of black liquid metal in a dark studio, folding over itself very slowly, drawn live on your graphics card. It has no color of its own: everything in it is a reflection of white, cold blue, and rose lights hung around the room, and where it turns steeply away it picks up the thin colors of oil on water. The metal lies calmer behind the chat and folds more toward the edges. Move the pointer over the margins to push a dent into it and watch the metal well up around your finger, and press to drop a weight in and send ripples across the whole pool. With quiet sound: a deep hum and soft metallic tones.',
+    alt: 'Flowing folds of black liquid metal with bright silver edges and reflections in deep blue, violet, and rose',
+    shader: true,
+    tint: '#07080c',
+    opacity: 0.45,
+    roles: { accent: '#9db4ff', danger: '#ff6b8f', success: '#7be0c0', warning: '#f4c27a', pro: '#c79bff' },
+    anchors: { 'surface-0': '#090a10', 'surface-1': '#0e1017', 'surface-2': '#13161f', 'surface-3': '#191c27', 'text-primary': '#f1f3fa', 'text-secondary': '#cacfde', 'text-muted': '#9399ac' },
+    sound: {
+      ambience: {
+        reverb: 0.8,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.2, filter: { type: 'bandpass', hz: 70, to: 160 }, tremolo: { hz: 0.05, depth: 0.5 } },
+          { wave: 'sine', drone: true, notes: ['B1'], gain: 0.05, tremolo: { hz: 0.07, depth: 0.5 } },
+          { wave: 'sine', notes: ['F#5', 'B5', 'C#6', 'F#6'], scatter: 0.024, glide: -1, attack: 0.08, release: 2.8, gain: 0.035 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.8, layers: [{ wave: 'sine', notes: ['B4'], glide: -9, attack: 0.003, release: 0.5, gain: 0.18 }, { wave: 'sine', notes: ['F#6'], attack: 0.004, release: 1.2, gain: 0.05 }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['F#5'], glide: 5, attack: 0.004, release: 0.35, gain: 0.14 }] },
+        done: { reverb: 0.8, layers: [{ wave: 'sine', notes: ['B4', 'F#5', 'C#6', 'F#6'], step: 0.13, attack: 0.01, release: 1.8, gain: 0.12 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['C#6', 'F#6'], step: 0.2, attack: 0.006, release: 0.9, gain: 0.13 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['B2'], glide: -6, attack: 0.008, release: 0.7, gain: 0.28 }] },
+      },
+    },
+  },
+  {
     name: 'painted-night-live',
     label: 'Painted Night Live',
     description: 'A night sky in thick oil paint, in the manner of the post-impressionists, painted live on your graphics card: short strokes of blue laid side by side, turning in great slow swirls around stars that sit in rings of yellow and a crescent moon in a wide halo. Under it lie blue hills, a sleeping village with a steeple and a few lit windows, a field, and a tall dark cypress. The strokes travel along the swirls, the halos turn, and the windows flicker. Move the pointer over the margins to stir the paint around it, and press to make every star flare. With quiet sound: a low drone and slow bell tones.',

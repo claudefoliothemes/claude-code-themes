@@ -42,7 +42,7 @@ class Buf {
   constructor(o: any, fn: any) { this.o = o ?? {}; this.fn = fn }
   dims(): [number, number] {
     if (this.o.size) return [this.o.size[0] ?? this.o.size.x, this.o.size[1] ?? this.o.size.y]
-    const k = (this.o.scale ?? 1) / preview.coarse
+    const k = (this.o.scale ?? 1) / (this.o.once ? 1 : preview.coarse) // one made once is worth making sharp
     return [Math.max(1, Math.round(size.x * k)), Math.max(1, Math.round(size.y * k))]
   }
   get size() { const [w, h] = this.dims(); return { x: w, y: h } }
@@ -96,7 +96,7 @@ class Buf {
     }
     const out = [0, 0, 0, 0]
     // The app's levels are counted on its own, finer, buffer.
-    const l = Math.max(0, lod - Math.log2(preview.coarse))
+    const l = Math.max(0, lod - (this.o.once ? 0 : Math.log2(preview.coarse)))
     if (l <= 0) this.bilinear(this.tex, uv, out, 1)
     else { const lo = Math.floor(l), f = l - lo; this.bilinear(this.level(lo), uv, out, 1 - f); if (f > 0) this.bilinear(this.level(lo + 1), uv, out, f) }
     return vec4(out[0]!, out[1]!, out[2]!, out[3]!)

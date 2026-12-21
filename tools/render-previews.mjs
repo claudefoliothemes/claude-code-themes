@@ -121,7 +121,7 @@ async function devtools(port) {
 
 const work = mkdtempSync(join(tmpdir(), 'theme-previews-'))
 mkdirSync(OUT, { recursive: true })
-const PORT = 9333
+const PORT = Number(process.env.PREVIEW_PORT ?? 9333) // a port of its own lets two themes render at once
 const chrome = spawn(CHROME, ['--headless=new', `--user-data-dir=${join(work, 'profile')}`, `--remote-debugging-port=${PORT}`, `--window-size=${W},${H}`, '--hide-scrollbars', '--no-first-run', 'about:blank'], { stdio: 'ignore' })
 
 try {

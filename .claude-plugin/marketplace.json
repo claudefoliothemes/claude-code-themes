@@ -1175,6 +1175,22 @@
       }
     },
     {
+      "name": "kintsugi-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/kintsugi-live-0.1.0.zip",
+        "sha256": "5a0be95bc1c9fa340496c4280d424270acd6d41963912bcf3528809568c3f0f8"
+      }
+    },
+    {
+      "name": "liquid-chrome-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/liquid-chrome-live-0.1.0.zip",
+        "sha256": "bd9a3d0cf89b010de3cad80ddbd232b1e8f2fe4219729af490286905d857fd77"
+      }
+    },
+    {
       "name": "dark-editor",
       "source": {
         "source": "archive",
