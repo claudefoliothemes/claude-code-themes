@@ -795,6 +795,63 @@ export const THEMES = [
     },
   },
   {
+    name: 'painted-night-live',
+    label: 'Painted Night Live',
+    description: 'A night sky in thick oil paint, in the manner of the post-impressionists, painted live on your graphics card: short strokes of blue laid side by side, turning in great slow swirls around stars that sit in rings of yellow and a crescent moon in a wide halo. Under it lie blue hills, a sleeping village with a steeple and a few lit windows, a field, and a tall dark cypress. The strokes travel along the swirls, the halos turn, and the windows flicker. Move the pointer over the margins to stir the paint around it, and press to make every star flare. With quiet sound: a low drone and slow bell tones.',
+    alt: 'An oil-painting night sky of swirling blue brush strokes with yellow ringed stars and an orange crescent moon, over dark blue hills, a village with lit windows and a steeple, and a tall dark cypress at the left',
+    shader: true,
+    tint: '#070d26',
+    opacity: 0.5,
+    roles: { accent: '#f2c747', danger: '#ff6b7a', success: '#7fd6a4', warning: '#f2a94f', pro: '#8fb2ff' },
+    anchors: { 'surface-0': '#080f2b', 'surface-1': '#0c1535', 'surface-2': '#101b3f', 'surface-3': '#152149', 'text-primary': '#f2f1e6', 'text-secondary': '#cfd3e6', 'text-muted': '#99a3c7' },
+    sound: {
+      ambience: {
+        reverb: 0.8,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.2, filter: { type: 'bandpass', hz: 110, to: 240 }, tremolo: { hz: 0.05, depth: 0.5 } },
+          { wave: 'sine', notes: ['D3', 'A3', 'F3'], scatter: 0.02, attack: 0.7, release: 3.6, gain: 0.09 },
+          { wave: 'sine', notes: ['A4', 'D5', 'F5', 'A5', 'C6'], scatter: 0.022, attack: 0.01, release: 2.6, gain: 0.045 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.8, layers: [{ wave: 'sine', notes: ['D5', 'F5', 'A5', 'D6'], step: 0.05, attack: 0.006, release: 1.5, gain: 0.13 }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['A4', 'D5'], step: 0.08, attack: 0.004, release: 0.5, gain: 0.15 }] },
+        done: { reverb: 0.8, layers: [{ wave: 'sine', notes: ['D4', 'F4', 'A4', 'D5'], step: 0.15, attack: 0.01, release: 2, gain: 0.13 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['F5', 'A5'], step: 0.22, attack: 0.008, release: 1, gain: 0.15 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.26 }] },
+      },
+    },
+  },
+  {
+    name: 'watercolor-pines-live',
+    label: 'Watercolor Pines Live',
+    mode: 'light',
+    description: 'A light theme: a pine forest in morning mist, painted in watercolor on cream paper and kept moving live on your graphics card. Four rows of pines stand one behind another, the far ones pale blue-gray and the near ones deep green, each wash fading into the mist below it, with pigment gathered darker along every edge and the grain of the paper showing through. A pale sun sits in a wash of peach, mist drifts between the rows, and two birds cross the sky. Move the pointer over the margins like a wet brush to lift the paint into a bloom, and press to drop water on the page and watch it spread. With quiet sound: soft air, a far-off bird, and slow, light notes.',
+    alt: 'A watercolor painting on cream paper of four rows of pine trees fading into white mist, pale blue-gray at the back and deep green in front, under a pale sun in a peach wash',
+    shader: true,
+    tint: '#f3efe4',
+    opacity: 0.55,
+    roles: { accent: '#2f7a76', danger: '#c53a3a', success: '#2f7d4f', warning: '#a86a12', pro: '#5a5fb0' },
+    anchors: { 'surface-0': '#ebe6d9', 'surface-1': '#f3efe4', 'surface-2': '#faf8f1', 'text-primary': '#22302f', 'text-secondary': '#40504f', 'text-muted': '#5d6b6a' },
+    sound: {
+      ambience: {
+        reverb: 0.6,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.2, filter: { type: 'bandpass', hz: 300, to: 700 }, tremolo: { hz: 0.05, depth: 0.6 } },
+          { wave: 'sine', notes: ['E6', 'G6', 'E6', 'B6'], scatter: 0.05, glide: 3, attack: 0.01, release: 0.16, gain: 0.02 },
+          { wave: 'sine', notes: ['C5', 'E5', 'G5', 'B5', 'D6'], scatter: 0.024, attack: 0.05, release: 2.6, gain: 0.045 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['G5'], glide: -7, attack: 0.004, release: 0.5, gain: 0.14 }, { wave: 'pink', attack: 0.004, release: 0.2, gain: 0.06, filter: { type: 'bandpass', hz: 1200, to: 500 } }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['E5', 'G5'], step: 0.08, attack: 0.004, release: 0.4, gain: 0.14 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['C5', 'E5', 'G5', 'C6'], step: 0.13, attack: 0.008, release: 1.6, gain: 0.12 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['E5', 'A5'], step: 0.2, attack: 0.008, release: 0.9, gain: 0.14 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['C4'], glide: -5, attack: 0.01, release: 0.5, gain: 0.24 }] },
+      },
+    },
+  },
+  {
     name: 'sky-clock-live',
     label: 'Sky Clock Live',
     clock: true,

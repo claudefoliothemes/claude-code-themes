@@ -1159,6 +1159,22 @@
       }
     },
     {
+      "name": "painted-night-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/painted-night-live-0.1.0.zip",
+        "sha256": "ff56003d059b77af46a5b57627bd088b1c7fe904499d119efbb9a25cafbca9d8"
+      }
+    },
+    {
+      "name": "watercolor-pines-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/watercolor-pines-live-0.1.0.zip",
+        "sha256": "758c33007f853fada90a70f0dc3d84ade2b69838ff7cdbb367a73fb05abdc73c"
+      }
+    },
+    {
       "name": "dark-editor",
       "source": {
         "source": "archive",

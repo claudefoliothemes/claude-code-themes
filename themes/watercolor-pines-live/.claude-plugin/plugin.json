@@ -1,0 +1,15 @@
+{
+  "name": "watercolor-pines-live",
+  "version": "0.1.0",
+  "description": "A light theme: a pine forest in morning mist, painted in watercolor on cream paper and kept moving live on your graphics card. Four rows of pines stand one behind another, the far ones pale blue-gray and the near ones deep green, each wash fading into the mist below it, with pigment gathered darker along every edge and the grain of the paper showing through. A pale sun sits in a wash of peach, mist drifts between the rows, and two birds cross the sky. Move the pointer over the margins like a wet brush to lift the paint into a bloom, and press to drop water on the page and watch it spread. With quiet sound: soft air, a far-off bird, and slow, light notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

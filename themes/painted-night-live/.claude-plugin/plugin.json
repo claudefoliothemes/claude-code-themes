@@ -1,0 +1,15 @@
+{
+  "name": "painted-night-live",
+  "version": "0.1.0",
+  "description": "A night sky in thick oil paint, in the manner of the post-impressionists, painted live on your graphics card: short strokes of blue laid side by side, turning in great slow swirls around stars that sit in rings of yellow and a crescent moon in a wide halo. Under it lie blue hills, a sleeping village with a steeple and a few lit windows, a field, and a tall dark cypress. The strokes travel along the swirls, the halos turn, and the windows flicker. Move the pointer over the margins to stir the paint around it, and press to make every star flare. With quiet sound: a low drone and slow bell tones.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
