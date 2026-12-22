@@ -26,6 +26,36 @@ export const THEMES = [
     anchors: { 'surface-0': '#030805', 'surface-1': '#07100a', 'surface-2': '#0a150d', 'surface-3': '#0d1a10', 'text-primary': '#dcffe4', 'text-secondary': '#a9e6b6', 'text-muted': '#78b886' },
   },
   {
+    // Draws the person's own plan limits (tools/shared/power-cells).
+    name: 'power-cells-live',
+    label: 'Power Cells Live',
+    kit: 'power-cells',
+    description: 'Your Claude plan limits as glowing power cells in the engine room of a ship. Glass columns of liquid light stand beside the chat, one for the 5-hour limit, one for the weekly limit, and one for Fable if your plan has its own, each as full as what you have left, with the percentage and the time it resets underneath. They feed a turning core on the other side, where small green canisters show how many limit resets you have saved. A cell turns red when it runs low and fills up again when its time comes. Claude Code asks Anthropic for your own usage and hands the theme the numbers, never your login. With quiet sound: a low engine hum and soft tones.',
+    alt: 'The engine room of a ship at night, with glowing glass columns that show how much of each Claude plan limit is left, joined by pipes to a turning core',
+    tint: '#060912',
+    opacity: 0.28,
+    preview: { seconds: 12, stillAt: 3 },
+    roles: { accent: '#3fc9f0', danger: '#ff6b62', success: '#55d8a0', warning: '#ffb648', pro: '#a58bff' },
+    anchors: { 'surface-0': '#080c15', 'surface-1': '#0d1422', 'surface-2': '#121b2c', 'surface-3': '#172136', 'text-primary': '#eef4ff', 'text-secondary': '#c4d0e6', 'text-muted': '#8e9cb8' },
+    sound: {
+      ambience: {
+        reverb: 0.6,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.16, filter: { type: 'lowpass', hz: 120, to: 190 }, tremolo: { hz: 0.08, depth: 0.3 } },
+          { wave: 'sine', notes: ['D2'], drone: true, gain: 0.05, tremolo: { hz: 0.12, depth: 0.4 } },
+          { wave: 'sine', notes: ['A4', 'D5', 'E5'], scatter: 0.016, attack: 0.02, release: 2.8, gain: 0.03 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['D5'], attack: 0.003, release: 0.4, gain: 0.12 }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['D4', 'A4'], step: 0.05, attack: 0.004, release: 0.5, gain: 0.13 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['D4', 'A4', 'D5', 'F#5'], step: 0.09, attack: 0.004, release: 1.6, gain: 0.13 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['A4', 'E5'], step: 0.18, attack: 0.004, release: 1, gain: 0.14 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.004, release: 0.7, gain: 0.26 }] },
+      },
+    },
+  },
+  {
     // Draws the person's own numbers, counted from their session files (tools/shared/stats-city).
     name: 'stats-city-live',
     label: 'Stats City Live',

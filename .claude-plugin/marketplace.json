@@ -1199,6 +1199,14 @@
       }
     },
     {
+      "name": "power-cells-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/power-cells-live-0.1.0.zip",
+        "sha256": "c505bd00370ff483630065916962195fa4dbe89c92c46cf18cde90e6c318e2c0"
+      }
+    },
+    {
       "name": "dark-editor",
       "source": {
         "source": "archive",

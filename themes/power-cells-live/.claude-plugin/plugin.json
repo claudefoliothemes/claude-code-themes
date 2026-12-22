@@ -1,0 +1,16 @@
+{
+  "name": "power-cells-live",
+  "version": "0.1.0",
+  "description": "Your Claude plan limits as glowing power cells in the engine room of a ship. Glass columns of liquid light stand beside the chat, one for the 5-hour limit, one for the weekly limit, and one for Fable if your plan has its own, each as full as what you have left, with the percentage and the time it resets underneath. They feed a turning core on the other side, where small green canisters show how many limit resets you have saved. A cell turns red when it runs low and fills up again when its time comes. Claude Code asks Anthropic for your own usage and hands the theme the numbers, never your login. With quiet sound: a low engine hum and soft tones.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ],
+  "types": "./types/index.d.ts"
+}
