@@ -26,6 +26,36 @@ export const THEMES = [
     anchors: { 'surface-0': '#030805', 'surface-1': '#07100a', 'surface-2': '#0a150d', 'surface-3': '#0d1a10', 'text-primary': '#dcffe4', 'text-secondary': '#a9e6b6', 'text-muted': '#78b886' },
   },
   {
+    // Draws the person's own numbers, counted from their session files (tools/shared/stats-city).
+    name: 'stats-city-live',
+    label: 'Stats City Live',
+    kit: 'stats-city',
+    description: 'Your own Claude Code stats, built as a city. Each of the last 183 days is a glass tower on a dark street, taller and brighter the more you worked, with today lit in amber at the front and growing as you go. Beside the chat it lists what /stats does: favorite model, sessions, active days, longest session, most active day, and total tokens, plus your messages today and how many days in a row you have worked. A band of light runs down the street every few seconds. It counts the session files Claude Code keeps on your computer and the summary /stats makes of them, takes only dates, counts, and model names, and sends nothing anywhere. The first count runs in the background and takes from a few seconds to a minute. With quiet sound: a low city hum and soft bell notes.',
+    alt: 'A night street of blue glass towers, one for each day of Claude Code use, with today lit in amber at the front and usage numbers at the right',
+    tint: '#060b17',
+    opacity: 0.33,
+    preview: { seconds: 12, stillAt: 8.2 },
+    roles: { accent: '#5a9dff', danger: '#ff6b73', success: '#5fd3a0', warning: '#ffbf5c', pro: '#a99bff' },
+    anchors: { 'surface-0': '#070d1a', 'surface-1': '#0c1424', 'surface-2': '#111b2f', 'surface-3': '#16223a', 'text-primary': '#eef4ff', 'text-secondary': '#c5d3ec', 'text-muted': '#8f9fbd' },
+    sound: {
+      ambience: {
+        reverb: 0.7,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.15, filter: { type: 'lowpass', hz: 160, to: 260 }, tremolo: { hz: 0.05, depth: 0.35 } },
+          { wave: 'sine', notes: ['A2', 'E3'], scatter: 0.016, attack: 1.2, release: 5, gain: 0.08 },
+          { wave: 'sine', notes: ['E5', 'A5', 'B5', 'C#6'], scatter: 0.02, attack: 0.01, release: 2.6, gain: 0.03 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['E5'], attack: 0.003, release: 0.5, gain: 0.12 }] },
+        send: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['A5'], attack: 0.003, release: 0.6, gain: 0.13 }] },
+        done: { reverb: 0.8, layers: [{ wave: 'sine', notes: ['A4', 'C#5', 'E5', 'A5'], step: 0.1, attack: 0.004, release: 1.8, gain: 0.13 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['E5', 'B5'], step: 0.2, attack: 0.004, release: 1, gain: 0.14 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['A2'], glide: -4, attack: 0.004, release: 0.7, gain: 0.26 }] },
+      },
+    },
+  },
+  {
     name: 'braille-stars',
     label: 'Braille Stars',
     description: 'A night sky of twinkling braille-dot stars, with a constellation that spells "stars".',

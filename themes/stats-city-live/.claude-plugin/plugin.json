@@ -1,0 +1,16 @@
+{
+  "name": "stats-city-live",
+  "version": "0.1.0",
+  "description": "Your own Claude Code stats, built as a city. Each of the last 183 days is a glass tower on a dark street, taller and brighter the more you worked, with today lit in amber at the front and growing as you go. Beside the chat it lists what /stats does: favorite model, sessions, active days, longest session, most active day, and total tokens, plus your messages today and how many days in a row you have worked. A band of light runs down the street every few seconds. It counts the session files Claude Code keeps on your computer and the summary /stats makes of them, takes only dates, counts, and model names, and sends nothing anywhere. The first count runs in the background and takes from a few seconds to a minute. With quiet sound: a low city hum and soft bell notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ],
+  "types": "./types/index.d.ts"
+}
