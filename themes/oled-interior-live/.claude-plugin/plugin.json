@@ -1,0 +1,15 @@
+{
+  "name": "oled-interior-live",
+  "version": "0.1.0",
+  "description": "The inside of an OLED monitor, seen through its own glass and drawn live on your graphics card. An OLED has no lamp behind it: every pixel makes its own light, and one that is off is clear. So behind the chat you see black graphite sheet and copper: heat pipes rising through a stack of fins, a black main board with gold traces under a copper shield, a thin blower turning, and wide silver cables folding down to the edge. In front of it all, a slow band of color drifts by, drawn by the pixels themselves, big enough to see each red and blue diamond and each small green one. Move the pointer to light the pixels around it, and press to send a ring of them out across the glass. With quiet sound: a soft blower and glassy pings.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

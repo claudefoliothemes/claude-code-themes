@@ -56,6 +56,35 @@ export const THEMES = [
     },
   },
   {
+    // The inside of an OLED monitor, seen through its own pixels (tools/shaders/oled-interior-live.ts).
+    name: 'oled-interior-live',
+    label: 'OLED Interior Live',
+    description: 'The inside of an OLED monitor, seen through its own glass and drawn live on your graphics card. An OLED has no lamp behind it: every pixel makes its own light, and one that is off is clear. So behind the chat you see black graphite sheet and copper: heat pipes rising through a stack of fins, a black main board with gold traces under a copper shield, a thin blower turning, and wide silver cables folding down to the edge. In front of it all, a slow band of color drifts by, drawn by the pixels themselves, big enough to see each red and blue diamond and each small green one. Move the pointer to light the pixels around it, and press to send a ring of them out across the glass. With quiet sound: a soft blower and glassy pings.',
+    alt: 'The inside of an OLED monitor in black, copper, and gold: copper heat pipes through metal fins, a black circuit board with a copper shield, a small round blower, and silver ribbon cables, behind glowing red, blue, and green diamond pixels',
+    shader: true,
+    tint: '#060608',
+    opacity: 0.28,
+    roles: { accent: '#f0a878', danger: '#ff6f7d', success: '#63dcae', warning: '#f0c26a', pro: '#a9a2ff' },
+    anchors: { 'surface-0': '#09090c', 'surface-1': '#0f0f13', 'surface-2': '#15151b', 'surface-3': '#1d1d24', 'text-primary': '#f6f3f0', 'text-secondary': '#d3cfcd', 'text-muted': '#9d9996' },
+    sound: {
+      ambience: {
+        reverb: 0.4,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.16, filter: { type: 'bandpass', hz: 420, to: 520 }, tremolo: { hz: 0.07, depth: 0.25 } },
+          { wave: 'sine', drone: true, notes: ['D2'], gain: 0.03, tremolo: { hz: 0.09, depth: 0.4 } },
+          { wave: 'sine', notes: ['D6', 'F#6', 'A6', 'C#7'], scatter: 0.022, attack: 0.002, release: 1.4, gain: 0.022 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['D5', 'A5', 'D6', 'F#6'], step: 0.03, attack: 0.002, release: 0.5, gain: 0.08 }] },
+        send: { reverb: 0.35, layers: [{ wave: 'sine', notes: ['A5', 'D6'], step: 0.05, attack: 0.002, release: 0.2, gain: 0.12 }] },
+        done: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['D5', 'F#5', 'A5', 'D6'], step: 0.09, attack: 0.003, release: 0.8, gain: 0.13 }] },
+        ask: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['A5', 'E6'], step: 0.15, attack: 0.003, release: 0.5, gain: 0.13 }] },
+        error: { reverb: 0.3, layers: [{ wave: 'triangle', notes: ['D2'], glide: -5, attack: 0.005, release: 0.6, gain: 0.27 }] },
+      },
+    },
+  },
+  {
     // The inside of a gaming PC, seen through its glass side (tools/shaders/gaming-rig-live.ts).
     name: 'gaming-rig-live',
     label: 'Gaming Rig Live',

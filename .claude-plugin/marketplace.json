@@ -1303,6 +1303,14 @@
       }
     },
     {
+      "name": "oled-interior-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/oled-interior-live-0.1.0.zip",
+        "sha256": "b5b054c3566e60147277763806479a593fdd87649570e8ede486ac9f4f7d0d72"
+      }
+    },
+    {
       "name": "gaming-rig-live",
       "source": {
         "source": "archive",
