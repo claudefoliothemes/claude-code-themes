@@ -1295,6 +1295,22 @@
       }
     },
     {
+      "name": "see-through-screen-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/see-through-screen-live-0.1.0.zip",
+        "sha256": "f316e6d5516f0852c15e7725e41c7dfb206ee5245b1b62422c2df5dea0c5d2a0"
+      }
+    },
+    {
+      "name": "gaming-rig-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/gaming-rig-live-0.1.0.zip",
+        "sha256": "40fc5e61d8967ef2d1717d1b640f46ddcf048e39769cda958d6db901ea240986"
+      }
+    },
+    {
       "name": "dark-editor",
       "source": {
         "source": "archive",

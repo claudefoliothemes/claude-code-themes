@@ -1,0 +1,15 @@
+{
+  "name": "gaming-rig-live",
+  "version": "0.1.0",
+  "description": "Your window as the glass side of a gaming PC, drawn live on your graphics card. Three big lit fans turn at one side of the chat, and at the other stand four glowing sticks of memory, a glass tank of coolant with bubbles rising through it, and a pump with its wheel spinning. A lit pipe runs along the foot of the case and up past a graphics card whose own three fans turn behind the message box, and one slow wave of violet, blue, cyan, and pink goes round it all. Move the pointer to hold a light up to the glass, and press to spin every fan up and send a pulse of color through the case. With quiet sound: smooth fans and a trickle of coolant.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

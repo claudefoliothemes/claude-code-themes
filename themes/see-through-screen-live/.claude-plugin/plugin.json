@@ -1,0 +1,15 @@
+{
+  "name": "see-through-screen-live",
+  "version": "0.1.0",
+  "description": "Your screen turned to clear glass, so the inside of the monitor shows behind the chat, drawn live on your graphics card. A pressed steel plate holds an amber power board with fat capacitors, a copper coil, and finned heat sinks on one side, and a green main board with its chips and ports on the other, joined by a loom of colored wires. Gold ribbons run down to the panel from a strip of driver board, with small speakers at the feet and a row of lights along the bottom edge. Lamps blink, data runs down the ribbons, and a faint line crosses the glass with each redraw. Move the pointer to rake a work light across the parts, and press to send a ring over the glass that shows its pixels. With quiet sound: a low hum and soft relay clicks.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

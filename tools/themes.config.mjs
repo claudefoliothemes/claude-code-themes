@@ -26,6 +26,66 @@ export const THEMES = [
     anchors: { 'surface-0': '#030805', 'surface-1': '#07100a', 'surface-2': '#0a150d', 'surface-3': '#0d1a10', 'text-primary': '#dcffe4', 'text-secondary': '#a9e6b6', 'text-muted': '#78b886' },
   },
   {
+    // The inside of a monitor, seen through clear glass (tools/shaders/see-through-screen-live.ts).
+    name: 'see-through-screen-live',
+    label: 'See-Through Screen Live',
+    description: 'Your screen turned to clear glass, so the inside of the monitor shows behind the chat, drawn live on your graphics card. A pressed steel plate holds an amber power board with fat capacitors, a copper coil, and finned heat sinks on one side, and a green main board with its chips and ports on the other, joined by a loom of colored wires. Gold ribbons run down to the panel from a strip of driver board, with small speakers at the feet and a row of lights along the bottom edge. Lamps blink, data runs down the ribbons, and a faint line crosses the glass with each redraw. Move the pointer to rake a work light across the parts, and press to send a ring over the glass that shows its pixels. With quiet sound: a low hum and soft relay clicks.',
+    alt: 'The inside of a monitor on brushed steel: an amber power board with capacitors, a coil, and a yellow transformer at the left, a green circuit board with chips and ports at the right, colored wires between them, gold ribbon cables, and two speakers',
+    shader: true,
+    tint: '#0b0d12',
+    opacity: 0.3,
+    roles: { accent: '#8fb8ff', danger: '#ff7a6e', success: '#5fdc9a', warning: '#f0b45a', pro: '#b9a5ff' },
+    anchors: { 'surface-0': '#0d0f15', 'surface-1': '#12151c', 'surface-2': '#181b24', 'surface-3': '#1f232e', 'text-primary': '#f2f4f8', 'text-secondary': '#cdd2dd', 'text-muted': '#969dad' },
+    sound: {
+      ambience: {
+        reverb: 0.25,
+        layers: [
+          { wave: 'sine', drone: true, notes: ['B1'], gain: 0.05, tremolo: { hz: 0.11, depth: 0.4 } },
+          { wave: 'triangle', drone: true, notes: ['B2'], gain: 0.012, tremolo: { hz: 0.07, depth: 0.6 } },
+          { wave: 'pink', drone: true, gain: 0.08, filter: { type: 'bandpass', hz: 700, to: 900 }, tremolo: { hz: 0.05, depth: 0.4 } },
+          { wave: 'pink', scatter: 0.012, attack: 0.001, release: 0.02, gain: 0.12, filter: { type: 'bandpass', hz: 3200, to: 2200 } },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.15, layers: [{ wave: 'pink', filter: { type: 'bandpass', hz: 2800, to: 900 }, attack: 0.001, release: 0.05, gain: 0.3 }, { wave: 'sine', notes: ['B2'], glide: -7, attack: 0.001, release: 0.12, gain: 0.2 }] },
+        send: { reverb: 0.2, layers: [{ wave: 'triangle', notes: ['F#5', 'B5'], step: 0.05, attack: 0.002, release: 0.12, gain: 0.11 }] },
+        done: { reverb: 0.3, layers: [{ wave: 'triangle', notes: ['B4', 'D#5', 'F#5', 'B5'], step: 0.09, attack: 0.002, release: 0.4, gain: 0.13 }] },
+        ask: { reverb: 0.25, layers: [{ wave: 'triangle', notes: ['F#5', 'C#6'], step: 0.15, attack: 0.003, release: 0.35, gain: 0.13 }] },
+        error: { reverb: 0.2, layers: [{ wave: 'triangle', notes: ['B2', 'B2'], step: 0.16, attack: 0.004, release: 0.2, gain: 0.26 }] },
+      },
+    },
+  },
+  {
+    // The inside of a gaming PC, seen through its glass side (tools/shaders/gaming-rig-live.ts).
+    name: 'gaming-rig-live',
+    label: 'Gaming Rig Live',
+    description: 'Your window as the glass side of a gaming PC, drawn live on your graphics card. Three big lit fans turn at one side of the chat, and at the other stand four glowing sticks of memory, a glass tank of coolant with bubbles rising through it, and a pump with its wheel spinning. A lit pipe runs along the foot of the case and up past a graphics card whose own three fans turn behind the message box, and one slow wave of violet, blue, cyan, and pink goes round it all. Move the pointer to hold a light up to the glass, and press to spin every fan up and send a pulse of color through the case. With quiet sound: smooth fans and a trickle of coolant.',
+    alt: 'The inside of a gaming PC through glass: three fans glowing cyan and pink, a lit pink coolant pipe, a graphics card with three fans, four glowing memory sticks, a tank of pink coolant, and a round pump',
+    shader: true,
+    tint: '#07070d',
+    opacity: 0.28,
+    roles: { accent: '#ff7ad9', danger: '#ff6b7f', success: '#5fe0b8', warning: '#ffc46b', pro: '#8fb4ff' },
+    anchors: { 'surface-0': '#0a0a12', 'surface-1': '#0f0f19', 'surface-2': '#151521', 'surface-3': '#1c1c2b', 'text-primary': '#f5f2fa', 'text-secondary': '#d0cce0', 'text-muted': '#9a96b2' },
+    sound: {
+      ambience: {
+        reverb: 0.3,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.24, filter: { type: 'bandpass', hz: 240, to: 320 }, tremolo: { hz: 0.08, depth: 0.25 } },
+          { wave: 'pink', drone: true, gain: 0.05, filter: { type: 'bandpass', hz: 1500, to: 1900 }, tremolo: { hz: 0.6, depth: 0.5 } },
+          { wave: 'sine', drone: true, notes: ['F#2'], gain: 0.025, tremolo: { hz: 0.13, depth: 0.3 } },
+          { wave: 'sine', notes: ['F#5', 'A5', 'C#6'], glide: 5, scatter: 0.02, attack: 0.004, release: 0.12, gain: 0.03 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.3, layers: [{ wave: 'pink', filter: { type: 'bandpass', hz: 300, to: 1500 }, attack: 0.12, release: 0.6, gain: 0.26 }, { wave: 'sine', notes: ['F#3'], glide: 7, attack: 0.02, release: 0.5, gain: 0.12 }] },
+        send: { reverb: 0.3, layers: [{ wave: 'triangle', notes: ['C#5', 'F#5'], step: 0.05, attack: 0.002, release: 0.16, gain: 0.12 }] },
+        done: { reverb: 0.4, layers: [{ wave: 'triangle', notes: ['F#4', 'A4', 'C#5', 'F#5'], step: 0.08, attack: 0.002, release: 0.5, gain: 0.13 }] },
+        ask: { reverb: 0.35, layers: [{ wave: 'triangle', notes: ['C#5', 'G#5'], step: 0.14, attack: 0.003, release: 0.4, gain: 0.13 }] },
+        error: { reverb: 0.25, layers: [{ wave: 'triangle', notes: ['F#2'], glide: -7, attack: 0.004, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
     // A long exposure over a mountain pass (tools/shaders/star-trails-live.ts).
     name: 'star-trails-live',
     label: 'Star Trails Live',
