@@ -1,0 +1,15 @@
+{
+  "name": "felt-farm-live",
+  "version": "0.1.0",
+  "description": "A farm at dusk, cut out of wool felt, sewn together by hand, and drawn live on your graphics card. Hills are laid one over another with blanket stitch along their edges, the fields are a patchwork, and the moon is a big button on crossed thread. A red barn with a lit window stands beside the chat, a windmill turns behind it, woolly clouds slide by on strings, and sheep graze on the near hill. Move the pointer to rake a sewing lamp over the nap of the wool, and press for a gust: the sails spin up, the clouds swing, and the sheep all jump. With quiet sound: a light breeze and small wooden notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

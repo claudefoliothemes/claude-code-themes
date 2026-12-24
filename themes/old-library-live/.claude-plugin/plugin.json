@@ -1,0 +1,15 @@
+{
+  "name": "old-library-live",
+  "version": "0.1.0",
+  "description": "A reading room late on a rainy night, drawn live on your graphics card. Tall oak cases packed with old books stand on both sides of the chat, with gold bands on their spines, a ladder on its rail, a small globe, and a cat asleep on one shelf. Between them, rain runs down an arched window, and a brass lamp with a green shade lights a desk with an open book. Candles burn on the shelves, their light moving over the leather, and dust hangs in it. Move the pointer to carry a candle of your own along the shelves, and press to send a draft through the room that makes every flame lean. With quiet sound: rain on glass and the odd creak of wood.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

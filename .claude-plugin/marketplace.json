@@ -1303,6 +1303,46 @@
       }
     },
     {
+      "name": "watch-movement-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/watch-movement-live-0.1.0.zip",
+        "sha256": "50a8f1939b64b106630df18fb03cdc2f534e37a01296de84a84ee66d9b18e712"
+      }
+    },
+    {
+      "name": "old-library-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/old-library-live-0.1.0.zip",
+        "sha256": "9697cfee87c2bc9e710508a9942898577357d12133f9213f0b4b3724e8f30ba4"
+      }
+    },
+    {
+      "name": "felt-farm-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/felt-farm-live-0.1.0.zip",
+        "sha256": "3094825039240243317ac0ed299977a73b591bc2bc19528b7c187bb465518c1c"
+      }
+    },
+    {
+      "name": "wood-inlay-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/wood-inlay-live-0.1.0.zip",
+        "sha256": "1a48ccbe80b08faff8b5a2cd916ed548b813479e9860302340d60d57cdb17c83"
+      }
+    },
+    {
+      "name": "hi-fi-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/hi-fi-live-0.1.0.zip",
+        "sha256": "576f47bb717e10d52e1a21c1e94e0904f3e0c912a970e8c495235db7232e9e14"
+      }
+    },
+    {
       "name": "oled-interior-live",
       "source": {
         "source": "archive",

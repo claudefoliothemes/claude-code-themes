@@ -1,0 +1,15 @@
+{
+  "name": "wood-inlay-live",
+  "version": "0.1.0",
+  "description": "A mountain river at sundown made from hundreds of pieces of wood, each with its own color and grain, fitted together and drawn live on your graphics card. A pale maple sun sits in a ring of red wood with the sky fanned out round it, snowy peaks stand in ash and walnut, pines line the water, and a bear and a cub walk the bank beside the chat. The light moves slowly from one side to the other, catching each rounded edge, and the river glints as it runs. Move the pointer to hold a lamp close to the grain, and press to send a ring of polish out across the wood. With quiet sound: a low wooden chime and running water.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

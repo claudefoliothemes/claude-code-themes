@@ -56,6 +56,149 @@ export const THEMES = [
     },
   },
   {
+    // Inside a mechanical watch (tools/shaders/watch-movement-live.ts).
+    name: 'watch-movement-live',
+    label: 'Watch Movement Live',
+    description: 'The inside of a fine mechanical watch, big enough to fill the window, drawn live on your graphics card. Brass and steel wheels stand one over another at one side of the chat, each turning a little faster than the last, up to the quick escape wheel at the top. On the other side the gold balance swings back and forth with its blue spring breathing inside it. Slim polished bridges hold every axle in a ruby, the screws are blued, and it all moves in small ticks. Move the pointer to hold a jeweler\'s lamp to it, and press to wind the spring and send every wheel round. With quiet sound: a soft, steady tick.',
+    alt: 'The movement of a mechanical watch: brass and steel gears, polished bridges with ruby bearings, blue screws, and a gold balance wheel with a blue spiral spring on a dark finished plate',
+    shader: true,
+    tint: '#08080a',
+    opacity: 0.3,
+    roles: { accent: '#e8bd62', danger: '#ff5f78', success: '#78d3a8', warning: '#f3c66a', pro: '#7f9dff' },
+    anchors: { 'surface-0': '#0b0b0d', 'surface-1': '#101013', 'surface-2': '#16161a', 'surface-3': '#1e1e23', 'text-primary': '#f5f2ea', 'text-secondary': '#d2cec4', 'text-muted': '#9c988e' },
+    sound: {
+      ambience: {
+        reverb: 0.2,
+        layers: [
+          { wave: 'pink', scatter: 4, attack: 0.001, release: 0.018, gain: 0.1, filter: { type: 'bandpass', hz: 4200, to: 3000 } },
+          { wave: 'pink', scatter: 2, attack: 0.001, release: 0.03, gain: 0.05, filter: { type: 'bandpass', hz: 2100, to: 1600 } },
+          { wave: 'pink', drone: true, gain: 0.03, filter: { type: 'lowpass', hz: 200, to: 300 }, tremolo: { hz: 0.05, depth: 0.5 } },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.2, layers: [{ wave: 'pink', filter: { type: 'bandpass', hz: 3400, to: 1800 }, attack: 0.001, release: 0.04, gain: 0.3 }, { wave: 'triangle', notes: ['E6'], attack: 0.001, release: 0.25, gain: 0.06 }] },
+        send: { reverb: 0.25, layers: [{ wave: 'triangle', notes: ['B5', 'E6'], step: 0.06, attack: 0.001, release: 0.18, gain: 0.1 }] },
+        done: { reverb: 0.45, layers: [{ wave: 'sine', notes: ['E5', 'G#5', 'B5', 'E6'], step: 0.12, attack: 0.002, release: 1.2, gain: 0.13 }] },
+        ask: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['B5', 'E6'], step: 0.18, attack: 0.002, release: 0.8, gain: 0.13 }] },
+        error: { reverb: 0.2, layers: [{ wave: 'triangle', notes: ['E3'], glide: -5, attack: 0.004, release: 0.5, gain: 0.26 }] },
+      },
+    },
+  },
+  {
+    // A candlelit reading room on a wet night (tools/shaders/old-library-live.ts).
+    name: 'old-library-live',
+    label: 'Old Library Live',
+    description: 'A reading room late on a rainy night, drawn live on your graphics card. Tall oak cases packed with old books stand on both sides of the chat, with gold bands on their spines, a ladder on its rail, a small globe, and a cat asleep on one shelf. Between them, rain runs down an arched window, and a brass lamp with a green shade lights a desk with an open book. Candles burn on the shelves, their light moving over the leather, and dust hangs in it. Move the pointer to carry a candle of your own along the shelves, and press to send a draft through the room that makes every flame lean. With quiet sound: rain on glass and the odd creak of wood.',
+    alt: 'A dark old library at night: tall wooden shelves of colorful antique books at both sides with candles, a ladder, a globe, and a sleeping gray cat, and an arched window with rain above a desk with a green lamp',
+    shader: true,
+    tint: '#0a0604',
+    opacity: 0.28,
+    roles: { accent: '#e6b566', danger: '#f07a6a', success: '#6fc79a', warning: '#f0bd6a', pro: '#b3a0f0' },
+    anchors: { 'surface-0': '#0e0906', 'surface-1': '#140e0a', 'surface-2': '#1b130d', 'surface-3': '#241a12', 'text-primary': '#f7f0e2', 'text-secondary': '#d9cdb8', 'text-muted': '#a59880' },
+    sound: {
+      ambience: {
+        reverb: 0.45,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.2, filter: { type: 'bandpass', hz: 1300, to: 1900 }, tremolo: { hz: 0.09, depth: 0.4 } },
+          { wave: 'pink', drone: true, gain: 0.14, filter: { type: 'lowpass', hz: 260, to: 420 }, tremolo: { hz: 0.05, depth: 0.5 } },
+          { wave: 'triangle', notes: ['D2', 'F2'], glide: 2, scatter: 0.004, attack: 0.05, release: 0.5, gain: 0.05 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.4, layers: [{ wave: 'pink', filter: { type: 'bandpass', hz: 500, to: 1100 }, attack: 0.08, release: 0.5, gain: 0.24 }] },
+        send: { reverb: 0.3, layers: [{ wave: 'pink', filter: { type: 'bandpass', hz: 1800, to: 3200 }, attack: 0.02, release: 0.18, gain: 0.18 }] },
+        done: { reverb: 0.6, layers: [{ wave: 'triangle', notes: ['D4', 'A4', 'D5', 'F5'], step: 0.13, attack: 0.006, release: 1.2, gain: 0.13 }] },
+        ask: { reverb: 0.5, layers: [{ wave: 'triangle', notes: ['A4', 'D5'], step: 0.19, attack: 0.005, release: 0.8, gain: 0.13 }] },
+        error: { reverb: 0.35, layers: [{ wave: 'triangle', notes: ['D2'], glide: -4, attack: 0.008, release: 0.7, gain: 0.26 }] },
+      },
+    },
+  },
+  {
+    // A farm at dusk sewn from wool felt (tools/shaders/felt-farm-live.ts).
+    name: 'felt-farm-live',
+    label: 'Felt Farm Live',
+    description: 'A farm at dusk, cut out of wool felt, sewn together by hand, and drawn live on your graphics card. Hills are laid one over another with blanket stitch along their edges, the fields are a patchwork, and the moon is a big button on crossed thread. A red barn with a lit window stands beside the chat, a windmill turns behind it, woolly clouds slide by on strings, and sheep graze on the near hill. Move the pointer to rake a sewing lamp over the nap of the wool, and press for a gust: the sails spin up, the clouds swing, and the sheep all jump. With quiet sound: a light breeze and small wooden notes.',
+    alt: 'A countryside made of felt at dusk: a cream button moon, clouds hanging on threads, a patchwork of stitched fields, a stream, white sheep by a fence, a windmill, and a red barn with a lit window',
+    shader: true,
+    tint: '#070914',
+    opacity: 0.26,
+    roles: { accent: '#f2c46a', danger: '#f2707a', success: '#7bd09a', warning: '#f4b860', pro: '#b59cf2' },
+    anchors: { 'surface-0': '#0a0d1a', 'surface-1': '#0f1324', 'surface-2': '#151a2e', 'surface-3': '#1c2239', 'text-primary': '#f7f3ea', 'text-secondary': '#d3d2dc', 'text-muted': '#9da0b6' },
+    sound: {
+      ambience: {
+        reverb: 0.35,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.16, filter: { type: 'bandpass', hz: 320, to: 620 }, tremolo: { hz: 0.07, depth: 0.7 } },
+          { wave: 'triangle', notes: ['G4', 'A4', 'B4', 'D5', 'E5', 'G5'], scatter: 0.05, attack: 0.002, release: 0.5, gain: 0.05 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.3, layers: [{ wave: 'pink', filter: { type: 'bandpass', hz: 400, to: 1300 }, attack: 0.1, release: 0.5, gain: 0.2 }, { wave: 'triangle', notes: ['D5', 'G5'], step: 0.06, attack: 0.002, release: 0.25, gain: 0.1 }] },
+        send: { reverb: 0.25, layers: [{ wave: 'triangle', notes: ['G5', 'B5'], step: 0.07, attack: 0.002, release: 0.2, gain: 0.12 }] },
+        done: { reverb: 0.4, layers: [{ wave: 'triangle', notes: ['G4', 'B4', 'D5', 'G5'], step: 0.1, attack: 0.002, release: 0.5, gain: 0.14 }] },
+        ask: { reverb: 0.35, layers: [{ wave: 'triangle', notes: ['D5', 'A5'], step: 0.16, attack: 0.002, release: 0.4, gain: 0.13 }] },
+        error: { reverb: 0.25, layers: [{ wave: 'triangle', notes: ['G2'], glide: -5, attack: 0.005, release: 0.6, gain: 0.26 }] },
+      },
+    },
+  },
+  {
+    // A mountain river pieced together from wood (tools/shaders/wood-inlay-live.ts).
+    name: 'wood-inlay-live',
+    label: 'Wood Inlay Live',
+    description: 'A mountain river at sundown made from hundreds of pieces of wood, each with its own color and grain, fitted together and drawn live on your graphics card. A pale maple sun sits in a ring of red wood with the sky fanned out round it, snowy peaks stand in ash and walnut, pines line the water, and a bear and a cub walk the bank beside the chat. The light moves slowly from one side to the other, catching each rounded edge, and the river glints as it runs. Move the pointer to hold a lamp close to the grain, and press to send a ring of polish out across the wood. With quiet sound: a low wooden chime and running water.',
+    alt: 'A wood inlay picture of a pale sun with a fanned brown sky over snowy mountains, green pines, a blue river edged with stones, and a brown bear and cub on the bank',
+    shader: true,
+    tint: '#0b0604',
+    opacity: 0.26,
+    roles: { accent: '#e9a65a', danger: '#f0705c', success: '#8fc48a', warning: '#f0bb62', pro: '#8fb6e0' },
+    anchors: { 'surface-0': '#0f0906', 'surface-1': '#160e0a', 'surface-2': '#1e140e', 'surface-3': '#281b13', 'text-primary': '#f8f0e4', 'text-secondary': '#dccfbd', 'text-muted': '#a99a86' },
+    sound: {
+      ambience: {
+        reverb: 0.35,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.18, filter: { type: 'bandpass', hz: 700, to: 1200 }, tremolo: { hz: 0.13, depth: 0.45 } },
+          { wave: 'triangle', notes: ['C3', 'G3', 'C4', 'D4', 'E4'], scatter: 0.03, attack: 0.002, release: 0.9, gain: 0.07 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.3, layers: [{ wave: 'triangle', notes: ['C4'], glide: -2, attack: 0.001, release: 0.3, gain: 0.2 }, { wave: 'pink', filter: { type: 'bandpass', hz: 900, to: 400 }, attack: 0.001, release: 0.06, gain: 0.2 }] },
+        send: { reverb: 0.25, layers: [{ wave: 'triangle', notes: ['G4', 'C5'], step: 0.07, attack: 0.001, release: 0.22, gain: 0.13 }] },
+        done: { reverb: 0.4, layers: [{ wave: 'triangle', notes: ['C4', 'E4', 'G4', 'C5'], step: 0.11, attack: 0.001, release: 0.6, gain: 0.15 }] },
+        ask: { reverb: 0.35, layers: [{ wave: 'triangle', notes: ['G4', 'D5'], step: 0.17, attack: 0.002, release: 0.5, gain: 0.14 }] },
+        error: { reverb: 0.25, layers: [{ wave: 'triangle', notes: ['C2'], glide: -4, attack: 0.004, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
+    // A vintage stereo, playing (tools/shaders/hi-fi-live.ts).
+    name: 'hi-fi-live',
+    label: 'Hi-Fi Live',
+    description: 'An evening with the good stereo on, drawn live on your graphics card. At one side of the chat a tape deck turns its two big reels over a panel of dancing level lights. At the other, two amber meters swing to the beat above three glowing tubes and a heavy volume knob. Behind the chat a woofer moves with the bass, and along the foot a tuner glows with its needle on the station. Move the pointer to rake a lamp over the brushed metal, and press to turn it up: the needles jump, the tubes flare, and the cone kicks. With quiet sound: warm vinyl hiss and slow, mellow chords.',
+    alt: 'A vintage stereo set into walnut: a reel to reel tape deck and green level lights at the left, two amber needle meters, glowing vacuum tubes, and a big metal knob at the right, and a lit radio tuner below a speaker',
+    shader: true,
+    tint: '#090605',
+    opacity: 0.26,
+    roles: { accent: '#f2a947', danger: '#ff6a55', success: '#5fd694', warning: '#f6c25c', pro: '#9fb0ff' },
+    anchors: { 'surface-0': '#0d0907', 'surface-1': '#130e0b', 'surface-2': '#1a1410', 'surface-3': '#231b16', 'text-primary': '#f8f1e6', 'text-secondary': '#dacfc0', 'text-muted': '#a69a8a' },
+    sound: {
+      ambience: {
+        reverb: 0.35,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.07, filter: { type: 'bandpass', hz: 2600, to: 3600 }, tremolo: { hz: 0.4, depth: 0.2 } },
+          { wave: 'triangle', notes: ['F2', 'C3', 'A3'], scatter: 0.016, attack: 0.3, release: 3, gain: 0.08 },
+          { wave: 'sine', notes: ['E4', 'G4', 'A4', 'C5', 'D5'], scatter: 0.03, attack: 0.06, release: 2, gain: 0.045 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.25, layers: [{ wave: 'sine', notes: ['F2'], glide: -5, attack: 0.002, release: 0.35, gain: 0.3 }, { wave: 'pink', filter: { type: 'bandpass', hz: 1800, to: 700 }, attack: 0.001, release: 0.06, gain: 0.16 }] },
+        send: { reverb: 0.3, layers: [{ wave: 'triangle', notes: ['A4', 'C5'], step: 0.07, attack: 0.003, release: 0.25, gain: 0.12 }] },
+        done: { reverb: 0.45, layers: [{ wave: 'triangle', notes: ['F4', 'A4', 'C5', 'E5'], step: 0.1, attack: 0.004, release: 0.9, gain: 0.14 }] },
+        ask: { reverb: 0.4, layers: [{ wave: 'triangle', notes: ['C5', 'G5'], step: 0.17, attack: 0.004, release: 0.6, gain: 0.13 }] },
+        error: { reverb: 0.25, layers: [{ wave: 'triangle', notes: ['F2'], glide: -5, attack: 0.005, release: 0.6, gain: 0.28 }] },
+      },
+    },
+  },
+  {
     // The inside of an OLED monitor, seen through its own pixels (tools/shaders/oled-interior-live.ts).
     name: 'oled-interior-live',
     label: 'OLED Interior Live',

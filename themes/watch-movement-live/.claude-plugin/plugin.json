@@ -1,0 +1,15 @@
+{
+  "name": "watch-movement-live",
+  "version": "0.1.0",
+  "description": "The inside of a fine mechanical watch, big enough to fill the window, drawn live on your graphics card. Brass and steel wheels stand one over another at one side of the chat, each turning a little faster than the last, up to the quick escape wheel at the top. On the other side the gold balance swings back and forth with its blue spring breathing inside it. Slim polished bridges hold every axle in a ruby, the screws are blued, and it all moves in small ticks. Move the pointer to hold a jeweler's lamp to it, and press to wind the spring and send every wheel round. With quiet sound: a soft, steady tick.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

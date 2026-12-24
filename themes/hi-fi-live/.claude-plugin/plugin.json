@@ -1,0 +1,15 @@
+{
+  "name": "hi-fi-live",
+  "version": "0.1.0",
+  "description": "An evening with the good stereo on, drawn live on your graphics card. At one side of the chat a tape deck turns its two big reels over a panel of dancing level lights. At the other, two amber meters swing to the beat above three glowing tubes and a heavy volume knob. Behind the chat a woofer moves with the bass, and along the foot a tuner glows with its needle on the station. Move the pointer to rake a lamp over the brushed metal, and press to turn it up: the needles jump, the tubes flare, and the cone kicks. With quiet sound: warm vinyl hiss and slow, mellow chords.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
