@@ -26,6 +26,122 @@ export const THEMES = [
     anchors: { 'surface-0': '#030805', 'surface-1': '#07100a', 'surface-2': '#0a150d', 'surface-3': '#0d1a10', 'text-primary': '#dcffe4', 'text-secondary': '#a9e6b6', 'text-muted': '#78b886' },
   },
   {
+    // A moonlit sea in ordered dither (tools/shaders/dither-sea-live.ts).
+    name: 'dither-sea-live',
+    label: 'Dither Sea Live',
+    description: 'A moonlit sea in a handful of inks, with every shade between them made from a pattern of dots, the way early computers did it, drawn live on your graphics card. A great apricot moon hangs beside the chat with cloud drifting across it, towers of cloud stand on the horizon, a lighthouse sweeps its beam through the haze, a small boat rocks on the moon\'s path, and long swells roll in. Move the pointer to carry a lantern over the water, and press to send out a ring that turns the picture to its negative as it passes. With quiet sound: slow surf and a low, far-off horn.',
+    alt: 'A dithered pixel sea at night in blue inks, with a striped lighthouse throwing a beam of dots across the sky, a huge apricot moon behind drifting cloud, a small sailboat, and rolling waves',
+    shader: true,
+    tint: '#090b1d',
+    opacity: 0.38,
+    roles: { accent: '#ffbd78', danger: '#ff7a8a', success: '#7fdcb8', warning: '#ffd58a', pro: '#8fb0ff' },
+    anchors: { 'surface-0': '#0a0d22', 'surface-1': '#0e122c', 'surface-2': '#131838', 'surface-3': '#192046', 'text-primary': '#f4f0e6', 'text-secondary': '#ccd3ee', 'text-muted': '#95a0c8' },
+    sound: {
+      ambience: {
+        reverb: 0.6,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.3, filter: { type: 'lowpass', hz: 260, to: 620 }, tremolo: { hz: 0.09, depth: 0.75 } },
+          { wave: 'pink', drone: true, gain: 0.12, filter: { type: 'bandpass', hz: 900, to: 1500 }, tremolo: { hz: 0.06, depth: 0.9 } },
+          { wave: 'triangle', notes: ['E2'], scatter: 0.006, attack: 0.5, release: 3.2, gain: 0.06 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.4, layers: [{ wave: 'square', notes: ['E5'], glide: 7, attack: 0.002, release: 0.12, gain: 0.07 }] },
+        send: { reverb: 0.4, layers: [{ wave: 'square', notes: ['B4', 'E5'], step: 0.07, attack: 0.002, release: 0.12, gain: 0.07 }] },
+        done: { reverb: 0.6, layers: [{ wave: 'triangle', notes: ['E4', 'B4', 'E5', 'G#5'], step: 0.1, attack: 0.004, release: 0.7, gain: 0.13 }] },
+        ask: { reverb: 0.5, layers: [{ wave: 'triangle', notes: ['B4', 'F#5'], step: 0.16, attack: 0.004, release: 0.5, gain: 0.14 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'triangle', notes: ['E2'], glide: -5, attack: 0.008, release: 0.8, gain: 0.26 }] },
+      },
+    },
+  },
+  {
+    // A three-ink screen print of a mountain night (tools/shaders/halftone-night-live.ts).
+    name: 'halftone-night-live',
+    label: 'Halftone Night Live',
+    description: 'A mountain night as a screen print, three inks on black paper, printed live on your graphics card. Pink, blue, and yellow are each laid down as a screen of dots at its own angle, so where they cross they make more colors, and the plates never sit quite in register. Yellow rises and falls through a pink sun, mist slides between blue ridges, and the light breaks up on a lake lined with pines. Move the pointer like a printer\'s loupe and the dots swell under it, and press to knock the plates out of register and watch them swing back. With quiet sound: soft paper noise and warm, slow chords.',
+    alt: 'A halftone print of blue mountain ridges at night under a pink and yellow sun, with black pines edged in pink along a lake that holds its reflection',
+    shader: true,
+    tint: '#0c0b13',
+    opacity: 0.34,
+    roles: { accent: '#ff7a92', danger: '#ff6a5c', success: '#6fd6b0', warning: '#ffcf6b', pro: '#7fa8ff' },
+    anchors: { 'surface-0': '#0e0d16', 'surface-1': '#13121d', 'surface-2': '#191826', 'surface-3': '#201f30', 'text-primary': '#f8f1ec', 'text-secondary': '#d6cfdc', 'text-muted': '#a09ab2' },
+    sound: {
+      ambience: {
+        reverb: 0.6,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.12, filter: { type: 'bandpass', hz: 1400, to: 2200 }, tremolo: { hz: 0.12, depth: 0.6 } },
+          { wave: 'triangle', notes: ['A2', 'E3', 'C#4'], scatter: 0.02, attack: 0.8, release: 3.4, gain: 0.08 },
+          { wave: 'sine', notes: ['E4', 'G#4', 'B4', 'C#5'], scatter: 0.018, attack: 0.3, release: 2.6, gain: 0.05 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.25, layers: [{ wave: 'pink', filter: { type: 'bandpass', hz: 700, to: 260 }, attack: 0.002, release: 0.16, gain: 0.3 }, { wave: 'sine', notes: ['A2'], glide: -7, attack: 0.002, release: 0.2, gain: 0.2 }] },
+        send: { reverb: 0.3, layers: [{ wave: 'pink', filter: { type: 'bandpass', hz: 900, to: 2400 }, attack: 0.01, release: 0.2, gain: 0.16 }] },
+        done: { reverb: 0.6, layers: [{ wave: 'triangle', notes: ['A4', 'C#5', 'E5'], step: 0.11, attack: 0.004, release: 0.9, gain: 0.14 }] },
+        ask: { reverb: 0.5, layers: [{ wave: 'triangle', notes: ['E5', 'B4'], step: 0.17, attack: 0.004, release: 0.6, gain: 0.14 }] },
+        error: { reverb: 0.3, layers: [{ wave: 'triangle', notes: ['A2'], glide: -5, attack: 0.006, release: 0.6, gain: 0.26 }] },
+      },
+    },
+  },
+  {
+    // A gothic nave lit through its windows (tools/shaders/stained-glass-live.ts).
+    name: 'stained-glass-live',
+    label: 'Stained Glass Live',
+    description: 'The inside of an old stone nave at night, drawn live on your graphics card. A rose window hangs high in the middle with a tall pointed window on each side of the chat, all flowers and diamonds in ruby, cobalt, gold, and violet glass. The moon stands behind them, and long shafts of colored light slant down through the haze and lie on the polished floor, swelling and sinking as clouds pass. Candles burn along the wall and dust turns in the light. Move the pointer to warm the stone like a held candle, and press to let more of the moon in. With quiet sound: a hushed stone room and slow, low organ notes.',
+    alt: 'A dark gothic stone hall with two tall stained glass windows and a rose window, shafts of violet and blue light falling across the wall, rows of lit candles, and the colors mirrored on the floor',
+    shader: true,
+    tint: '#0a0a12',
+    opacity: 0.34,
+    roles: { accent: '#8fa6ff', danger: '#ff6f78', success: '#6fd3a4', warning: '#f4c262', pro: '#c795ff' },
+    anchors: { 'surface-0': '#0c0c15', 'surface-1': '#11111c', 'surface-2': '#171725', 'surface-3': '#1e1e2f', 'text-primary': '#f4f1f6', 'text-secondary': '#d0ccda', 'text-muted': '#9b97ad' },
+    sound: {
+      ambience: {
+        reverb: 0.95,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.14, filter: { type: 'lowpass', hz: 180, to: 320 }, tremolo: { hz: 0.05, depth: 0.5 } },
+          { wave: 'triangle', notes: ['D2', 'A2', 'D3'], scatter: 0.016, attack: 1.2, release: 4, gain: 0.09 },
+          { wave: 'sine', notes: ['F4', 'A4', 'C5', 'D5'], scatter: 0.014, attack: 0.9, release: 3.6, gain: 0.05 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.95, layers: [{ wave: 'sine', notes: ['D5', 'A5'], step: 0.05, attack: 0.004, release: 1.6, gain: 0.12 }] },
+        send: { reverb: 0.9, layers: [{ wave: 'sine', notes: ['A4'], glide: 5, attack: 0.01, release: 0.6, gain: 0.14 }] },
+        done: { reverb: 0.95, layers: [{ wave: 'triangle', notes: ['D4', 'F4', 'A4', 'D5'], step: 0.14, attack: 0.02, release: 2, gain: 0.12 }] },
+        ask: { reverb: 0.9, layers: [{ wave: 'triangle', notes: ['A4', 'C5'], step: 0.2, attack: 0.01, release: 1.2, gain: 0.13 }] },
+        error: { reverb: 0.8, layers: [{ wave: 'triangle', notes: ['D2', 'G#2'], attack: 0.02, release: 1, gain: 0.22 }] },
+      },
+    },
+  },
+  {
+    // Colored light behind a wall of ribbed glass (tools/shaders/fluted-glass-live.ts).
+    name: 'fluted-glass-live',
+    label: 'Fluted Glass Live',
+    description: 'A wall of ribbed glass with ribbons of colored light drifting slowly behind it, drawn live on your graphics card. Each rib is a lens that flips and squeezes what it sees, so the blue, violet, and coral light breaks into upright strokes that step from rib to rib, with a thin bright line down one side of each and a dark seam between them. The colors part a little at the edges, as they do in real glass, and it all dims behind the chat. Move the pointer to carry a lamp behind the wall, and press to send out a slow ring of light. With quiet sound: a soft hum and glassy tones.',
+    alt: 'Dark vertical ribs of fluted glass with ribbons of violet, magenta, and electric blue light bending behind them',
+    shader: true,
+    tint: '#06070f',
+    opacity: 0.36,
+    roles: { accent: '#7fa2ff', danger: '#ff7378', success: '#69d8b8', warning: '#ffb877', pro: '#cf8dff' },
+    anchors: { 'surface-0': '#090a14', 'surface-1': '#0d0f1c', 'surface-2': '#121526', 'surface-3': '#181c31', 'text-primary': '#f1f3fb', 'text-secondary': '#cbd0e4', 'text-muted': '#939ab5' },
+    sound: {
+      ambience: {
+        reverb: 0.85,
+        layers: [
+          { wave: 'sine', drone: true, notes: ['C2'], gain: 0.05, tremolo: { hz: 0.06, depth: 0.5 } },
+          { wave: 'pink', drone: true, gain: 0.12, filter: { type: 'bandpass', hz: 300, to: 520 }, tremolo: { hz: 0.05, depth: 0.6 } },
+          { wave: 'sine', notes: ['G4', 'C5', 'D5', 'G5', 'B5'], scatter: 0.024, attack: 0.05, release: 3, gain: 0.045 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.85, layers: [{ wave: 'sine', notes: ['C6'], attack: 0.002, release: 1.3, gain: 0.1 }, { wave: 'sine', notes: ['G6'], attack: 0.002, release: 0.8, gain: 0.04 }] },
+        send: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['G5'], glide: 5, attack: 0.004, release: 0.35, gain: 0.13 }] },
+        done: { reverb: 0.85, layers: [{ wave: 'sine', notes: ['C5', 'G5', 'D6'], step: 0.13, attack: 0.006, release: 1.6, gain: 0.13 }] },
+        ask: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['D6', 'G5'], step: 0.18, attack: 0.005, release: 0.9, gain: 0.13 }] },
+        error: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['C3'], glide: -6, attack: 0.008, release: 0.7, gain: 0.26 }] },
+      },
+    },
+  },
+  {
     // A soccer match under floodlights (tools/shaders/night-match-live.ts).
     name: 'night-match-live',
     label: 'Night Match Live',

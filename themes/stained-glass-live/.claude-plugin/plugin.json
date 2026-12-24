@@ -1,0 +1,15 @@
+{
+  "name": "stained-glass-live",
+  "version": "0.1.0",
+  "description": "The inside of an old stone nave at night, drawn live on your graphics card. A rose window hangs high in the middle with a tall pointed window on each side of the chat, all flowers and diamonds in ruby, cobalt, gold, and violet glass. The moon stands behind them, and long shafts of colored light slant down through the haze and lie on the polished floor, swelling and sinking as clouds pass. Candles burn along the wall and dust turns in the light. Move the pointer to warm the stone like a held candle, and press to let more of the moon in. With quiet sound: a hushed stone room and slow, low organ notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

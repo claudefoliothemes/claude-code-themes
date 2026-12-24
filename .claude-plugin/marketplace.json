@@ -1247,6 +1247,38 @@
       }
     },
     {
+      "name": "dither-sea-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/dither-sea-live-0.1.0.zip",
+        "sha256": "fc3a7f3933aca05f18cc72241efe4afda880bbe276f364506f3e30d3f8107a6e"
+      }
+    },
+    {
+      "name": "halftone-night-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/halftone-night-live-0.1.0.zip",
+        "sha256": "a043747f49632c42647403ad3e39f813a5d1bb08bdecfca6a3fbfe41aad2d4e8"
+      }
+    },
+    {
+      "name": "stained-glass-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/stained-glass-live-0.1.0.zip",
+        "sha256": "84c21c0a50202d9fde70f0b3580766c3d9023ecfceaa5566c071f62f2295edb3"
+      }
+    },
+    {
+      "name": "fluted-glass-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/fluted-glass-live-0.1.0.zip",
+        "sha256": "2641e06b159ca05798be127cdfcc3f49b5747099d793e2824f69a426aa2fe54c"
+      }
+    },
+    {
       "name": "dark-editor",
       "source": {
         "source": "archive",

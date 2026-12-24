@@ -1,0 +1,15 @@
+{
+  "name": "fluted-glass-live",
+  "version": "0.1.0",
+  "description": "A wall of ribbed glass with ribbons of colored light drifting slowly behind it, drawn live on your graphics card. Each rib is a lens that flips and squeezes what it sees, so the blue, violet, and coral light breaks into upright strokes that step from rib to rib, with a thin bright line down one side of each and a dark seam between them. The colors part a little at the edges, as they do in real glass, and it all dims behind the chat. Move the pointer to carry a lamp behind the wall, and press to send out a slow ring of light. With quiet sound: a soft hum and glassy tones.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

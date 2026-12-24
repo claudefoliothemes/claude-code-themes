@@ -1,0 +1,15 @@
+{
+  "name": "dither-sea-live",
+  "version": "0.1.0",
+  "description": "A moonlit sea in a handful of inks, with every shade between them made from a pattern of dots, the way early computers did it, drawn live on your graphics card. A great apricot moon hangs beside the chat with cloud drifting across it, towers of cloud stand on the horizon, a lighthouse sweeps its beam through the haze, a small boat rocks on the moon's path, and long swells roll in. Move the pointer to carry a lantern over the water, and press to send out a ring that turns the picture to its negative as it passes. With quiet sound: slow surf and a low, far-off horn.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

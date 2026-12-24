@@ -28,6 +28,7 @@ export let frame = 0
 export let turn = 0
 export let first = true
 export const pow = (a: number, b: number) => Math.pow(Math.max(0, a), b)
+export const mod = (a: number, b: number) => a - b * Math.floor(a / b)
 export const tanh = Math.tanh, log = Math.log, sign = Math.sign
 export const int = Math.trunc
 export const step = (edge: number, x: number) => (x < edge ? 0 : 1)
@@ -149,7 +150,7 @@ export const shader = (o: { passes: unknown[] }) => {
 }
 
 // A table is plain rows here; a row of four reads as x, y, z, w, and a row of one is that number.
-export const table = (rows: number[][]) => ({ at: (i: number): any => { const r = rows[Math.max(0, Math.min(rows.length - 1, Math.floor(i)))]!; return r.length === 1 ? r[0]! : { x: r[0]!, y: r[1]!, z: r[2]!, w: r[3]! } }, length: rows.length })
+export const table = (rows: (number | number[])[], _kind?: string) => ({ at: (i: number): any => { const r = rows[Math.max(0, Math.min(rows.length - 1, Math.floor(i)))]!; if (typeof r === 'number') return r; return r.length === 1 ? r[0]! : { x: r[0]!, y: r[1]!, z: r[2]!, w: r[3]! } }, length: rows.length })
 
 // The numbers a mod sets while its shader plays (`Shader`'s `values`). A preview has no mod, so a
 // clock's hands stand at eight minutes past ten, and any other name is at its low end.

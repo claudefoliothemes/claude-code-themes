@@ -1,0 +1,15 @@
+{
+  "name": "halftone-night-live",
+  "version": "0.1.0",
+  "description": "A mountain night as a screen print, three inks on black paper, printed live on your graphics card. Pink, blue, and yellow are each laid down as a screen of dots at its own angle, so where they cross they make more colors, and the plates never sit quite in register. Yellow rises and falls through a pink sun, mist slides between blue ridges, and the light breaks up on a lake lined with pines. Move the pointer like a printer's loupe and the dots swell under it, and press to knock the plates out of register and watch them swing back. With quiet sound: soft paper noise and warm, slow chords.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
