@@ -1,0 +1,15 @@
+{
+  "name": "one-dark",
+  "version": "0.1.0",
+  "description": "The One Dark palette for Claude Code: a slate-gray page, soft white text, and clear blue accents, with its coral red, green, gold, and violet for the role colors. Comes with the same colors for the terminal: after installing, run /theme there and pick it. Nothing moves, so it costs nothing to run. An unofficial port of the open One Dark palette from the Atom editor (MIT license).",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

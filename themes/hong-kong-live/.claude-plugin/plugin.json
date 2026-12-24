@@ -1,0 +1,15 @@
+{
+  "name": "hong-kong-live",
+  "version": "0.1.0",
+  "description": "An old Hong Kong street on a wet night, in pixel art drawn live on your graphics card. Tenement fronts with lit windows, balconies, laundry, and air conditioners stand over a row of open shops, and neon signs hang out over the road: tea, gold, rice, snacks, and an ice room, the city's old kind of cafe. A green double-decker tram rolls past, people cross under umbrellas, and the road holds all of it upside down in the rain, with the harbor towers behind. Move the pointer to turn the neon up, and press to send a ring over the wet road and a surge through every sign. With quiet sound: steady rain and far-off bells.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

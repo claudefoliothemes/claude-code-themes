@@ -1,0 +1,15 @@
+{
+  "name": "everforest",
+  "version": "0.1.0",
+  "description": "The Everforest palette for Claude Code: a soft green-gray page, warm cream text, and moss green accents, with its muted red, yellow, aqua, and purple for the role colors. Made to be easy on the eyes for long days. Comes with the same colors for the terminal: after installing, run /theme there and pick it. Nothing moves, so it costs nothing to run. An unofficial port of the open Everforest palette by sainnhe (MIT license).",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

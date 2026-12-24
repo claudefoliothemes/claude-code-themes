@@ -1,0 +1,15 @@
+{
+  "name": "pocket-quest-live",
+  "version": "0.1.0",
+  "description": "A handheld game from the days of four shades of green, filling the window and playing itself, drawn live on your graphics card. A small explorer in a hood runs through a night world, jumps every crate, stump, rock, and slime, and picks up the coins above them while the counter adds up. Clouds, a castle with lit windows, mountains, and pines slide by, each at its own pace, under a big moon. Move the pointer to carry a lantern, and press to send up a ring of coins and make the explorer hop. Every sprite is our own. With quiet sound: soft little square-wave notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

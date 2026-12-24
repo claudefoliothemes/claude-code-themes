@@ -1103,6 +1103,22 @@
       }
     },
     {
+      "name": "everforest",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/everforest-0.1.0.zip",
+        "sha256": "227b78a8a8e9db93a296340fe2d2c007ce5c4c679484f56bb26c03c1074093be"
+      }
+    },
+    {
+      "name": "one-dark",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/one-dark-0.1.0.zip",
+        "sha256": "681b4d4f570e4a813d01b73cc7d16ec5cdf12ea3634f16a19f8def1fde4a3c15"
+      }
+    },
+    {
       "name": "digital-rain-v2",
       "source": {
         "source": "archive",
@@ -1204,6 +1220,30 @@
         "source": "archive",
         "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/power-cells-live-0.1.0.zip",
         "sha256": "c505bd00370ff483630065916962195fa4dbe89c92c46cf18cde90e6c318e2c0"
+      }
+    },
+    {
+      "name": "night-match-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/night-match-live-0.1.0.zip",
+        "sha256": "fc535138866a41a969341eaae1bdc78a2134d6c15ef69b95affe2b09c5c86fcc"
+      }
+    },
+    {
+      "name": "hong-kong-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/hong-kong-live-0.1.0.zip",
+        "sha256": "e0bf3a3b9c7bf6c59a671076f821002a27f5caa83a75b0ad40185c4ef905fdac"
+      }
+    },
+    {
+      "name": "pocket-quest-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/pocket-quest-live-0.1.0.zip",
+        "sha256": "d750c180101da77de85d752f30076f6db7d760c8e1f46b2b508de570d9e3090b"
       }
     },
     {

@@ -1,0 +1,15 @@
+{
+  "name": "night-match-live",
+  "version": "0.1.0",
+  "description": "A soccer match under floodlights, drawn live on your graphics card. You look down from the stand on a striped pitch in true perspective, with a goal on each side of the chat, a packed bowl of fans in red and blue, and four banks of lamps whose beams hang in the haze. Two teams pass the ball around, camera flashes go off, and every so often someone shoots and scores: the players throw their arms up, the stands light up, and confetti falls. Move the pointer over the crowd to light up their phones, and press to set off confetti. No real clubs or sponsors. With quiet sound: a far-off crowd and soft bells.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

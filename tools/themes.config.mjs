@@ -26,6 +26,45 @@ export const THEMES = [
     anchors: { 'surface-0': '#030805', 'surface-1': '#07100a', 'surface-2': '#0a150d', 'surface-3': '#0d1a10', 'text-primary': '#dcffe4', 'text-secondary': '#a9e6b6', 'text-muted': '#78b886' },
   },
   {
+    // A soccer match under floodlights (tools/shaders/night-match-live.ts).
+    name: 'night-match-live',
+    label: 'Night Match Live',
+    description: 'A soccer match under floodlights, drawn live on your graphics card. You look down from the stand on a striped pitch in true perspective, with a goal on each side of the chat, a packed bowl of fans in red and blue, and four banks of lamps whose beams hang in the haze. Two teams pass the ball around, camera flashes go off, and every so often someone shoots and scores: the players throw their arms up, the stands light up, and confetti falls. Move the pointer over the crowd to light up their phones, and press to set off confetti. No real clubs or sponsors. With quiet sound: a far-off crowd and soft bells.',
+    alt: 'A packed soccer stadium at night seen from the stands, with floodlight beams over a striped green pitch, a goal at each end, and players in red and blue',
+    shader: true,
+    tint: '#06101a',
+    opacity: 0.4,
+    roles: { accent: '#4fd68a', danger: '#ff6673', success: '#5fe0a0', warning: '#ffd166', pro: '#7db4ff' },
+    anchors: { 'surface-0': '#07111c', 'surface-1': '#0c1826', 'surface-2': '#111f30', 'surface-3': '#17273b', 'text-primary': '#f1f6f8', 'text-secondary': '#c8d5de', 'text-muted': '#93a4b2' },
+    sound: { ambience: { reverb: 0.7, layers: [{ wave: 'pink', drone: true, gain: 0.24, filter: { type: 'bandpass', hz: 380, to: 760 }, tremolo: { hz: 0.07, depth: 0.6 } }, { wave: 'sine', notes: ['G4', 'D5', 'B5'], scatter: 0.018, attack: 0.01, release: 1.8, gain: 0.03 }] }, cues: { click: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['D5', 'G5'], step: 0.05, attack: 0.004, release: 0.4, gain: 0.12 }] }, send: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['G5'], step: 0, attack: 0.004, release: 0.4, gain: 0.13 }] }, done: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['G4', 'B4', 'D5', 'G5'], step: 0.09, attack: 0.004, release: 1.3, gain: 0.13 }] }, ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['D5', 'A5'], step: 0.18, attack: 0.004, release: 0.9, gain: 0.13 }] }, error: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['G3'], glide: -4, attack: 0.004, release: 0.6, gain: 0.25 }] } } },
+  },
+  {
+    // A four-shade handheld game that plays itself (tools/shaders/pocket-quest-live.ts).
+    name: 'pocket-quest-live',
+    label: 'Pocket Quest Live',
+    description: 'A handheld game from the days of four shades of green, filling the window and playing itself, drawn live on your graphics card. A small explorer in a hood runs through a night world, jumps every crate, stump, rock, and slime, and picks up the coins above them while the counter adds up. Clouds, a castle with lit windows, mountains, and pines slide by, each at its own pace, under a big moon. Move the pointer to carry a lantern, and press to send up a ring of coins and make the explorer hop. Every sprite is our own. With quiet sound: soft little square-wave notes.',
+    alt: 'A night scene in four shades of green like an old handheld game: a hooded explorer jumping over a rock beside a row of coins, with a castle, mountains, a big moon, three hearts, and a coin counter',
+    shader: true,
+    tint: '#08140d',
+    opacity: 0.42,
+    roles: { accent: '#a8d05a', danger: '#ff7a6b', success: '#6fd98a', warning: '#e8d45c', pro: '#7fd0c0' },
+    anchors: { 'surface-0': '#09160f', 'surface-1': '#0e1f15', 'surface-2': '#13281c', 'surface-3': '#193224', 'text-primary': '#eef6dc', 'text-secondary': '#c9d9b4', 'text-muted': '#96ab86' },
+    sound: { ambience: { reverb: 0.25, layers: [{ wave: 'square', notes: ['C5', 'E5', 'G5', 'A5', 'G5', 'E5'], scatter: 0.09, attack: 0.004, release: 0.16, gain: 0.02, filter: { type: 'lowpass', hz: 1800 } }, { wave: 'triangle', notes: ['C3', 'G3'], scatter: 0.05, attack: 0.006, release: 0.35, gain: 0.05 }] }, cues: { click: { reverb: 0.2, layers: [{ wave: 'square', notes: ['B5', 'E6'], step: 0.07, attack: 0.002, release: 0.22, gain: 0.05, filter: { type: 'lowpass', hz: 2600 } }] }, send: { reverb: 0.2, layers: [{ wave: 'square', notes: ['E5', 'A5'], step: 0.05, attack: 0.002, release: 0.14, gain: 0.05, filter: { type: 'lowpass', hz: 2400 } }] }, done: { reverb: 0.3, layers: [{ wave: 'square', notes: ['C5', 'E5', 'G5', 'C6'], step: 0.08, attack: 0.002, release: 0.25, gain: 0.05, filter: { type: 'lowpass', hz: 2600 } }] }, ask: { reverb: 0.3, layers: [{ wave: 'square', notes: ['G5', 'C6'], step: 0.14, attack: 0.002, release: 0.2, gain: 0.05, filter: { type: 'lowpass', hz: 2400 } }] }, error: { reverb: 0.2, layers: [{ wave: 'square', notes: ['E4', 'C4'], step: 0.1, attack: 0.002, release: 0.25, gain: 0.06, filter: { type: 'lowpass', hz: 1400 } }] } } },
+  },
+  {
+    // A wet Hong Kong street with a tram and hand-drawn neon (tools/shaders/hong-kong-live.ts).
+    name: 'hong-kong-live',
+    label: 'Hong Kong Live',
+    description: 'An old Hong Kong street on a wet night, in pixel art drawn live on your graphics card. Tenement fronts with lit windows, balconies, laundry, and air conditioners stand over a row of open shops, and neon signs hang out over the road: tea, gold, rice, snacks, and an ice room, the city\'s old kind of cafe. A green double-decker tram rolls past, people cross under umbrellas, and the road holds all of it upside down in the rain, with the harbor towers behind. Move the pointer to turn the neon up, and press to send a ring over the wet road and a surge through every sign. With quiet sound: steady rain and far-off bells.',
+    alt: 'A pixel-art Hong Kong street in the rain at night, with glowing neon signs in Chinese characters over old apartment blocks and shops, a green double-decker tram, people under umbrellas, and reflections in the road',
+    shader: true,
+    tint: '#0a0814',
+    opacity: 0.42,
+    roles: { accent: '#ff6fa8', danger: '#ff6b6b', success: '#5fe0a8', warning: '#ffc04d', pro: '#6fd6ff' },
+    anchors: { 'surface-0': '#0c0a18', 'surface-1': '#121022', 'surface-2': '#18152c', 'surface-3': '#1f1b38', 'text-primary': '#f6f2fb', 'text-secondary': '#d4cde4', 'text-muted': '#a199b8' },
+    sound: { ambience: { reverb: 0.6, layers: [{ wave: 'pink', drone: true, gain: 0.26, filter: { type: 'highpass', hz: 900 }, tremolo: { hz: 0.09, depth: 0.3 } }, { wave: 'pink', drone: true, gain: 0.12, filter: { type: 'lowpass', hz: 180 } }, { wave: 'sine', notes: ['D5', 'E5', 'G5', 'A5', 'B5'], scatter: 0.02, attack: 0.004, release: 2, gain: 0.03 }] }, cues: { click: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['A5', 'E6'], step: 0.05, attack: 0.004, release: 0.5, gain: 0.12 }] }, send: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['E5', 'A5'], step: 0.05, attack: 0.004, release: 0.4, gain: 0.13 }] }, done: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['D5', 'E5', 'A5', 'B5'], step: 0.11, attack: 0.004, release: 1.6, gain: 0.13 }] }, ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['A5', 'D6'], step: 0.18, attack: 0.004, release: 0.9, gain: 0.13 }] }, error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D4'], glide: -4, attack: 0.005, release: 0.6, gain: 0.24 }] } } },
+  },
+  {
     // Draws the person's own plan limits (tools/shared/power-cells).
     name: 'power-cells-live',
     label: 'Power Cells Live',
@@ -2908,6 +2947,30 @@ export const THEMES = [
     roles: { accent: '#88c0d0', danger: '#e08c95', success: '#a3be8c', warning: '#ebcb8b', pro: '#c9a6c3' },
     anchors: { 'surface-0': '#2e3440', 'surface-1': '#303643', 'surface-2': '#313845', 'surface-3': '#333947', 'text-primary': '#eceff4', 'text-secondary': '#d8dee9', 'text-muted': '#b4bdcd' },
     terminal: { accent: '#88c0d0', back: '#2e3440', raised: '#3b4252', lifted: '#434c5e', text: '#eceff4', muted: '#a3aec0', faint: '#6a7690', red: '#d57780', green: '#a3be8c', yellow: '#ebcb8b', orange: '#d08770', purple: '#b48ead', pink: '#b48ead', cyan: '#8fbcbb', blue: '#81a1c1' },
+  },
+  {
+    // A still theme in the Everforest dark palette (sainnhe, MIT).
+    name: 'everforest',
+    label: 'Everforest',
+    description: 'The Everforest palette for Claude Code: a soft green-gray page, warm cream text, and moss green accents, with its muted red, yellow, aqua, and purple for the role colors. Made to be easy on the eyes for long days. Comes with the same colors for the terminal: after installing, run /theme there and pick it. Nothing moves, so it costs nothing to run. An unofficial port of the open Everforest palette by sainnhe (MIT license).',
+    ground: { color: '#2d353b' },
+    tint: '#2d353b',
+    opacity: 0.7,
+    roles: { accent: '#a7c080', danger: '#e67e80', success: '#83c092', warning: '#dbbc7f', pro: '#d699b6' },
+    anchors: { 'surface-0': '#2d353b', 'surface-1': '#30383e', 'surface-2': '#323b41', 'surface-3': '#343e44', 'text-primary': '#e2d6bd', 'text-secondary': '#d3c6aa', 'text-muted': '#b3b09a' },
+    terminal: { accent: '#a7c080', back: '#2d353b', raised: '#343f44', lifted: '#475258', text: '#d3c6aa', muted: '#9da9a0', faint: '#7a8478', red: '#e67e80', green: '#a7c080', yellow: '#dbbc7f', orange: '#e69875', purple: '#d699b6', pink: '#d699b6', cyan: '#83c092', blue: '#7fbbb3' },
+  },
+  {
+    // A still theme in the One Dark palette (Atom, MIT).
+    name: 'one-dark',
+    label: 'One Dark',
+    description: 'The One Dark palette for Claude Code: a slate-gray page, soft white text, and clear blue accents, with its coral red, green, gold, and violet for the role colors. Comes with the same colors for the terminal: after installing, run /theme there and pick it. Nothing moves, so it costs nothing to run. An unofficial port of the open One Dark palette from the Atom editor (MIT license).',
+    ground: { color: '#282c34' },
+    tint: '#282c34',
+    opacity: 0.7,
+    roles: { accent: '#61afef', danger: '#e06c75', success: '#98c379', warning: '#e5c07b', pro: '#c678dd' },
+    anchors: { 'surface-0': '#282c34', 'surface-1': '#2b2f38', 'surface-2': '#2e323b', 'surface-3': '#31363f', 'text-primary': '#dfe3ea', 'text-secondary': '#bcc3cf', 'text-muted': '#a0a8b7' },
+    terminal: { accent: '#61afef', back: '#282c34', raised: '#2f343e', lifted: '#3e4451', text: '#c8ccd4', muted: '#9aa2b1', faint: '#5c6370', red: '#e06c75', green: '#98c379', yellow: '#e5c07b', orange: '#d19a66', purple: '#c678dd', pink: '#c678dd', cyan: '#56b6c2', blue: '#61afef' },
   },
   {
     // A still theme in the Rosé Pine palette (Rosé Pine, MIT).

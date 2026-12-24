@@ -29,6 +29,7 @@ export let turn = 0
 export let first = true
 export const pow = (a: number, b: number) => Math.pow(Math.max(0, a), b)
 export const tanh = Math.tanh, log = Math.log, sign = Math.sign
+export const int = Math.trunc
 export const step = (edge: number, x: number) => (x < edge ? 0 : 1)
 // Buffers in a preview are this many times coarser than in the app, to keep the CPU run short.
 export const preview = { coarse: 1 }
