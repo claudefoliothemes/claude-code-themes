@@ -26,6 +26,64 @@ export const THEMES = [
     anchors: { 'surface-0': '#030805', 'surface-1': '#07100a', 'surface-2': '#0a150d', 'surface-3': '#0d1a10', 'text-primary': '#dcffe4', 'text-secondary': '#a9e6b6', 'text-muted': '#78b886' },
   },
   {
+    // A long exposure over a mountain pass (tools/shaders/star-trails-live.ts).
+    name: 'star-trails-live',
+    label: 'Star Trails Live',
+    description: 'A mountain pass at night the way a camera sees it when the shutter stays open, drawn live on your graphics card. Hundreds of stars trace cool and warm arcs around one still point in the sky, dark ridges fade into the last light, a tent glows on the near slope, and a road winds down between the hills, written in the lights of cars: gold coming down, red going up. The arcs creep round and new cars draw their lines as you work. Move the pointer to shine a flashlight on the hills, and press to hold the shutter open longer, so every trail grows. With quiet sound: night wind and slow, wide chords.',
+    alt: 'Long arcs of starlight circling over dark mountain ridges at dusk, with a glowing orange tent on a slope and a winding road drawn in gold and red car light trails',
+    shader: true,
+    tint: '#060914',
+    opacity: 0.32,
+    roles: { accent: '#ffb866', danger: '#ff6f63', success: '#76d6b4', warning: '#ffd280', pro: '#9db4ff' },
+    anchors: { 'surface-0': '#090c18', 'surface-1': '#0e1220', 'surface-2': '#13182a', 'surface-3': '#1a2035', 'text-primary': '#f4f2ee', 'text-secondary': '#cdd1e0', 'text-muted': '#979eb6' },
+    sound: {
+      ambience: {
+        reverb: 0.75,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.2, filter: { type: 'bandpass', hz: 180, to: 420 }, tremolo: { hz: 0.06, depth: 0.8 } },
+          { wave: 'sine', notes: ['G2', 'D3', 'A3'], scatter: 0.014, attack: 1.2, release: 4, gain: 0.08 },
+          { wave: 'sine', notes: ['B4', 'D5', 'F#5', 'A5'], scatter: 0.018, attack: 0.05, release: 3, gain: 0.04 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.4, layers: [{ wave: 'pink', filter: { type: 'bandpass', hz: 2400, to: 1200 }, attack: 0.001, release: 0.05, gain: 0.22 }, { wave: 'sine', notes: ['D5'], attack: 0.004, release: 1.2, gain: 0.08 }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['A4'], glide: 7, attack: 0.01, release: 0.45, gain: 0.13 }] },
+        done: { reverb: 0.75, layers: [{ wave: 'sine', notes: ['G4', 'B4', 'D5', 'A5'], step: 0.13, attack: 0.01, release: 1.6, gain: 0.12 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['D5', 'A5'], step: 0.2, attack: 0.006, release: 0.9, gain: 0.13 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['G2'], glide: -5, attack: 0.008, release: 0.8, gain: 0.28 }] },
+      },
+    },
+  },
+  {
+    // An engraved plate of ferns and moths on black (tools/shaders/botanical-night-live.ts).
+    name: 'botanical-night-live',
+    label: 'Botanical Night Live',
+    description: 'A plate from an old book of plants, engraved on black and drawn live on your graphics card. Tall ferns in green, blue-gray, and copper arch in from both sides, each leaflet cut with its own fine lines, with fiddleheads still curled at their feet. A green moon moth opens and shuts its wings beside the chat, small brown moths wander across the page, and an engraved moon hangs in a ring of rays. The ferns sway as if someone had breathed on them. Move the pointer to hold a lamp to the leaves, and press to shake the ferns and send up a drift of spores. With quiet sound: night crickets and soft plucked notes.',
+    alt: 'An engraving on black of tall green, blue-gray, and copper ferns with curled fiddleheads, a pale moon ringed with rays, and a large green moth with rose eyespots, inside a thin gold border',
+    shader: true,
+    tint: '#080a09',
+    opacity: 0.3,
+    roles: { accent: '#8fd19a', danger: '#f0708a', success: '#7ed3a0', warning: '#e0b876', pro: '#a7b8f0' },
+    anchors: { 'surface-0': '#0b0d0c', 'surface-1': '#101311', 'surface-2': '#161a17', 'surface-3': '#1d221e', 'text-primary': '#f3f1e6', 'text-secondary': '#cfd1c1', 'text-muted': '#999d8c' },
+    sound: {
+      ambience: {
+        reverb: 0.6,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.08, filter: { type: 'bandpass', hz: 3800, to: 4600 }, tremolo: { hz: 3.1, depth: 0.9 } },
+          { wave: 'pink', drone: true, gain: 0.12, filter: { type: 'lowpass', hz: 220, to: 380 }, tremolo: { hz: 0.07, depth: 0.6 } },
+          { wave: 'triangle', notes: ['E3', 'B3', 'G4', 'A4', 'D5'], scatter: 0.024, attack: 0.005, release: 1.8, gain: 0.05 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.4, layers: [{ wave: 'triangle', notes: ['G5'], attack: 0.002, release: 0.4, gain: 0.12 }, { wave: 'pink', filter: { type: 'bandpass', hz: 2600, to: 1400 }, attack: 0.004, release: 0.12, gain: 0.1 }] },
+        send: { reverb: 0.4, layers: [{ wave: 'triangle', notes: ['D5', 'G5'], step: 0.07, attack: 0.002, release: 0.35, gain: 0.12 }] },
+        done: { reverb: 0.6, layers: [{ wave: 'triangle', notes: ['E4', 'G4', 'B4', 'D5'], step: 0.11, attack: 0.003, release: 1, gain: 0.14 }] },
+        ask: { reverb: 0.5, layers: [{ wave: 'triangle', notes: ['B4', 'E5'], step: 0.17, attack: 0.003, release: 0.6, gain: 0.14 }] },
+        error: { reverb: 0.3, layers: [{ wave: 'triangle', notes: ['E2'], glide: -5, attack: 0.006, release: 0.7, gain: 0.26 }] },
+      },
+    },
+  },
+  {
     // A moonlit sea in ordered dither (tools/shaders/dither-sea-live.ts).
     name: 'dither-sea-live',
     label: 'Dither Sea Live',

@@ -1279,6 +1279,22 @@
       }
     },
     {
+      "name": "star-trails-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/star-trails-live-0.1.0.zip",
+        "sha256": "f9b29c2df90bf804ecabd80062cfb0e1bd72393a86f6dd9cf3cd6bfdb8f86aa3"
+      }
+    },
+    {
+      "name": "botanical-night-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/botanical-night-live-0.1.0.zip",
+        "sha256": "81d8a515a041bca91eb0ce95e7e601ad529cb71c249f2a62b01687f707c2bce3"
+      }
+    },
+    {
       "name": "dark-editor",
       "source": {
         "source": "archive",

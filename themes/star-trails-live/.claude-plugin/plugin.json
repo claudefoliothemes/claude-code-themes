@@ -1,0 +1,15 @@
+{
+  "name": "star-trails-live",
+  "version": "0.1.0",
+  "description": "A mountain pass at night the way a camera sees it when the shutter stays open, drawn live on your graphics card. Hundreds of stars trace cool and warm arcs around one still point in the sky, dark ridges fade into the last light, a tent glows on the near slope, and a road winds down between the hills, written in the lights of cars: gold coming down, red going up. The arcs creep round and new cars draw their lines as you work. Move the pointer to shine a flashlight on the hills, and press to hold the shutter open longer, so every trail grows. With quiet sound: night wind and slow, wide chords.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
