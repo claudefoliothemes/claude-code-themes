@@ -1,0 +1,15 @@
+{
+  "name": "holo-hud-live",
+  "version": "0.1.0",
+  "description": "A hologram heads-up display projected in the dark, drawn live on your graphics card. At one side of the chat a dial of rings turns inside a ring of ticks, each ring at its own pace, while a radar arm sweeps round and lights three contacts as it passes. Under it a bar chart moves, a waveform runs, and rows of readout change. At the other side a wireframe globe turns with two satellites on tilted orbits, hexagon cells light up one after another, and a gauge needle rides its arc. A spectrum and a timeline run along the foot, all in thin cyan light with a few amber alerts. Move the pointer for a targeting reticle that links to the nearest instrument, and press to lock on: a ring snaps in, a shock ring spreads, and every ring spins. With quiet sound: a low hum and soft data blips.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

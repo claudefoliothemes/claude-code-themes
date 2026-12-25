@@ -1303,6 +1303,46 @@
       }
     },
     {
+      "name": "lunar-new-year-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/lunar-new-year-live-0.1.0.zip",
+        "sha256": "ee35784ea19f285c8fce14f55fc334dd18a74443c3e9159fcbedf9f32a5bab20"
+      }
+    },
+    {
+      "name": "holo-hud-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/holo-hud-live-0.1.0.zip",
+        "sha256": "71d077be8870993a56c769ad3b23967965b1a30d6973e53f4fb4f39813c01f64"
+      }
+    },
+    {
+      "name": "roman-mosaic-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/roman-mosaic-live-0.1.0.zip",
+        "sha256": "0c5fae47a9638c32fe861bd5894471990c7ab8d26696d44e0add3e29ed012834"
+      }
+    },
+    {
+      "name": "contour-map-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/contour-map-live-0.1.0.zip",
+        "sha256": "2c46c7f1953e17a106d81d86a536918428deeb7ca63b4cc94ea88c63a5ec8b09"
+      }
+    },
+    {
+      "name": "banknote-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/banknote-live-0.1.0.zip",
+        "sha256": "f02f9a22cb0a760b9cd63948a3ef5585505ada506399af8a5a93eac5be76bff9"
+      }
+    },
+    {
       "name": "watch-movement-live",
       "source": {
         "source": "archive",

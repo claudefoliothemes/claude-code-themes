@@ -56,6 +56,152 @@ export const THEMES = [
     },
   },
   {
+    // Lunar New Year in layered red and gold paper (tools/shaders/lunar-new-year-live.ts).
+    name: 'lunar-new-year-live',
+    label: 'Lunar New Year Live',
+    description: 'Lunar New Year in red and gold paper, cut and stacked in layers and drawn live on your graphics card. A cream paper goat stands on a hilltop beside the chat for the Year of the Goat, with a flower cut into its side, a curled gold horn, and a bell. Across from it a five-story pagoda glows at every door under a plum branch in bloom. Red lanterns swing on their cords and warm the paper round them, round waves edged in gold foil run along the foot, rings of sparks open in the sky, and gold confetti tumbles down. Move the pointer to hold a lamp to the foil, and press to set the lanterns swinging and open a ring of sparks. With quiet sound: soft chimes and far-off firecrackers.',
+    alt: 'Layered red and gold paper-cut art for Lunar New Year: three red lanterns, a cream goat with a gold horn on a hill, a pagoda with lit doors, plum blossoms, gold-edged clouds, and rows of round waves',
+    shader: true,
+    tint: '#0c0204',
+    opacity: 0.3,
+    roles: { accent: '#f0b040', danger: '#ff7a6a', success: '#7fd6a0', warning: '#f5c35a', pro: '#f29ab0' },
+    anchors: { 'surface-0': '#12050a', 'surface-1': '#1a080d', 'surface-2': '#230c12', 'surface-3': '#2e1118', 'text-primary': '#fbf0e4', 'text-secondary': '#e2cdbf', 'text-muted': '#b39a8f' },
+    sound: {
+      ambience: {
+        reverb: 0.5,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.1, filter: { type: 'bandpass', hz: 300, to: 620 }, tremolo: { hz: 0.07, depth: 0.5 } },
+          { wave: 'triangle', notes: ['D5', 'E5', 'G5', 'A5', 'B5', 'D6'], scatter: 0.05, attack: 0.002, release: 1.6, gain: 0.05 },
+          { wave: 'pink', scatter: 0.35, attack: 0.001, release: 0.05, gain: 0.045, filter: { type: 'bandpass', hz: 1900, to: 800 } },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.35, layers: [{ wave: 'pink', filter: { type: 'bandpass', hz: 2400, to: 700 }, attack: 0.001, release: 0.09, gain: 0.28 }, { wave: 'triangle', notes: ['D6'], attack: 0.001, release: 0.4, gain: 0.08 }] },
+        send: { reverb: 0.35, layers: [{ wave: 'triangle', notes: ['G5', 'A5', 'D6'], step: 0.06, attack: 0.002, release: 0.3, gain: 0.12 }] },
+        done: { reverb: 0.5, layers: [{ wave: 'triangle', notes: ['D5', 'E5', 'G5', 'A5', 'D6'], step: 0.09, attack: 0.002, release: 1.1, gain: 0.13 }] },
+        ask: { reverb: 0.45, layers: [{ wave: 'triangle', notes: ['A5', 'D6'], step: 0.18, attack: 0.002, release: 0.8, gain: 0.13 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -3, attack: 0.004, release: 0.9, gain: 0.3 }] },
+      },
+    },
+  },
+  {
+    // A hologram display projected in the dark (tools/shaders/holo-hud-live.ts).
+    name: 'holo-hud-live',
+    label: 'Holo HUD Live',
+    description: 'A hologram heads-up display projected in the dark, drawn live on your graphics card. At one side of the chat a dial of rings turns inside a ring of ticks, each ring at its own pace, while a radar arm sweeps round and lights three contacts as it passes. Under it a bar chart moves, a waveform runs, and rows of readout change. At the other side a wireframe globe turns with two satellites on tilted orbits, hexagon cells light up one after another, and a gauge needle rides its arc. A spectrum and a timeline run along the foot, all in thin cyan light with a few amber alerts. Move the pointer for a targeting reticle that links to the nearest instrument, and press to lock on: a ring snaps in, a shock ring spreads, and every ring spins. With quiet sound: a low hum and soft data blips.',
+    alt: 'A science fiction hologram display in cyan on blue-black: a dial of turning rings with a radar sweep, a bar chart, and a waveform at the left, and a wireframe globe, a cluster of hexagon cells, and a gauge at the right, over a spectrum along the bottom',
+    shader: true,
+    tint: '#02060c',
+    opacity: 0.28,
+    roles: { accent: '#3fe0ff', danger: '#ff5f78', success: '#5fe3a6', warning: '#ffb347', pro: '#8f9cff' },
+    anchors: { 'surface-0': '#04080f', 'surface-1': '#08101a', 'surface-2': '#0d1824', 'surface-3': '#142230', 'text-primary': '#eef9fd', 'text-secondary': '#c2d7e2', 'text-muted': '#89a2b3' },
+    sound: {
+      ambience: {
+        reverb: 0.4,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.1, filter: { type: 'lowpass', hz: 110, to: 170 }, tremolo: { hz: 0.08, depth: 0.4 } },
+          { wave: 'pink', drone: true, gain: 0.03, filter: { type: 'bandpass', hz: 3200, to: 4200 }, tremolo: { hz: 0.3, depth: 0.5 } },
+          { wave: 'sine', notes: ['A2', 'E3', 'A3'], scatter: 0.012, attack: 0.8, release: 4, gain: 0.05 },
+          { wave: 'sine', notes: ['B5', 'D6', 'E6'], scatter: 0.05, attack: 0.002, release: 0.08, gain: 0.035 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.25, layers: [{ wave: 'sine', notes: ['E5'], glide: 7, attack: 0.002, release: 0.16, gain: 0.2 }, { wave: 'sine', notes: ['B5', 'E6'], step: 0.07, attack: 0.002, release: 0.12, gain: 0.1 }] },
+        send: { reverb: 0.3, layers: [{ wave: 'sine', notes: ['A5', 'E6'], step: 0.06, attack: 0.002, release: 0.2, gain: 0.12 }] },
+        done: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['A4', 'C#5', 'E5', 'A5'], step: 0.1, attack: 0.003, release: 1.0, gain: 0.13 }] },
+        ask: { reverb: 0.45, layers: [{ wave: 'sine', notes: ['E5', 'A5'], step: 0.16, attack: 0.003, release: 0.7, gain: 0.13 }] },
+        error: { reverb: 0.25, layers: [{ wave: 'triangle', notes: ['A2'], glide: -4, attack: 0.004, release: 0.5, gain: 0.26 }] },
+      },
+    },
+  },
+  {
+    // A Roman floor mosaic with dolphins, under a thin sheet of water (tools/shaders/roman-mosaic-live.ts).
+    name: 'roman-mosaic-live',
+    label: 'Roman Mosaic Live',
+    description: 'The floor of a Roman seaside villa, laid in thousands of small stone tiles and drawn live on your graphics card. Two dolphins leap at the sides of the chat, slate blue with white bellies and terracotta fins, over short strokes of sea, with small fish above them. A compass star in a toothed ring lies behind the chat, and a braided border runs along the top and the foot, with a row of curling waves over the lower one. Every tile is cut a little crooked and sits a hair higher or lower than the next, so the stone catches the daylight as it moves across the room. A thin sheet of water lies on the floor and sends bright lines of light wandering over the tiles. Move the pointer to hold a lamp close to the stone, and press to send a ring of water out across the floor. With quiet sound: water lapping softly and a few plucked notes.',
+    alt: 'A Roman floor mosaic in cream, slate blue, terracotta, and ochre tiles: a leaping dolphin and fish at each side, a compass star in a round toothed border in the middle, braided borders at the top and bottom, and a row of curling waves',
+    shader: true,
+    tint: '#0b0907',
+    opacity: 0.3,
+    roles: { accent: '#e7a45a', danger: '#ff6b5e', success: '#73c9a0', warning: '#f2c766', pro: '#8fb4ee' },
+    anchors: { 'surface-0': '#0f0c09', 'surface-1': '#15110d', 'surface-2': '#1c1712', 'surface-3': '#251e18', 'text-primary': '#f8f1e4', 'text-secondary': '#dbd0bd', 'text-muted': '#a89c88' },
+    sound: {
+      ambience: {
+        reverb: 0.5,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.15, filter: { type: 'lowpass', hz: 300, to: 620 }, tremolo: { hz: 0.11, depth: 0.6 } },
+          { wave: 'pink', drone: true, gain: 0.05, filter: { type: 'bandpass', hz: 1500, to: 2400 }, tremolo: { hz: 0.23, depth: 0.7 } },
+          { wave: 'triangle', notes: ['D4', 'F4', 'A4', 'C5', 'D5', 'E5'], scatter: 0.02, attack: 0.002, release: 1.4, gain: 0.06 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.45, layers: [{ wave: 'sine', notes: ['A5'], glide: -7, attack: 0.002, release: 0.22, gain: 0.2 }, { wave: 'pink', filter: { type: 'bandpass', hz: 900, to: 2200 }, attack: 0.02, release: 0.35, gain: 0.12 }] },
+        send: { reverb: 0.4, layers: [{ wave: 'triangle', notes: ['A4', 'D5'], step: 0.07, attack: 0.002, release: 0.4, gain: 0.13 }] },
+        done: { reverb: 0.55, layers: [{ wave: 'triangle', notes: ['D4', 'A4', 'D5', 'F5'], step: 0.11, attack: 0.002, release: 1.1, gain: 0.14 }] },
+        ask: { reverb: 0.5, layers: [{ wave: 'triangle', notes: ['D5', 'A5'], step: 0.17, attack: 0.002, release: 0.7, gain: 0.13 }] },
+        error: { reverb: 0.3, layers: [{ wave: 'triangle', notes: ['D2'], glide: -4, attack: 0.006, release: 0.65, gain: 0.27 }] },
+      },
+    },
+  },
+  {
+    // A topographic map whose land moves (tools/shaders/contour-map-live.ts).
+    name: 'contour-map-live',
+    label: 'Contour Map Live',
+    description: 'A topographic map that is alive, drawn live on your graphics card. Thin glowing contour lines trace the land: deep teal in the valleys, cyan and blue on the slopes, and warm gold and orange on the highest ground, with every fifth line drawn heavier. The hills stand beside the chat and along the bottom, and they rise and sink so slowly that the lines are never quite where you left them. A faint survey grid, a mark on every summit, a scale bar, and a north arrow finish the sheet. Move the pointer and the ground swells under it, so the lines bend round it like a hill. Press to send a survey ping across the map, and the heavy lines flash as it passes. With quiet sound: a low hum and soft sonar notes.',
+    alt: 'A dark topographic map: thin glowing contour lines in teal, blue, and gold ringing several hills, with small triangle summit marks, a faint grid of crosses, a scale bar, and a north arrow',
+    shader: true,
+    tint: '#04070c',
+    opacity: 0.3,
+    roles: { accent: '#4fd2e6', danger: '#ff6b6b', success: '#5fd6a0', warning: '#f5c15c', pro: '#8fa2ff' },
+    anchors: { 'surface-0': '#070b12', 'surface-1': '#0b111a', 'surface-2': '#101823', 'surface-3': '#17212e', 'text-primary': '#eef4f8', 'text-secondary': '#c8d4de', 'text-muted': '#8e9eae' },
+    sound: {
+      ambience: {
+        reverb: 0.55,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.11, filter: { type: 'lowpass', hz: 180, to: 320 }, tremolo: { hz: 0.05, depth: 0.5 } },
+          { wave: 'sine', notes: ['A2', 'E3'], scatter: 0.012, attack: 0.6, release: 4, gain: 0.05 },
+          { wave: 'sine', notes: ['E5', 'A5', 'B5', 'E6'], scatter: 0.022, attack: 0.004, release: 1.8, gain: 0.04 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['E5'], glide: -3, attack: 0.002, release: 0.9, gain: 0.2 }, { wave: 'sine', notes: ['E6'], attack: 0.002, release: 0.5, gain: 0.06 }] },
+        send: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['A5', 'E6'], step: 0.07, attack: 0.002, release: 0.3, gain: 0.12 }] },
+        done: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['A4', 'E5', 'A5', 'C#6'], step: 0.12, attack: 0.004, release: 1.3, gain: 0.13 }] },
+        ask: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['E5', 'B5'], step: 0.18, attack: 0.004, release: 0.9, gain: 0.13 }] },
+        error: { reverb: 0.3, layers: [{ wave: 'triangle', notes: ['A2'], glide: -5, attack: 0.005, release: 0.6, gain: 0.26 }] },
+      },
+    },
+  },
+  {
+    // The engraving of a banknote, blown up (tools/shaders/banknote-live.ts).
+    name: 'banknote-live',
+    label: 'Banknote Live',
+    description: 'The engraving of a banknote, blown up until its lines fill the window, drawn live on your graphics card. Rosettes made of hundreds of fine looping lines stand at both sides of the chat, printed in raised gold and pale green ink on deep green paper, beside an eight-point star, ribbons of woven waves along the top and the foot, and a strip of foil that runs from green to gold to violet. Nothing is copied from a real note: there are no portraits, numbers, or names, only the lathe work. The rosettes turn slowly, as if they were still being drawn, and a band of sheen crosses the gold. Move the pointer to tilt a light over the paper, and press to spin every rosette a full turn. With quiet sound: a low hum and the light tick of a fine machine.',
+    alt: 'Gold and pale green rosettes of fine looping lines, an eight-point star, and woven ribbon borders engraved on dark green paper, with a strip of green, gold, and violet foil at the right',
+    shader: true,
+    tint: '#06100c',
+    opacity: 0.28,
+    roles: { accent: '#e0b354', danger: '#ff6b6b', success: '#6fd3a0', warning: '#f0c060', pro: '#a58bf0' },
+    anchors: { 'surface-0': '#08110d', 'surface-1': '#0c1712', 'surface-2': '#111e18', 'surface-3': '#172720', 'text-primary': '#f4f1e4', 'text-secondary': '#cfd4c4', 'text-muted': '#98a393' },
+    sound: {
+      ambience: {
+        reverb: 0.3,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.05, filter: { type: 'lowpass', hz: 180, to: 260 }, tremolo: { hz: 0.07, depth: 0.5 } },
+          { wave: 'pink', scatter: 1.5, attack: 0.001, release: 0.02, gain: 0.05, filter: { type: 'bandpass', hz: 3200, to: 2400 } },
+          { wave: 'sine', notes: ['D4', 'A4', 'D5', 'F#5'], scatter: 0.02, attack: 0.05, release: 2.4, gain: 0.04 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.3, layers: [{ wave: 'triangle', notes: ['A6'], attack: 0.001, release: 0.3, gain: 0.08 }, { wave: 'pink', filter: { type: 'bandpass', hz: 2600, to: 1400 }, attack: 0.001, release: 0.05, gain: 0.22 }] },
+        send: { reverb: 0.3, layers: [{ wave: 'triangle', notes: ['D6', 'A6'], step: 0.06, attack: 0.001, release: 0.2, gain: 0.1 }] },
+        done: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['D5', 'F#5', 'A5', 'D6'], step: 0.11, attack: 0.002, release: 1.2, gain: 0.13 }] },
+        ask: { reverb: 0.45, layers: [{ wave: 'sine', notes: ['A5', 'D6'], step: 0.18, attack: 0.002, release: 0.8, gain: 0.13 }] },
+        error: { reverb: 0.25, layers: [{ wave: 'triangle', notes: ['D3'], glide: -5, attack: 0.004, release: 0.5, gain: 0.26 }] },
+      },
+    },
+  },
+  {
     // Inside a mechanical watch (tools/shaders/watch-movement-live.ts).
     name: 'watch-movement-live',
     label: 'Watch Movement Live',

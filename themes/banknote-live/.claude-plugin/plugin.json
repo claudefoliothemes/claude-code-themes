@@ -1,0 +1,15 @@
+{
+  "name": "banknote-live",
+  "version": "0.1.0",
+  "description": "The engraving of a banknote, blown up until its lines fill the window, drawn live on your graphics card. Rosettes made of hundreds of fine looping lines stand at both sides of the chat, printed in raised gold and pale green ink on deep green paper, beside an eight-point star, ribbons of woven waves along the top and the foot, and a strip of foil that runs from green to gold to violet. Nothing is copied from a real note: there are no portraits, numbers, or names, only the lathe work. The rosettes turn slowly, as if they were still being drawn, and a band of sheen crosses the gold. Move the pointer to tilt a light over the paper, and press to spin every rosette a full turn. With quiet sound: a low hum and the light tick of a fine machine.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

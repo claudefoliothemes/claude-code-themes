@@ -1,0 +1,15 @@
+{
+  "name": "contour-map-live",
+  "version": "0.1.0",
+  "description": "A topographic map that is alive, drawn live on your graphics card. Thin glowing contour lines trace the land: deep teal in the valleys, cyan and blue on the slopes, and warm gold and orange on the highest ground, with every fifth line drawn heavier. The hills stand beside the chat and along the bottom, and they rise and sink so slowly that the lines are never quite where you left them. A faint survey grid, a mark on every summit, a scale bar, and a north arrow finish the sheet. Move the pointer and the ground swells under it, so the lines bend round it like a hill. Press to send a survey ping across the map, and the heavy lines flash as it passes. With quiet sound: a low hum and soft sonar notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

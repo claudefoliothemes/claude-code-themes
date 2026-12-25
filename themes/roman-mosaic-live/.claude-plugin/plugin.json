@@ -1,0 +1,15 @@
+{
+  "name": "roman-mosaic-live",
+  "version": "0.1.0",
+  "description": "The floor of a Roman seaside villa, laid in thousands of small stone tiles and drawn live on your graphics card. Two dolphins leap at the sides of the chat, slate blue with white bellies and terracotta fins, over short strokes of sea, with small fish above them. A compass star in a toothed ring lies behind the chat, and a braided border runs along the top and the foot, with a row of curling waves over the lower one. Every tile is cut a little crooked and sits a hair higher or lower than the next, so the stone catches the daylight as it moves across the room. A thin sheet of water lies on the floor and sends bright lines of light wandering over the tiles. Move the pointer to hold a lamp close to the stone, and press to send a ring of water out across the floor. With quiet sound: water lapping softly and a few plucked notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

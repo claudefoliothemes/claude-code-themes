@@ -1,0 +1,15 @@
+{
+  "name": "lunar-new-year-live",
+  "version": "0.1.0",
+  "description": "Lunar New Year in red and gold paper, cut and stacked in layers and drawn live on your graphics card. A cream paper goat stands on a hilltop beside the chat for the Year of the Goat, with a flower cut into its side, a curled gold horn, and a bell. Across from it a five-story pagoda glows at every door under a plum branch in bloom. Red lanterns swing on their cords and warm the paper round them, round waves edged in gold foil run along the foot, rings of sparks open in the sky, and gold confetti tumbles down. Move the pointer to hold a lamp to the foil, and press to set the lanterns swinging and open a ring of sparks. With quiet sound: soft chimes and far-off firecrackers.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
