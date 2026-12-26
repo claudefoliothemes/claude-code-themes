@@ -1303,6 +1303,38 @@
       }
     },
     {
+      "name": "snowy-morning-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/snowy-morning-live-0.1.0.zip",
+        "sha256": "18780665b880022a5cb59827e5e9676cdc74963c6c40ce79092d21064b81973a"
+      }
+    },
+    {
+      "name": "pastel-dawn-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/pastel-dawn-live-0.1.0.zip",
+        "sha256": "6ad562c985f564ad9ff93c3dcf74c51cbc5a76bbaf7c12f93e7907d6c3b4747c"
+      }
+    },
+    {
+      "name": "digital-rain-daylight",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/digital-rain-daylight-0.1.0.zip",
+        "sha256": "9b700f2545ae910298e411faa311eade1025cde0a9a15d8074d058c06145f719"
+      }
+    },
+    {
+      "name": "pure-white",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/pure-white-0.1.0.zip",
+        "sha256": "94627300efc67ed254b85f00d25ecd9423c62514d62e640589f5c31b8337cc5c"
+      }
+    },
+    {
       "name": "black-hole-live",
       "source": {
         "source": "archive",

@@ -1,0 +1,15 @@
+{
+  "name": "pastel-dawn-live",
+  "version": "0.1.0",
+  "description": "A light theme with almost nothing in it: morning light through frosted glass, drawn live on your graphics card. Soft washes of peach, pink, lavender, and pale sky blue lie in the margins beside the chat on a warm white and drift so slowly you barely see them move. A pale sun sits low on the left with three thin rings round it, a small moon is still up on the right, and wide bands of brighter light slide across. A fine paper grain keeps it soft. Behind the chat everything fades to white, so dark text stays easy to read. Move the pointer and a pool of warm light follows it, and press to send a ring of color out that spreads and fades. With quiet sound: a soft airy hum and a few slow, high notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

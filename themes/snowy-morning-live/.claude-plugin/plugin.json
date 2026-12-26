@@ -1,0 +1,15 @@
+{
+  "name": "snowy-morning-live",
+  "version": "0.1.0",
+  "description": "A light theme: the morning after a snowfall, drawn live on your graphics card. White fields roll away in layers with soft blue shade on them, a pale sun stands over far mountains, pines heavy with snow stand beside the chat, and a small log cabin with a lit window sends up a thread of smoke. Snow still drifts down, near flakes and far ones, the fields glint, and the shade of slow clouds crosses them. Behind the chat the picture fades to pale, so dark text stays easy to read. Move the pointer to swirl the falling snow round it and lay warm light on the ground, and press for a gust: powder puffs out, the flakes blow sideways, and snow slides off the pines. With quiet sound: a soft wind and a few small bells.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

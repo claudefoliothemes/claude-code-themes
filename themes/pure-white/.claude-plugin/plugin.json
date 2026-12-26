@@ -1,0 +1,15 @@
+{
+  "name": "pure-white",
+  "version": "0.1.0",
+  "description": "The opposite of OLED Black: a pure white backdrop, crisp dark text, and nothing moving. For bright rooms, daylight, and anyone who likes a clean page.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

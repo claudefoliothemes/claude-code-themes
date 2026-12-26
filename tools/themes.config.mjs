@@ -56,6 +56,95 @@ export const THEMES = [
     },
   },
   {
+    // The morning after a snowfall, in white and pale blue (tools/shaders/snowy-morning-live.ts).
+    name: 'snowy-morning-live',
+    label: 'Snowy Morning Live',
+    mode: 'light',
+    description: 'A light theme: the morning after a snowfall, drawn live on your graphics card. White fields roll away in layers with soft blue shade on them, a pale sun stands over far mountains, pines heavy with snow stand beside the chat, and a small log cabin with a lit window sends up a thread of smoke. Snow still drifts down, near flakes and far ones, the fields glint, and the shade of slow clouds crosses them. Behind the chat the picture fades to pale, so dark text stays easy to read. Move the pointer to swirl the falling snow round it and lay warm light on the ground, and press for a gust: powder puffs out, the flakes blow sideways, and snow slides off the pines. With quiet sound: a soft wind and a few small bells.',
+    alt: 'A bright snowy landscape in white and pale blue: snow-covered pines on the left, rolling snowfields with blue shadows, pale mountains under a low sun, falling snowflakes, and a small log cabin with a glowing window and chimney smoke on the right',
+    shader: true,
+    tint: '#f3f7fc',
+    opacity: 0.34,
+    roles: { accent: '#2b6f8f', danger: '#c0392b', success: '#2f7d5a', warning: '#a06a10', pro: '#6b56b8' },
+    anchors: { 'surface-0': '#e9f0f8', 'surface-1': '#f3f7fc', 'surface-2': '#fbfdff', 'text-primary': '#172230', 'text-secondary': '#33435a', 'text-muted': '#56657a' },
+    sound: {
+      ambience: {
+        reverb: 0.6,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.12, filter: { type: 'bandpass', hz: 300, to: 720 }, tremolo: { hz: 0.09, depth: 0.65 } },
+          { wave: 'sine', notes: ['E6', 'G6', 'B6', 'D7'], scatter: 0.03, attack: 0.004, release: 1.2, gain: 0.028 },
+          { wave: 'sine', notes: ['E4', 'G4', 'B4', 'D5', 'E5'], scatter: 0.015, attack: 0.08, release: 3.5, gain: 0.05 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'pink', filter: { type: 'bandpass', hz: 900, to: 300 }, attack: 0.004, release: 0.35, gain: 0.14 }, { wave: 'sine', notes: ['B5'], glide: -5, attack: 0.002, release: 0.3, gain: 0.1 }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['E5', 'G5', 'B5'], step: 0.08, attack: 0.004, release: 0.6, gain: 0.14 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['E5', 'G5', 'B5', 'E6'], step: 0.13, attack: 0.008, release: 1.8, gain: 0.13 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['G5', 'B5'], step: 0.2, attack: 0.004, release: 0.9, gain: 0.15 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'triangle', notes: ['E3'], glide: -4, attack: 0.006, release: 0.7, gain: 0.24 }] },
+      },
+    },
+  },
+  {
+    // Soft pastel washes on white, a pale sun, and almost nothing else (tools/shaders/pastel-dawn-live.ts).
+    name: 'pastel-dawn-live',
+    label: 'Pastel Dawn Live',
+    mode: 'light',
+    description: 'A light theme with almost nothing in it: morning light through frosted glass, drawn live on your graphics card. Soft washes of peach, pink, lavender, and pale sky blue lie in the margins beside the chat on a warm white and drift so slowly you barely see them move. A pale sun sits low on the left with three thin rings round it, a small moon is still up on the right, and wide bands of brighter light slide across. A fine paper grain keeps it soft. Behind the chat everything fades to white, so dark text stays easy to read. Move the pointer and a pool of warm light follows it, and press to send a ring of color out that spreads and fades. With quiet sound: a soft airy hum and a few slow, high notes.',
+    alt: 'A near-white backdrop with soft blurred washes of pink and peach on the left and lavender and pale blue on the right, a pale sun with three thin white rings low on the left, and a small white moon with one ring at the top right',
+    shader: true,
+    tint: '#fbf7f5',
+    opacity: 0.34,
+    roles: { accent: '#b84a70', danger: '#c0392b', success: '#2f7d4f', warning: '#a06a10', pro: '#6b56b8' },
+    anchors: { 'surface-0': '#f4ecee', 'surface-1': '#faf5f4', 'surface-2': '#fffdfc', 'text-primary': '#231c26', 'text-secondary': '#463c4a', 'text-muted': '#695e6d' },
+    sound: {
+      ambience: {
+        reverb: 0.6,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.09, filter: { type: 'bandpass', hz: 500, to: 1100 }, tremolo: { hz: 0.09, depth: 0.6 } },
+          { wave: 'sine', notes: ['C5', 'E5', 'G5', 'A5', 'C6'], scatter: 0.018, attack: 0.08, release: 3.5, gain: 0.05 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.55, layers: [{ wave: 'sine', notes: ['G5'], glide: 5, attack: 0.004, release: 0.5, gain: 0.16 }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['C5', 'E5', 'G5'], step: 0.08, attack: 0.004, release: 0.6, gain: 0.13 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['C5', 'E5', 'G5', 'C6'], step: 0.13, attack: 0.008, release: 1.8, gain: 0.12 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['E5', 'A5'], step: 0.2, attack: 0.004, release: 0.9, gain: 0.14 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'triangle', notes: ['C3'], glide: -4, attack: 0.006, release: 0.7, gain: 0.22 }] },
+      },
+    },
+  },
+  {
+    // Digital Rain V2 in light mode: green ink on white paper (tools/shaders/digital-rain-daylight.ts).
+    name: 'digital-rain-daylight',
+    label: 'Digital Rain Daylight',
+    mode: 'light',
+    description: 'Digital Rain for light mode, drawn live on your graphics card: the same falling code as Digital Rain V2, but as green ink on white paper instead of light in the dark. Streams of mirrored katakana, digits, and a few letters slide down at four distances, each nearly black at its leading glyph and thinning out behind, with a violet one here and there. They go into pale water that shows them upside down and opens rings where they land. Behind the chat the ink thins, so dark text stays easy to read. The rain parts around your pointer and darkens there, and a press sends a wave out through it. With quiet sound: soft rain, a low hum, and glassy drops.',
+    alt: 'Strings of green and violet katakana and digits falling like rain down a pale, almost white page into light green water that mirrors them',
+    shader: true,
+    tint: '#f1f6f3',
+    opacity: 0.34,
+    roles: { accent: '#128a55', danger: '#c0392b', success: '#2f7d4f', warning: '#a06a10', pro: '#7a55c8' },
+    anchors: { 'surface-0': '#e6efea', 'surface-1': '#f1f6f3', 'surface-2': '#fafcfb', 'text-primary': '#14241d', 'text-secondary': '#33453d', 'text-muted': '#54665e' },
+    sound: {
+      ambience: {
+        reverb: 0.7,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.16, filter: { type: 'bandpass', hz: 900, to: 1700 }, tremolo: { hz: 0.08, depth: 0.35 } },
+          { wave: 'sine', drone: true, notes: ['D2'], gain: 0.06, tremolo: { hz: 0.06, depth: 0.5 } },
+          { wave: 'sine', notes: ['A5', 'B5', 'D6', 'E6', 'F#6', 'A6'], scatter: 0.12, attack: 0.002, release: 0.7, glide: 2, gain: 0.045 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['D4', 'A4'], glide: 5, attack: 0.004, release: 0.6, gain: 0.2 }, { wave: 'pink', attack: 0.01, release: 0.5, gain: 0.07, filter: { type: 'bandpass', hz: 1400, to: 500 } }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['A5', 'D6'], step: 0.07, glide: 1, attack: 0.002, release: 0.3, gain: 0.17 }] },
+        done: { reverb: 0.8, layers: [{ wave: 'sine', notes: ['D5', 'F#5', 'A5', 'E6'], step: 0.11, attack: 0.003, release: 1.5, gain: 0.13 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['F#5', 'B5'], step: 0.16, attack: 0.002, release: 0.7, gain: 0.16 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -6, attack: 0.008, release: 0.5, gain: 0.28 }] },
+      },
+    },
+  },
+  {
     // A black hole with code falling into it (tools/shaders/black-hole-live.ts).
     name: 'black-hole-live',
     label: 'Black Hole Live',
@@ -3758,5 +3847,19 @@ export const THEMES = [
     opacity: 0.7,
     roles: { accent: '#4a5568', danger: '#c53030', success: '#2f855a', warning: '#b7791f', pro: '#6b46c1' },
     anchors: { 'surface-0': '#eceef1', 'surface-1': '#f4f5f7', 'surface-2': '#fbfbfc', 'text-primary': '#1d2127', 'text-secondary': '#454b55', 'text-muted': '#5f6672' },
+  },
+  {
+    // The opposite of OLED Black: a still, light theme in true white, nothing moving. In light
+    // mode the page is surface-0 and may not be lighter than the panels, so all three are white
+    // and the borders do the separating.
+    name: 'pure-white',
+    label: 'Pure White',
+    mode: 'light',
+    description: 'The opposite of OLED Black: a pure white backdrop, crisp dark text, and nothing moving. For bright rooms, daylight, and anyone who likes a clean page.',
+    ground: { color: '#ffffff' },
+    tint: '#ffffff',
+    opacity: 0.7,
+    roles: { accent: '#2f5fd0', danger: '#c53030', success: '#2f855a', warning: '#b7791f', pro: '#6b46c1' },
+    anchors: { 'surface-0': '#ffffff', 'surface-1': '#ffffff', 'surface-2': '#ffffff', 'text-primary': '#111111', 'text-secondary': '#3a3a3a', 'text-muted': '#5c5c5c' },
   },
 ]

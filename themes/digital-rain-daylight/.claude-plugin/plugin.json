@@ -1,0 +1,15 @@
+{
+  "name": "digital-rain-daylight",
+  "version": "0.1.0",
+  "description": "Digital Rain for light mode, drawn live on your graphics card: the same falling code as Digital Rain V2, but as green ink on white paper instead of light in the dark. Streams of mirrored katakana, digits, and a few letters slide down at four distances, each nearly black at its leading glyph and thinning out behind, with a violet one here and there. They go into pale water that shows them upside down and opens rings where they land. Behind the chat the ink thins, so dark text stays easy to read. The rain parts around your pointer and darkens there, and a press sends a wave out through it. With quiet sound: soft rain, a low hum, and glassy drops.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
