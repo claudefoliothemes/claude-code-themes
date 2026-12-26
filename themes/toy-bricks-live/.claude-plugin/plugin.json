@@ -1,0 +1,15 @@
+{
+  "name": "toy-bricks-live",
+  "version": "0.1.0",
+  "description": "A seaside at dusk built from thousands of small plastic studs, the way a brick mosaic is made, and drawn live on your graphics card. A low sun sits over the water beside the chat with a sailboat in front of it, and across from it a striped lighthouse stands on a rocky point with its lamp lit. The lighthouse, the boat, and the sun are built a plate or two higher than the sky, so they throw real shadows on the plates below. The room light slides slowly across, so the glint on every stud moves, the lighthouse beam sweeps round, the stars twinkle, and the bands of the sea change shade so the water rolls. Move the pointer to hold a lamp close to the plastic, and press to send a ring across the plate that pops each stud up as it passes. With quiet sound: soft waves and the click of plastic.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

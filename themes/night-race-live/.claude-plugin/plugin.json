@@ -1,0 +1,15 @@
+{
+  "name": "night-race-live",
+  "version": "0.1.0",
+  "description": "A race circuit at night, seen from the air with the shutter left open, drawn live on your graphics card. The cars are gone and only their lights remain: ribbons of white headlights and red tail lights that run all the way round the track, brighter where a car is passing, cutting in at the bends and stretching down the straights. The track loops round the chat with striped kerbs and gravel at its corners, a starting grid, a pit lane with lit garages, a grandstand of tiny lights, and floodlights over the grass. Move the pointer to sweep a spotlight over the circuit, and press to start the race: the lights go out and a pack of cars streams away from the grid. With quiet sound: a low engine hum and cars passing far off.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

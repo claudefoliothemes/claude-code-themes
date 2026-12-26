@@ -1303,6 +1303,38 @@
       }
     },
     {
+      "name": "voxel-island-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/voxel-island-live-0.1.0.zip",
+        "sha256": "2ef799e414f02082f7f15a42c3559e46a6815eb1a205ac987f0b112cc9ef6760"
+      }
+    },
+    {
+      "name": "toy-bricks-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/toy-bricks-live-0.1.0.zip",
+        "sha256": "9d1b2c42bc63e9a96b6467c5a6605a6cac7454dc8512d4b979731606e6cd8116"
+      }
+    },
+    {
+      "name": "night-race-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/night-race-live-0.1.0.zip",
+        "sha256": "fc50af10a3c12adad22087911204f66ada25ab2c8dd8dce2a3a528d6c42f80ae"
+      }
+    },
+    {
+      "name": "water-lilies-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/water-lilies-live-0.1.0.zip",
+        "sha256": "8e4b10c314b58655624327053f6771050b7cae5f2e0204061fe6fed239d77e57"
+      }
+    },
+    {
       "name": "lunar-new-year-live",
       "source": {
         "source": "archive",

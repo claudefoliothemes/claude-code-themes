@@ -1,0 +1,15 @@
+{
+  "name": "voxel-island-live",
+  "version": "0.1.0",
+  "description": "Small islands built from cubes float in a dusk sky, drawn live on your graphics card. At one side of the chat an island carries a cabin with lit windows, a lantern, a sandy path, and two round trees. At the other a taller island has a snowy rock, a pine, and a stream that pours off the edge as a waterfall into mist. Two little islands and two block clouds hang far off, and a grassy shelf with a pond and flowers runs along the foot. Every cube shows three faces, and each island bobs at its own pace while the water runs, the lights flicker, and fireflies rise. Move the pointer to hold a warm lamp near the cubes, and press to send out a ring that makes the blocks hop up in turn. With quiet sound: a soft night breeze, running water, and small chimes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

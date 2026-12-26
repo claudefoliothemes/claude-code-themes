@@ -1,0 +1,15 @@
+{
+  "name": "water-lilies-live",
+  "version": "0.1.0",
+  "description": "A light theme: a lily pond in daylight, painted in short dabs of thick paint in the manner of Monet's water lilies and drawn live on your graphics card. A green footbridge arches over the water, willow fronds hang in beside the chat over reeds and violet irises, and pink and white blossoms sit on round pads along both sides and the foot. The light on the water drifts, the reflections waver, and the pads bob a little. Behind the chat the painting fades to pale, so dark text stays easy to read. Move the pointer to stir the water and rake light over the paint, and press to send a ring across the pond. With quiet sound: lapping water, a few birds, and soft notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

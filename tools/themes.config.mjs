@@ -56,6 +56,123 @@ export const THEMES = [
     },
   },
   {
+    // Floating islands built from cubes at dusk (tools/shaders/voxel-island-live.ts).
+    name: 'voxel-island-live',
+    label: 'Voxel Island Live',
+    description: 'Small islands built from cubes float in a dusk sky, drawn live on your graphics card. At one side of the chat an island carries a cabin with lit windows, a lantern, a sandy path, and two round trees. At the other a taller island has a snowy rock, a pine, and a stream that pours off the edge as a waterfall into mist. Two little islands and two block clouds hang far off, and a grassy shelf with a pond and flowers runs along the foot. Every cube shows three faces, and each island bobs at its own pace while the water runs, the lights flicker, and fireflies rise. Move the pointer to hold a warm lamp near the cubes, and press to send out a ring that makes the blocks hop up in turn. With quiet sound: a soft night breeze, running water, and small chimes.',
+    alt: 'Isometric voxel art at dusk: a floating island of green cubes with a red-roofed cabin, lit windows, and trees at the left, a taller island with a snowy rock, a pine, and a blue waterfall at the right, and a grassy block shelf with a pond along the bottom',
+    shader: true,
+    tint: '#07061a',
+    opacity: 0.28,
+    roles: { accent: '#6fd672', danger: '#ff6b7d', success: '#5fd0c0', warning: '#f6c659', pro: '#b79cff' },
+    anchors: { 'surface-0': '#0a0920', 'surface-1': '#100e2a', 'surface-2': '#171434', 'surface-3': '#1f1b40', 'text-primary': '#f3f2fb', 'text-secondary': '#d0cde6', 'text-muted': '#9c98bd' },
+    sound: {
+      ambience: {
+        reverb: 0.5,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.12, filter: { type: 'bandpass', hz: 300, to: 700 }, tremolo: { hz: 0.06, depth: 0.6 } },
+          { wave: 'pink', drone: true, gain: 0.06, filter: { type: 'bandpass', hz: 1500, to: 2300 }, tremolo: { hz: 0.21, depth: 0.35 } },
+          { wave: 'triangle', notes: ['C5', 'D5', 'E5', 'G5', 'A5', 'C6'], scatter: 0.04, attack: 0.002, release: 1.4, gain: 0.045 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.3, layers: [{ wave: 'triangle', notes: ['C5'], glide: 5, attack: 0.001, release: 0.14, gain: 0.2 }, { wave: 'pink', filter: { type: 'bandpass', hz: 900, to: 400 }, attack: 0.001, release: 0.05, gain: 0.14 }] },
+        send: { reverb: 0.3, layers: [{ wave: 'triangle', notes: ['E5', 'G5'], step: 0.06, attack: 0.001, release: 0.2, gain: 0.13 }] },
+        done: { reverb: 0.45, layers: [{ wave: 'triangle', notes: ['C5', 'E5', 'G5', 'C6'], step: 0.09, attack: 0.002, release: 0.7, gain: 0.14 }] },
+        ask: { reverb: 0.4, layers: [{ wave: 'triangle', notes: ['G5', 'C6'], step: 0.16, attack: 0.002, release: 0.5, gain: 0.13 }] },
+        error: { reverb: 0.25, layers: [{ wave: 'triangle', notes: ['C3'], glide: -4, attack: 0.004, release: 0.5, gain: 0.28 }] },
+      },
+    },
+  },
+  {
+    // A seaside at dusk built from plastic studs (tools/shaders/toy-bricks-live.ts).
+    name: 'toy-bricks-live',
+    label: 'Toy Bricks Live',
+    description: 'A seaside at dusk built from thousands of small plastic studs, the way a brick mosaic is made, and drawn live on your graphics card. A low sun sits over the water beside the chat with a sailboat in front of it, and across from it a striped lighthouse stands on a rocky point with its lamp lit. The lighthouse, the boat, and the sun are built a plate or two higher than the sky, so they throw real shadows on the plates below. The room light slides slowly across, so the glint on every stud moves, the lighthouse beam sweeps round, the stars twinkle, and the bands of the sea change shade so the water rolls. Move the pointer to hold a lamp close to the plastic, and press to send a ring across the plate that pops each stud up as it passes. With quiet sound: soft waves and the click of plastic.',
+    alt: 'A seaside at dusk made of small round plastic studs: an orange and yellow sun over the sea with a sailboat at the left, a red and white lighthouse on gray rocks at the right, stepped blue waves along the bottom, and stars in a dark blue sky',
+    shader: true,
+    tint: '#04070f',
+    opacity: 0.28,
+    roles: { accent: '#ffc21f', danger: '#ff5a4d', success: '#4fd17a', warning: '#ffb23e', pro: '#5aa9ff' },
+    anchors: { 'surface-0': '#070b16', 'surface-1': '#0b101e', 'surface-2': '#111728', 'surface-3': '#182034', 'text-primary': '#f4f6fb', 'text-secondary': '#cdd3e2', 'text-muted': '#949cb3' },
+    sound: {
+      ambience: {
+        reverb: 0.35,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.16, filter: { type: 'lowpass', hz: 300, to: 720 }, tremolo: { hz: 0.11, depth: 0.7 } },
+          { wave: 'pink', scatter: 0.12, attack: 0.001, release: 0.03, gain: 0.05, filter: { type: 'bandpass', hz: 3200, to: 1700 } },
+          { wave: 'triangle', notes: ['C5', 'E5', 'G5', 'A5', 'C6'], scatter: 0.03, attack: 0.002, release: 0.7, gain: 0.045 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.15, layers: [{ wave: 'pink', filter: { type: 'bandpass', hz: 3400, to: 1500 }, attack: 0.001, release: 0.035, gain: 0.34 }, { wave: 'triangle', notes: ['C6'], attack: 0.001, release: 0.12, gain: 0.08 }] },
+        send: { reverb: 0.2, layers: [{ wave: 'pink', filter: { type: 'bandpass', hz: 3000, to: 1600 }, attack: 0.001, release: 0.03, gain: 0.22 }, { wave: 'triangle', notes: ['E5', 'G5'], step: 0.07, attack: 0.001, release: 0.2, gain: 0.12 }] },
+        done: { reverb: 0.35, layers: [{ wave: 'triangle', notes: ['C5', 'E5', 'G5', 'C6'], step: 0.1, attack: 0.001, release: 0.6, gain: 0.14 }] },
+        ask: { reverb: 0.3, layers: [{ wave: 'triangle', notes: ['G5', 'C6'], step: 0.17, attack: 0.001, release: 0.5, gain: 0.13 }] },
+        error: { reverb: 0.2, layers: [{ wave: 'triangle', notes: ['C3'], glide: -5, attack: 0.004, release: 0.5, gain: 0.26 }] },
+      },
+    },
+  },
+  {
+    // A race circuit at night in long exposure (tools/shaders/night-race-live.ts).
+    name: 'night-race-live',
+    label: 'Night Race Live',
+    description: 'A race circuit at night, seen from the air with the shutter left open, drawn live on your graphics card. The cars are gone and only their lights remain: ribbons of white headlights and red tail lights that run all the way round the track, brighter where a car is passing, cutting in at the bends and stretching down the straights. The track loops round the chat with striped kerbs and gravel at its corners, a starting grid, a pit lane with lit garages, a grandstand of tiny lights, and floodlights over the grass. Move the pointer to sweep a spotlight over the circuit, and press to start the race: the lights go out and a pack of cars streams away from the grid. With quiet sound: a low engine hum and cars passing far off.',
+    alt: 'An aerial night view of a winding race track outlined by glowing red and white light trails, with red and white kerbs, gravel traps, a starting grid, a grandstand of small lights, and floodlights on dark green grass',
+    shader: true,
+    tint: '#020604',
+    opacity: 0.28,
+    roles: { accent: '#ff5a40', danger: '#ff6b6b', success: '#58d68d', warning: '#ffc24a', pro: '#8fa8ff' },
+    anchors: { 'surface-0': '#060a08', 'surface-1': '#0b100d', 'surface-2': '#111713', 'surface-3': '#19201b', 'text-primary': '#f4f6f3', 'text-secondary': '#cfd6d0', 'text-muted': '#97a39a' },
+    sound: {
+      ambience: {
+        reverb: 0.35,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.12, filter: { type: 'bandpass', hz: 90, to: 170 }, tremolo: { hz: 0.35, depth: 0.35 } },
+          { wave: 'pink', scatter: 0.14, attack: 0.3, release: 1.1, gain: 0.07, filter: { type: 'bandpass', hz: 700, to: 230 } },
+          { wave: 'pink', drone: true, gain: 0.03, filter: { type: 'bandpass', hz: 1500, to: 2400 }, tremolo: { hz: 0.08, depth: 0.6 } },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.3, layers: [{ wave: 'triangle', notes: ['A2'], glide: 9, attack: 0.02, release: 0.5, gain: 0.2 }, { wave: 'pink', filter: { type: 'bandpass', hz: 300, to: 1400 }, attack: 0.03, release: 0.5, gain: 0.16 }] },
+        send: { reverb: 0.3, layers: [{ wave: 'triangle', notes: ['E4', 'A4'], step: 0.07, attack: 0.003, release: 0.22, gain: 0.12 }] },
+        done: { reverb: 0.45, layers: [{ wave: 'triangle', notes: ['A3', 'E4', 'A4', 'C#5'], step: 0.1, attack: 0.004, release: 0.9, gain: 0.14 }] },
+        ask: { reverb: 0.4, layers: [{ wave: 'triangle', notes: ['E4', 'B4'], step: 0.17, attack: 0.004, release: 0.6, gain: 0.13 }] },
+        error: { reverb: 0.3, layers: [{ wave: 'triangle', notes: ['A2'], glide: -6, attack: 0.005, release: 0.7, gain: 0.26 }] },
+      },
+    },
+  },
+  {
+    // A lily pond in daylight, in dabs of thick paint (tools/shaders/water-lilies-live.ts).
+    name: 'water-lilies-live',
+    label: 'Water Lilies Live',
+    mode: 'light',
+    description: 'A light theme: a lily pond in daylight, painted in short dabs of thick paint in the manner of Monet\'s water lilies and drawn live on your graphics card. A green footbridge arches over the water, willow fronds hang in beside the chat over reeds and violet irises, and pink and white blossoms sit on round pads along both sides and the foot. The light on the water drifts, the reflections waver, and the pads bob a little. Behind the chat the painting fades to pale, so dark text stays easy to read. Move the pointer to stir the water and rake light over the paint, and press to send a ring across the pond. With quiet sound: lapping water, a few birds, and soft notes.',
+    alt: 'An Impressionist painting of a lily pond in daylight: a green arched footbridge, hanging willow, reeds with violet irises, and pink and white water lilies on round pads, in short dabs of green, blue, and lilac paint',
+    shader: true,
+    tint: '#f1f6f2',
+    opacity: 0.34,
+    roles: { accent: '#23775a', danger: '#c0392b', success: '#2f7d4f', warning: '#a06a10', pro: '#6b56b8' },
+    anchors: { 'surface-0': '#e8f0ea', 'surface-1': '#f1f6f2', 'surface-2': '#fafcfa', 'text-primary': '#172420', 'text-secondary': '#33453d', 'text-muted': '#54665e' },
+    sound: {
+      ambience: {
+        reverb: 0.55,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.13, filter: { type: 'bandpass', hz: 420, to: 900 }, tremolo: { hz: 0.11, depth: 0.6 } },
+          { wave: 'sine', notes: ['E6', 'G6', 'A6', 'B6'], glide: 3, scatter: 0.06, attack: 0.004, release: 0.12, gain: 0.035 },
+          { wave: 'sine', notes: ['D4', 'F#4', 'A4', 'B4', 'D5', 'F#5'], scatter: 0.02, attack: 0.05, release: 3, gain: 0.06 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['A5'], glide: -7, attack: 0.002, release: 0.3, gain: 0.18 }, { wave: 'pink', filter: { type: 'bandpass', hz: 1400, to: 600 }, attack: 0.002, release: 0.12, gain: 0.08 }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['D5', 'F#5', 'A5'], step: 0.08, attack: 0.004, release: 0.6, gain: 0.14 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['D5', 'F#5', 'A5', 'D6'], step: 0.13, attack: 0.008, release: 1.8, gain: 0.13 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['F#5', 'A5'], step: 0.2, attack: 0.004, release: 0.9, gain: 0.15 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'triangle', notes: ['D3'], glide: -4, attack: 0.006, release: 0.7, gain: 0.24 }] },
+      },
+    },
+  },
+  {
     // Lunar New Year in layered red and gold paper (tools/shaders/lunar-new-year-live.ts).
     name: 'lunar-new-year-live',
     label: 'Lunar New Year Live',
