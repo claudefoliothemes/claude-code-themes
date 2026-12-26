@@ -1303,6 +1303,22 @@
       }
     },
     {
+      "name": "black-hole-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/black-hole-live-0.1.0.zip",
+        "sha256": "edf9a40c77ba9767458e8a6101164abde4fde017f3e28abe26383092de2a6fe6"
+      }
+    },
+    {
+      "name": "good-vibes-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/good-vibes-live-0.1.0.zip",
+        "sha256": "251e48bf9f2f8a5892d7758b018d9f4f79cb548ed417890d7d76364d47be9846"
+      }
+    },
+    {
       "name": "voxel-island-live",
       "source": {
         "source": "archive",

@@ -56,6 +56,66 @@ export const THEMES = [
     },
   },
   {
+    // A black hole with code falling into it (tools/shaders/black-hole-live.ts).
+    name: 'black-hole-live',
+    label: 'Black Hole Live',
+    description: 'A black hole beside the chat with code falling into it, drawn live on your graphics card. Its disk of hot gas glows gold and white, and the hole bends the light of the far side up and over the top, as a real one would. Out past the gas the disk is made of code: lines of it wind inward along the spiral in cool editor colors, shrink and heat to orange as they near the hole, then stretch into streaks and are gone. Stars behind it smear into arcs round its edge. Move the pointer and a small black hole of your own bends the code and the stars around it, and press to feed the big one: its ring flares and a wave of light runs out through the disk. With quiet sound: a deep low hum and a faint high shimmer.',
+    alt: 'A black hole with a glowing gold disk on the right of a dark starry sky, and spiral lines of small colored code winding into it from the left',
+    shader: true,
+    tint: '#020308',
+    opacity: 0.28,
+    roles: { accent: '#ffb45c', danger: '#ff6b6b', success: '#66e39a', warning: '#ffd166', pro: '#bd8cff' },
+    anchors: { 'surface-0': '#05060c', 'surface-1': '#0a0c14', 'surface-2': '#10131d', 'surface-3': '#181c28', 'text-primary': '#f3f5fa', 'text-secondary': '#cdd3e0', 'text-muted': '#96a0b4' },
+    sound: {
+      ambience: {
+        reverb: 0.5,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.13, filter: { type: 'bandpass', hz: 60, to: 115 }, tremolo: { hz: 0.12, depth: 0.5 } },
+          { wave: 'pink', drone: true, gain: 0.022, filter: { type: 'bandpass', hz: 2400, to: 4200 }, tremolo: { hz: 0.05, depth: 0.7 } },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'triangle', notes: ['D2'], glide: -8, attack: 0.01, release: 0.9, gain: 0.24 }, { wave: 'pink', filter: { type: 'bandpass', hz: 1600, to: 200 }, attack: 0.02, release: 0.8, gain: 0.14 }] },
+        send: { reverb: 0.4, layers: [{ wave: 'triangle', notes: ['D4', 'A4'], step: 0.07, attack: 0.003, release: 0.25, gain: 0.12 }] },
+        done: { reverb: 0.5, layers: [{ wave: 'triangle', notes: ['D3', 'A3', 'D4', 'F#4'], step: 0.11, attack: 0.004, release: 1, gain: 0.14 }] },
+        ask: { reverb: 0.45, layers: [{ wave: 'triangle', notes: ['A3', 'E4'], step: 0.17, attack: 0.004, release: 0.6, gain: 0.13 }] },
+        error: { reverb: 0.35, layers: [{ wave: 'triangle', notes: ['D2'], glide: -5, attack: 0.005, release: 0.7, gain: 0.26 }] },
+      },
+    },
+  },
+  {
+    // Good Vibes in a seventies look, with a line of encouragement for every hour (tools/shaders/good-vibes-live.ts).
+    name: 'good-vibes-live',
+    label: 'Good Vibes Live',
+    clock: true,
+    wallClock: 'day',
+    description: 'Good Vibes, drawn live on your graphics card in a seventies look. A ribbon of five stripes in pink, orange, mustard, cream, and teal comes down beside the chat, rounds a corner, and runs along the foot of the window, swaying as it goes, with a sun of rings in the corner, daisies that turn, and sparkles. To the right of the chat a short line of encouragement stands in thick rounded letters with a stacked shadow, under a greeting for the time of day. There are twenty-four lines, a new one every hour by your computer\'s clock, and the wall is warm by day and dark by night, when the sun pales to a moon. Move the pointer to send ripples down the ribbon and perk up the daisies near it, and press to send rings of color out, spin every daisy, and make the letters jump. With quiet sound: a soft warm hum and a few slow, mellow notes.',
+    alt: 'A dark plum wall with a wavy ribbon of pink, orange, mustard, cream, and teal stripes curving round the chat, a sun of colored rings in the top corner, white daisies, and the words NEW DAY, NEW CHANCE TO MAKE IT WORK in thick cream letters with a stacked shadow under GOOD MORNING',
+    shader: true,
+    tint: '#150b12',
+    opacity: 0.4,
+    roles: { accent: '#f0a23c', danger: '#ff6b7a', success: '#46c2b0', warning: '#ffc24a', pro: '#e77aa0' },
+    anchors: { 'surface-0': '#150b12', 'surface-1': '#1b1017', 'surface-2': '#22151d', 'surface-3': '#2a1b24', 'text-primary': '#fbf1e4', 'text-secondary': '#e2d0c8', 'text-muted': '#a8959a' },
+    preview: { scene: { dayLength: 12, startHour: 7.5 }, seconds: 12, stillAt: 5.5 },
+    sound: {
+      ambience: {
+        reverb: 0.6,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.1, filter: { type: 'bandpass', hz: 160, to: 300 }, tremolo: { hz: 0.07, depth: 0.4 } },
+          { wave: 'triangle', notes: ['E3', 'A3', 'C#4', 'E4', 'F#4', 'A4'], scatter: 0.03, attack: 0.08, release: 2.6, gain: 0.06 },
+          { wave: 'sine', notes: ['A4', 'C#5', 'E5', 'F#5'], scatter: 0.02, attack: 0.02, release: 2, gain: 0.04 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'triangle', notes: ['A4', 'C#5', 'E5'], step: 0.06, attack: 0.004, release: 0.6, gain: 0.13 }] },
+        send: { reverb: 0.4, layers: [{ wave: 'triangle', notes: ['E4', 'A4'], step: 0.08, attack: 0.004, release: 0.4, gain: 0.13 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'triangle', notes: ['A3', 'C#4', 'E4', 'A4', 'C#5'], step: 0.1, attack: 0.005, release: 1.4, gain: 0.13 }] },
+        ask: { reverb: 0.5, layers: [{ wave: 'triangle', notes: ['F#4', 'C#5'], step: 0.18, attack: 0.005, release: 0.7, gain: 0.13 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['A2'], glide: -5, attack: 0.01, release: 0.6, gain: 0.26 }] },
+      },
+    },
+  },
+  {
     // Floating islands built from cubes at dusk (tools/shaders/voxel-island-live.ts).
     name: 'voxel-island-live',
     label: 'Voxel Island Live',

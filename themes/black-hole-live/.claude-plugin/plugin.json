@@ -1,0 +1,15 @@
+{
+  "name": "black-hole-live",
+  "version": "0.1.0",
+  "description": "A black hole beside the chat with code falling into it, drawn live on your graphics card. Its disk of hot gas glows gold and white, and the hole bends the light of the far side up and over the top, as a real one would. Out past the gas the disk is made of code: lines of it wind inward along the spiral in cool editor colors, shrink and heat to orange as they near the hole, then stretch into streaks and are gone. Stars behind it smear into arcs round its edge. Move the pointer and a small black hole of your own bends the code and the stars around it, and press to feed the big one: its ring flares and a wave of light runs out through the disk. With quiet sound: a deep low hum and a faint high shimmer.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

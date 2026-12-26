@@ -1,0 +1,15 @@
+{
+  "name": "good-vibes-live",
+  "version": "0.1.0",
+  "description": "Good Vibes, drawn live on your graphics card in a seventies look. A ribbon of five stripes in pink, orange, mustard, cream, and teal comes down beside the chat, rounds a corner, and runs along the foot of the window, swaying as it goes, with a sun of rings in the corner, daisies that turn, and sparkles. To the right of the chat a short line of encouragement stands in thick rounded letters with a stacked shadow, under a greeting for the time of day. There are twenty-four lines, a new one every hour by your computer's clock, and the wall is warm by day and dark by night, when the sun pales to a moon. Move the pointer to send ripples down the ribbon and perk up the daisies near it, and press to send rings of color out, spin every daisy, and make the letters jump. With quiet sound: a soft warm hum and a few slow, mellow notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
