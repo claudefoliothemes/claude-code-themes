@@ -1303,6 +1303,14 @@
       }
     },
     {
+      "name": "route-66-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/route-66-live-0.1.0.zip",
+        "sha256": "f20bdba293940287413ea8144af59e344a89fe356a06de95cae9bb73a6cad9d6"
+      }
+    },
+    {
       "name": "open-road-live",
       "source": {
         "source": "archive",

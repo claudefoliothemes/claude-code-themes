@@ -56,6 +56,39 @@ export const THEMES = [
     },
   },
   {
+    // The whole drive down Route 66 in a day, by the computer's clock (tools/shaders/route-66-live.ts; the sign's
+    // words are written into the shader by tools/shaders/glyphs/route-66-words.mjs from the still).
+    name: 'route-66-live',
+    label: 'US Route 66 Live',
+    clock: true,
+    wallClock: 'day',
+    description: 'The whole drive west in one day, drawn live on your graphics card. The view is down a two-lane road that keeps rolling, and the country around it follows your computer\'s clock: Chicago\'s skyline at dawn, the green hills of the Midwest with the arch at St. Louis far off, the plains with a grain elevator, a water tower, a windmill, and huge clouds, the mesas of New Mexico, the red buttes and pines of Arizona, and the Mojave with its Joshua trees as the sun sets at the end of the road. From eight in the evening until dawn it is Santa Monica: the road has reached the beach and stopped, and ahead are the pier, a lit Ferris wheel, a roller coaster, the ocean, and the moon. A green road sign beside the chat names the place under a US 66 shield, and each stretch fades into the next. Move the pointer to put a warm light on whatever is under it and steer the headlights, and press for a burst of speed, or at the pier to set the wheel\'s lights chasing. With quiet sound: a low road hum and a little wind.',
+    alt: 'A two-lane desert road with yellow center dashes running toward a sunset between dark ranges, Joshua trees beside it, and a green road sign reading BARSTOW, CALIFORNIA under a black and white US 66 shield',
+    shader: true,
+    tint: '#070a12',
+    opacity: 0.4,
+    roles: { accent: '#f0b23a', danger: '#ff6b6b', success: '#3fbf87', warning: '#ffc24a', pro: '#9aa8ff' },
+    anchors: { 'surface-0': '#070a12', 'surface-1': '#0c111c', 'surface-2': '#121826', 'surface-3': '#1a2132', 'text-primary': '#f2f4f8', 'text-secondary': '#cdd3df', 'text-muted': '#949db0' },
+    preview: { scene: { dayLength: 36, startHour: 17 }, seconds: 12, stillAt: 3.6 },
+    sound: {
+      ambience: {
+        reverb: 0.4,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.12, filter: { type: 'bandpass', hz: 70, to: 130 }, tremolo: { hz: 0.3, depth: 0.25 } },
+          { wave: 'pink', drone: true, gain: 0.04, filter: { type: 'bandpass', hz: 500, to: 1300 }, tremolo: { hz: 0.07, depth: 0.6 } },
+          { wave: 'pink', scatter: 0.05, attack: 0.01, release: 0.25, gain: 0.03, filter: { type: 'bandpass', hz: 180, to: 90 } },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.3, layers: [{ wave: 'triangle', notes: ['A2'], glide: 7, attack: 0.02, release: 0.6, gain: 0.2 }, { wave: 'pink', filter: { type: 'bandpass', hz: 300, to: 1500 }, attack: 0.03, release: 0.6, gain: 0.14 }] },
+        send: { reverb: 0.3, layers: [{ wave: 'triangle', notes: ['A4', 'E5'], step: 0.07, attack: 0.003, release: 0.25, gain: 0.12 }] },
+        done: { reverb: 0.5, layers: [{ wave: 'triangle', notes: ['A3', 'E4', 'A4', 'C#5'], step: 0.1, attack: 0.004, release: 1, gain: 0.14 }] },
+        ask: { reverb: 0.4, layers: [{ wave: 'triangle', notes: ['E4', 'B4'], step: 0.17, attack: 0.004, release: 0.6, gain: 0.13 }] },
+        error: { reverb: 0.3, layers: [{ wave: 'triangle', notes: ['A2'], glide: -5, attack: 0.005, release: 0.7, gain: 0.26 }] },
+      },
+    },
+  },
+  {
     // A desert highway that keeps rolling, with a line of encouragement on a road sign for every hour (tools/shaders/open-road-live.ts;
     // the sign's words are written into the shader by tools/shaders/glyphs/open-road-words.mjs from the still).
     name: 'open-road-live',

@@ -158,8 +158,12 @@ const HOUR_TURN = ((10 + 8 / 60) / 12) * 2 * Math.PI
 const MINUTE_TURN = (8 / 60) * 2 * Math.PI
 const PREVIEW_VALUES: Record<string, number> = { hourX: Math.sin(HOUR_TURN), hourY: Math.cos(HOUR_TURN), minuteX: Math.sin(MINUTE_TURN), minuteY: Math.cos(MINUTE_TURN) }
 // A sky that follows the day (dayX, dayY: the time on a 24-hour dial) runs a whole day in twelve
-// seconds here, starting at half past seven in the morning, so a preview shows every hour.
-const dayTurn = () => (((7.5 + (time - 20.05) * 2) / 24) % 1) * 2 * Math.PI
+// seconds here, starting at half past seven in the morning, so a preview shows every hour. A
+// theme whose day needs longer to read gives its own in its `preview.scene` (dayLength, the
+// seconds a day takes, and startHour), which render-previews hands over in the environment.
+const DAY_SECONDS = Number(process.env.PREVIEW_DAY_SECONDS) || 12
+const START_HOUR = process.env.PREVIEW_START_HOUR ? Number(process.env.PREVIEW_START_HOUR) : 7.5
+const dayTurn = () => (((START_HOUR + ((time - 20.05) * 24) / DAY_SECONDS) / 24) % 1) * 2 * Math.PI
 export const values = (ranges: Record<string, readonly [number, number]>): Record<string, number> => {
   const set: Record<string, number> = {}
   for (const name of Object.keys(ranges)) {

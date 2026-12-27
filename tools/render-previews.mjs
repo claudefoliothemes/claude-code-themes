@@ -142,7 +142,7 @@ try {
     // frames (tools/shader-preview), and each shot lays the matching frame over the Svg.
     const live = t.shader ? join(work, `${t.name}-live`) : null
     if (live) {
-      const r = spawnSync(process.execPath, [join(TOOLS, 'shader-preview', 'frames.ts'), t.name, live, String(FPS * seconds + 1), String(FPS)], { encoding: 'utf8' })
+      const r = spawnSync(process.execPath, [join(TOOLS, 'shader-preview', 'frames.ts'), t.name, live, String(FPS * seconds + 1), String(FPS)], { encoding: 'utf8', env: { ...process.env, PREVIEW_DAY_SECONDS: String(t.preview?.scene?.dayLength ?? 12), PREVIEW_START_HOUR: String(t.preview?.scene?.startHour ?? 7.5) } })
       if (r.status !== 0) throw new Error(`shader frames: ${r.stderr}`)
     }
     const shoot = async (seconds, file) => {
