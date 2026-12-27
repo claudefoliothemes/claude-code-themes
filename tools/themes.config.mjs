@@ -56,6 +56,68 @@ export const THEMES = [
     },
   },
   {
+    // A desert highway that keeps rolling, with a line of encouragement on a road sign for every hour (tools/shaders/open-road-live.ts;
+    // the sign's words are written into the shader by tools/shaders/glyphs/open-road-words.mjs from the still).
+    name: 'open-road-live',
+    label: 'Open Road Live',
+    clock: true,
+    wallClock: 'day',
+    description: 'An open road for the long haul, drawn live on your graphics card. A two-lane highway runs away across a desert plain to far mountains, seen from the road, and it keeps rolling toward you: the yellow dashes and the marker posts on the shoulders come past, so it always feels like moving forward. The sky follows your computer\'s clock, with dawn colors in the morning, a clear day, a long sunset, and a starry night with a crescent moon and the road lit as if by headlights. Beside the road, to the right of the chat, a green highway sign on two posts carries a short line of encouragement in white capitals under a greeting for the time of day. There are twenty-four lines, a new one every hour. Move the pointer to put a warm light on whatever is under it and steer the headlights, and press for a burst of speed: the dashes rush, the stars streak, and the letters on the sign jump. With quiet sound: a low road hum and a little wind.',
+    alt: 'A two-lane desert highway with yellow center dashes running to far mountains under a sunset sky, and beside it a green highway sign on two posts with a short line of encouragement in white capitals under a small plate reading GOOD EVENING',
+    shader: true,
+    tint: '#070a12',
+    opacity: 0.4,
+    roles: { accent: '#f0b23a', danger: '#ff6b6b', success: '#3fbf87', warning: '#ffc24a', pro: '#9aa8ff' },
+    anchors: { 'surface-0': '#070a12', 'surface-1': '#0c111c', 'surface-2': '#121826', 'surface-3': '#1a2132', 'text-primary': '#f2f4f8', 'text-secondary': '#cdd3df', 'text-muted': '#949db0' },
+    preview: { scene: { dayLength: 12, startHour: 7.5 }, seconds: 12, stillAt: 5.5 },
+    sound: {
+      ambience: {
+        reverb: 0.4,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.12, filter: { type: 'bandpass', hz: 70, to: 130 }, tremolo: { hz: 0.3, depth: 0.25 } },
+          { wave: 'pink', drone: true, gain: 0.04, filter: { type: 'bandpass', hz: 500, to: 1300 }, tremolo: { hz: 0.07, depth: 0.6 } },
+          { wave: 'pink', scatter: 0.05, attack: 0.01, release: 0.25, gain: 0.03, filter: { type: 'bandpass', hz: 180, to: 90 } },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.3, layers: [{ wave: 'triangle', notes: ['E2'], glide: 7, attack: 0.02, release: 0.6, gain: 0.2 }, { wave: 'pink', filter: { type: 'bandpass', hz: 300, to: 1500 }, attack: 0.03, release: 0.6, gain: 0.14 }] },
+        send: { reverb: 0.3, layers: [{ wave: 'triangle', notes: ['E4', 'B4'], step: 0.07, attack: 0.003, release: 0.25, gain: 0.12 }] },
+        done: { reverb: 0.5, layers: [{ wave: 'triangle', notes: ['E3', 'B3', 'E4', 'G#4'], step: 0.1, attack: 0.004, release: 1, gain: 0.14 }] },
+        ask: { reverb: 0.4, layers: [{ wave: 'triangle', notes: ['B3', 'F#4'], step: 0.17, attack: 0.004, release: 0.6, gain: 0.13 }] },
+        error: { reverb: 0.3, layers: [{ wave: 'triangle', notes: ['E2'], glide: -5, attack: 0.005, release: 0.7, gain: 0.26 }] },
+      },
+    },
+  },
+  {
+    // An all-night convenience store on a rainy street, anime background style (tools/shaders/konbini-night-live.ts).
+    name: 'konbini-night-live',
+    label: 'Konbini Night Live',
+    description: 'A small all-night convenience store on a quiet street in the rain, drawn live on your graphics card in the flat, clean look of anime background art. Warm white light pours out through its glass front onto the wet pavement: shelves of goods, a drinks fridge, and a counter inside, a lit sign over the canopy, a bicycle and an umbrella stand outside, and a cat sitting out the rain under the awning. Across the way three vending machines glow under a street lamp with moths round it, a window is lit upstairs, and wires run from a utility pole over the roofs. Rain falls in three layers, the road shows every light upside down, and rings open in the puddles. Move the pointer and it works like an umbrella: the rain parts around it and the puddles near it brighten. Press to ring the door chime: the doors slide open, the light spills wider, and the cat looks up. With quiet sound: soft rain, a low electric hum, and a two-note door chime.',
+    alt: 'An anime-style night street in the rain: a lit convenience store with shelves behind its glass front, a bicycle, and a black cat by the door on the right, three glowing vending machines under a street lamp on the left, and their lights mirrored in the wet road',
+    shader: true,
+    tint: '#05070f',
+    opacity: 0.3,
+    roles: { accent: '#9d8cff', danger: '#ff6b7a', success: '#5fd6a0', warning: '#ffc24a', pro: '#ff7ab0' },
+    anchors: { 'surface-0': '#070910', 'surface-1': '#0b0e18', 'surface-2': '#111522', 'surface-3': '#181d2d', 'text-primary': '#f2f4fb', 'text-secondary': '#cbd2e4', 'text-muted': '#959fb8' },
+    sound: {
+      ambience: {
+        reverb: 0.6,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.15, filter: { type: 'bandpass', hz: 1100, to: 2200 }, tremolo: { hz: 0.07, depth: 0.3 } },
+          { wave: 'sine', drone: true, notes: ['B1'], gain: 0.045, tremolo: { hz: 0.05, depth: 0.4 } },
+          { wave: 'sine', notes: ['E6', 'G6', 'B6', 'D7'], scatter: 0.07, attack: 0.002, release: 0.5, glide: 2, gain: 0.03 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['G5', 'E5'], step: 0.24, attack: 0.004, release: 0.9, gain: 0.2 }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['E5', 'B5'], step: 0.07, glide: 1, attack: 0.002, release: 0.3, gain: 0.15 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['E5', 'G5', 'B5', 'E6'], step: 0.11, attack: 0.003, release: 1.3, gain: 0.13 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['G5', 'B5'], step: 0.16, attack: 0.002, release: 0.7, gain: 0.15 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'triangle', notes: ['E3'], glide: -5, attack: 0.005, release: 0.7, gain: 0.24 }] },
+      },
+    },
+  },
+  {
     // The morning after a snowfall, in white and pale blue (tools/shaders/snowy-morning-live.ts).
     name: 'snowy-morning-live',
     label: 'Snowy Morning Live',

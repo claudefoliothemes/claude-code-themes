@@ -1,0 +1,15 @@
+{
+  "name": "open-road-live",
+  "version": "0.1.0",
+  "description": "An open road for the long haul, drawn live on your graphics card. A two-lane highway runs away across a desert plain to far mountains, seen from the road, and it keeps rolling toward you: the yellow dashes and the marker posts on the shoulders come past, so it always feels like moving forward. The sky follows your computer's clock, with dawn colors in the morning, a clear day, a long sunset, and a starry night with a crescent moon and the road lit as if by headlights. Beside the road, to the right of the chat, a green highway sign on two posts carries a short line of encouragement in white capitals under a greeting for the time of day. There are twenty-four lines, a new one every hour. Move the pointer to put a warm light on whatever is under it and steer the headlights, and press for a burst of speed: the dashes rush, the stars streak, and the letters on the sign jump. With quiet sound: a low road hum and a little wind.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "konbini-night-live",
+  "version": "0.1.0",
+  "description": "A small all-night convenience store on a quiet street in the rain, drawn live on your graphics card in the flat, clean look of anime background art. Warm white light pours out through its glass front onto the wet pavement: shelves of goods, a drinks fridge, and a counter inside, a lit sign over the canopy, a bicycle and an umbrella stand outside, and a cat sitting out the rain under the awning. Across the way three vending machines glow under a street lamp with moths round it, a window is lit upstairs, and wires run from a utility pole over the roofs. Rain falls in three layers, the road shows every light upside down, and rings open in the puddles. Move the pointer and it works like an umbrella: the rain parts around it and the puddles near it brighten. Press to ring the door chime: the doors slide open, the light spills wider, and the cat looks up. With quiet sound: soft rain, a low electric hum, and a two-note door chime.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
