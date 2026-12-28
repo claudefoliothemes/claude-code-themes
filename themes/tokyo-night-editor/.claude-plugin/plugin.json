@@ -1,0 +1,15 @@
+{
+  "name": "tokyo-night-editor",
+  "version": "0.1.0",
+  "description": "The Tokyo Night palette for Claude Code: a deep indigo page, soft blue-white text, and clear blue accents, with its rose red, green, amber, and violet for the role colors. Comes with the same colors for the terminal: after installing, run /theme there and pick it. Nothing moves, so it costs nothing to run. An unofficial port of the open Tokyo Night palette from the editor theme of that name (MIT license).",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

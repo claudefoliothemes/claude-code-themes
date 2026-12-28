@@ -1063,6 +1063,22 @@
       }
     },
     {
+      "name": "tokyo-night-editor",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/tokyo-night-editor-0.1.0.zip",
+        "sha256": "e18ccf40f546b4dd8d63a93fb76f6514e84c6c5c96b36e12c3c20e58481a66df"
+      }
+    },
+    {
+      "name": "monokai",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/monokai-0.1.0.zip",
+        "sha256": "7b6179f14c57b128e54076152e52e19d3d9ca15a6a2feffc11475afb3e430660"
+      }
+    },
+    {
       "name": "dracula",
       "source": {
         "source": "archive",

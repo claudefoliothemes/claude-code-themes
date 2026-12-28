@@ -3814,6 +3814,31 @@ export const THEMES = [
     anchors: { 'surface-0': '#efe7da', 'surface-1': '#f7f1e7', 'surface-2': '#fcf9f3', 'text-primary': '#2a2420', 'text-secondary': '#4d443c', 'text-muted': '#665c52' },
   },
   {
+    // A still theme in the Tokyo Night palette (tokyo-night-vscode-theme, MIT). "Editor" in the
+    // name keeps it apart from Tokyo Night, the city scene.
+    name: 'tokyo-night-editor',
+    label: 'Tokyo Night Editor',
+    description: 'The Tokyo Night palette for Claude Code: a deep indigo page, soft blue-white text, and clear blue accents, with its rose red, green, amber, and violet for the role colors. Comes with the same colors for the terminal: after installing, run /theme there and pick it. Nothing moves, so it costs nothing to run. An unofficial port of the open Tokyo Night palette from the editor theme of that name (MIT license).',
+    ground: { color: '#1a1b26' },
+    tint: '#1a1b26',
+    opacity: 0.7,
+    roles: { accent: '#7aa2f7', danger: '#f7768e', success: '#9ece6a', warning: '#e0af68', pro: '#bb9af7' },
+    anchors: { 'surface-0': '#1a1b26', 'surface-1': '#1e202e', 'surface-2': '#232537', 'surface-3': '#292e42', 'text-primary': '#c0caf5', 'text-secondary': '#a9b1d6', 'text-muted': '#8b93b5' },
+    terminal: { accent: '#7aa2f7', back: '#1a1b26', raised: '#1e202e', lifted: '#292e42', text: '#a9b1d6', muted: '#787c99', faint: '#565f89', red: '#f7768e', green: '#9ece6a', yellow: '#e0af68', orange: '#ff9e64', purple: '#bb9af7', pink: '#bb9af7', cyan: '#7dcfff', blue: '#7aa2f7' },
+  },
+  {
+    // A still theme in the Monokai palette, as the theme that ships with VS Code has it (MIT).
+    name: 'monokai',
+    label: 'Monokai',
+    description: 'The Monokai palette for Claude Code: a warm charcoal page, off-white text, and cyan accents, with its hot pink, lime green, yellow, and purple for the role colors. Comes with the same colors for the terminal: after installing, run /theme there and pick it. Nothing moves, so it costs nothing to run. An unofficial port of the classic Monokai colors, taken from the open theme that ships with VS Code (MIT license).',
+    ground: { color: '#272822' },
+    tint: '#272822',
+    opacity: 0.7,
+    roles: { accent: '#66d9ef', danger: '#f92672', success: '#a6e22e', warning: '#e6db74', pro: '#ae81ff' },
+    anchors: { 'surface-0': '#272822', 'surface-1': '#2d2e27', 'surface-2': '#34352f', 'surface-3': '#3e3d32', 'text-primary': '#f8f8f2', 'text-secondary': '#d9d9ce', 'text-muted': '#a8a48e' },
+    terminal: { accent: '#66d9ef', back: '#272822', raised: '#34352f', lifted: '#3e3d32', text: '#f8f8f2', muted: '#a59f85', faint: '#75715e', red: '#f92672', green: '#a6e22e', yellow: '#e6db74', orange: '#fd971f', purple: '#ae81ff', pink: '#f92672', cyan: '#66d9ef', blue: '#66d9ef' },
+  },
+  {
     // A still theme in the Dracula palette (Dracula Theme, MIT).
     name: 'dracula',
     label: 'Dracula',
