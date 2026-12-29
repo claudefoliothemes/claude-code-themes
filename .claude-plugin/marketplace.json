@@ -1063,6 +1063,30 @@
       }
     },
     {
+      "name": "catppuccin-latte",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/catppuccin-latte-0.1.0.zip",
+        "sha256": "def5ebb63d7994fefbfc3c5500a34d565658a762c52941e415f0929e163b5b89"
+      }
+    },
+    {
+      "name": "synthwave-84",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/synthwave-84-0.1.0.zip",
+        "sha256": "eb10c615f57be27f2a3b844a239de91abe772b101666207bc14c32500efd4e4c"
+      }
+    },
+    {
+      "name": "night-owl",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/night-owl-0.1.0.zip",
+        "sha256": "94f6f5affb0f3b52c6e9b9332876dd113f03942a52174eed5b4f566800738656"
+      }
+    },
+    {
       "name": "tokyo-night-editor",
       "source": {
         "source": "archive",

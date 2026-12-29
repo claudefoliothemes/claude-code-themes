@@ -28,6 +28,8 @@ const privateThemes = async (include) => {
   if (!include || !existsSync(file)) return []
   return (await import(pathToFileURL(file).href)).THEMES.map((t) => ({ ...t, private: true }))
 }
+// A name as a string in the written code: single quotes, or double when the name has an apostrophe.
+const lit = (s) => (s.includes("'") ? JSON.stringify(s) : `'${s}'`)
 const sceneFile = (t) => join(TOOLS, t.private ? 'scenes-private' : 'scenes', `${t.name}.mjs`)
 const THEMES = [...PUBLIC_THEMES, ...(await privateThemes(outFlag === -1))]
 
@@ -56,7 +58,7 @@ const toTs = (v) =>
       : typeof v === 'string' ? `'${v}'` : String(v)
 
 const palette = (t) => `const { theme, problems } = makeColors({
-  label: '${t.label}',
+  label: ${lit(t.label)},
   only: '${modeOf(t)}',
   roles: { ${Object.entries(t.roles).map(([k, v]) => `${k}: '${v}'`).join(', ')} },
   ${modeOf(t)}: {
@@ -370,7 +372,7 @@ test('session start sets the colors and a still ground', async ($, on) => {
 
   const look = sets[0] as { colors?: { label: string }; backdrop?: { gradient?: unknown; color?: unknown } }
 
-  expect(look.colors?.label).toBe('${t.label}')
+  expect(look.colors?.label).toBe(${lit(t.label)})
   expect(look.backdrop?.gradient !== undefined || look.backdrop?.color !== undefined).toBe(true)
 })
 `

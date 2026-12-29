@@ -3814,6 +3814,44 @@ export const THEMES = [
     anchors: { 'surface-0': '#efe7da', 'surface-1': '#f7f1e7', 'surface-2': '#fcf9f3', 'text-primary': '#2a2420', 'text-secondary': '#4d443c', 'text-muted': '#665c52' },
   },
   {
+    // A still light theme in the Catppuccin Latte palette (catppuccin/palette, MIT): needs the app
+    // in light mode.
+    name: 'catppuccin-latte',
+    label: "Catppuccin Latte",
+    mode: 'light',
+    description: "The Catppuccin Latte palette for Claude Code, the light one: a soft gray-blue page, slate text, and mauve accents, with its green, red, amber, and lavender for the role colors. Needs the app in light mode. Comes with the same colors for the terminal: after installing, run /theme there and pick it. Nothing moves, so it costs nothing to run. An unofficial port, not made by the Catppuccin project.",
+    ground: { color: '#e6e9ef' },
+    tint: '#e6e9ef',
+    opacity: 0.7,
+    roles: { accent: '#8839ef', danger: '#d20f39', success: '#40a02b', warning: '#df8e1d', pro: '#7287fd' },
+    anchors: { 'surface-0': '#e6e9ef', 'surface-1': '#eff1f5', 'surface-2': '#f7f8fa', 'text-primary': '#4c4f69', 'text-secondary': '#5c5f77', 'text-muted': '#6c6f85' },
+    terminal: { accent: '#8839ef', back: '#eff1f5', raised: '#e6e9ef', lifted: '#ccd0da', text: '#4c4f69', muted: '#6c6f85', faint: '#9ca0b0', red: '#d20f39', green: '#40a02b', yellow: '#df8e1d', orange: '#fe640b', purple: '#8839ef', pink: '#ea76cb', cyan: '#179299', blue: '#1e66f5' },
+  },
+  {
+    // A still theme in the SynthWave '84 palette (robb0wen/synthwave-vscode, MIT), without the glow.
+    name: 'synthwave-84',
+    label: "SynthWave '84",
+    description: "The SynthWave '84 palette for Claude Code: a deep violet page, white text, and hot pink accents, with its mint green, red, yellow, and electric cyan for the role colors. Comes with the same colors for the terminal: after installing, run /theme there and pick it. Nothing moves, so it costs nothing to run. An unofficial port of the open SynthWave '84 palette from the editor theme of that name (MIT license).",
+    ground: { color: '#262335' },
+    tint: '#262335',
+    opacity: 0.7,
+    roles: { accent: '#ff7edb', danger: '#fe4450', success: '#72f1b8', warning: '#fede5d', pro: '#36f9f6' },
+    anchors: { 'surface-0': '#262335', 'surface-1': '#2c2640', 'surface-2': '#34294f', 'surface-3': '#463465', 'text-primary': '#ffffff', 'text-secondary': '#d9d5e6', 'text-muted': '#a8a3c4' },
+    terminal: { accent: '#ff7edb', back: '#262335', raised: '#2a2139', lifted: '#34294f', text: '#ffffff', muted: '#b6b1b1', faint: '#848bbd', red: '#fe4450', green: '#72f1b8', yellow: '#fede5d', orange: '#ff8b39', purple: '#b893ce', pink: '#ff7edb', cyan: '#36f9f6', blue: '#03edf9' },
+  },
+  {
+    // A still theme in the Night Owl palette (sdras/night-owl-vscode-theme, MIT).
+    name: 'night-owl',
+    label: "Night Owl",
+    description: "The Night Owl palette for Claude Code: a deep midnight-blue page, pale blue-white text, and soft blue accents, with its green, red, peach, and violet for the role colors. Comes with the same colors for the terminal: after installing, run /theme there and pick it. Nothing moves, so it costs nothing to run. An unofficial port of the open Night Owl palette from the editor theme of that name (MIT license).",
+    ground: { color: '#011627' },
+    tint: '#011627',
+    opacity: 0.7,
+    roles: { accent: '#82aaff', danger: '#ef5350', success: '#22da6e', warning: '#ffcb8b', pro: '#c792ea' },
+    anchors: { 'surface-0': '#011627', 'surface-1': '#071f33', 'surface-2': '#0b2942', 'surface-3': '#1d3b53', 'text-primary': '#d6deeb', 'text-secondary': '#b5c4d6', 'text-muted': '#89a4bb' },
+    terminal: { accent: '#82aaff', back: '#011627', raised: '#0b2942', lifted: '#1d3b53', text: '#d6deeb', muted: '#89a4bb', faint: '#5f7e97', red: '#ef5350', green: '#22da6e', yellow: '#ffeb95', orange: '#f78c6c', purple: '#c792ea', pink: '#ff5874', cyan: '#7fdbca', blue: '#82aaff' },
+  },
+  {
     // A still theme in the Tokyo Night palette (tokyo-night-vscode-theme, MIT). "Editor" in the
     // name keeps it apart from Tokyo Night, the city scene.
     name: 'tokyo-night-editor',
