@@ -1343,6 +1343,22 @@
       }
     },
     {
+      "name": "aqua-splash-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/aqua-splash-live-0.1.0.zip",
+        "sha256": "809f731afee5dbafcb4f23bbde7a68367b2f6f2d366a05689ef8e569a9a17544"
+      }
+    },
+    {
+      "name": "gothic-snowfall-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/gothic-snowfall-live-0.1.0.zip",
+        "sha256": "54f37994e2dd3c279751775c8b502021da53a25adbf766a52a1d69fa0eabcccf"
+      }
+    },
+    {
       "name": "route-66-live",
       "source": {
         "source": "archive",

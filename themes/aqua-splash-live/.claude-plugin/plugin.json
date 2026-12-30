@@ -1,0 +1,15 @@
+{
+  "name": "aqua-splash-live",
+  "version": "0.1.0",
+  "description": "A light theme: a sunlit swimming pool seen from straight above, drawn live on your graphics card in the clear blue-green that was picked as the color of the year for 2027. Small square tiles lie on the pool floor, and the slow swell bends them and lays a bright net of light across them that drifts and wavers. A dark lane line runs down the left side, pale stone coping edges the pool along the foot and up the right side and lays its shade on the water, a red and white swim ring drifts and turns beside the chat with its shadow on the floor under it, and three white blossoms float by. Behind the chat the picture fades to pale, so dark text stays easy to read. Move the pointer and it leaves a soft wake, and press for a splash: a ring runs out, the tiles and the light bend as it passes, and a few drops fly. Now and then a drop falls by itself. With quiet sound: lapping water and a few soft, bright notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

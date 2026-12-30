@@ -56,6 +56,77 @@ export const THEMES = [
     },
   },
   {
+    // A light theme with a live scene: needs the app in light mode. A sunlit swimming pool from
+    // straight above in the blue-green picked as the color of the year for 2027, with a net of
+    // light on its tiles, a swim ring, and a splash for every press
+    // (tools/shaders/aqua-splash-live.ts, tools/scenes/aqua-splash-live.mjs).
+    name: 'aqua-splash-live',
+    label: 'Aqua Splash Live',
+    mode: 'light',
+    description: 'A light theme: a sunlit swimming pool seen from straight above, drawn live on your graphics card in the clear blue-green that was picked as the color of the year for 2027. Small square tiles lie on the pool floor, and the slow swell bends them and lays a bright net of light across them that drifts and wavers. A dark lane line runs down the left side, pale stone coping edges the pool along the foot and up the right side and lays its shade on the water, a red and white swim ring drifts and turns beside the chat with its shadow on the floor under it, and three white blossoms float by. Behind the chat the picture fades to pale, so dark text stays easy to read. Move the pointer and it leaves a soft wake, and press for a splash: a ring runs out, the tiles and the light bend as it passes, and a few drops fly. Now and then a drop falls by itself. With quiet sound: lapping water and a few soft, bright notes.',
+    alt: 'A swimming pool seen from straight above: clear blue-green water over small square tiles with a bright net of sunlight on them, a dark lane line with a crossbar and three white blossoms floating on the left, pale stone coping along the bottom and right edges, and a red and white striped swim ring floating on the right with its shadow on the pool floor',
+    shader: true,
+    tint: '#eff8f8',
+    opacity: 0.34,
+    roles: { accent: '#0c7682', danger: '#c0392b', success: '#2f7d5a', warning: '#a06a10', pro: '#6b56b8' },
+    anchors: { 'surface-0': '#e3f1f2', 'surface-1': '#eff8f8', 'surface-2': '#fafdfd', 'text-primary': '#12262b', 'text-secondary': '#2f474d', 'text-muted': '#4f686e' },
+    // A drop falls by itself every 8 s. The clip (20.05 to 26.05 s) holds the one at 24 s, in the
+    // left strip, and the still is 0.3 s into it: the ring half out, the drops in the air.
+    preview: { stillAt: 4.25 },
+    sound: {
+      ambience: {
+        reverb: 0.55,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.13, filter: { type: 'bandpass', hz: 380, to: 820 }, tremolo: { hz: 0.14, depth: 0.65 } },
+          { wave: 'sine', notes: ['E6', 'A6', 'B6', 'C#7'], glide: 3, scatter: 0.05, attack: 0.004, release: 0.14, gain: 0.03 },
+          { wave: 'sine', notes: ['A4', 'C#5', 'E5', 'F#5', 'A5'], scatter: 0.018, attack: 0.06, release: 3, gain: 0.05 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['A5'], glide: -7, attack: 0.002, release: 0.28, gain: 0.18 }, { wave: 'pink', filter: { type: 'bandpass', hz: 1500, to: 500 }, attack: 0.002, release: 0.16, gain: 0.1 }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['E5', 'A5', 'C#6'], step: 0.08, attack: 0.004, release: 0.6, gain: 0.14 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['A4', 'C#5', 'E5', 'A5'], step: 0.13, attack: 0.008, release: 1.8, gain: 0.13 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['C#5', 'F#5'], step: 0.2, attack: 0.004, release: 0.9, gain: 0.15 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'triangle', notes: ['A2'], glide: -4, attack: 0.006, release: 0.7, gain: 0.24 }] },
+      },
+    },
+  },
+  {
+    // A gothic cathedral on a winter night with ravens that a press startles (tools/shaders/
+    // gothic-snowfall-live.ts, tools/scenes/gothic-snowfall-live.mjs). The bare tree is kept in
+    // tools/scenes/_gothic-tree.mjs and written into the shader by tools/shaders/glyphs/gothic-tree.mjs.
+    name: 'gothic-snowfall-live',
+    label: 'Gothic Snowfall Live',
+    description: 'A gothic cathedral on a snowy winter night, drawn live on your graphics card. Right of the chat its west front stands in the moonlight: two spires with pinnacles and crockets, tall pointed windows lit amber from inside, a rose window glowing crimson, violet, and gold, and the great door a hand\'s width open on the light within, with flying buttresses along the nave behind. Left of the chat a bare, twisted tree stands in front of a large pale moon with three ravens on its limbs, beside an iron fence and an old lamp whose halo shows up the snow. Far roofs and small spires lie under snow along the foot of the sky, thin cloud drifts over the moon, and snow comes down at five distances. Move the pointer and the snowfall leans its way and parts around it. Press to startle the ravens: they take off one after another, circle the moon, and settle again, while a gust swirls the snow where you pressed. Now and then something far off startles them without your help. With quiet sound: a low winter wind and a far bell.',
+    alt: 'A gothic cathedral with two spires, glowing amber windows, and a rose window on a snowy night, and at the left a bare tree with three ravens in front of a full moon, an iron fence, and a lit street lamp',
+    shader: true,
+    tint: '#05070f',
+    opacity: 0.34,
+    roles: { accent: '#f2b866', danger: '#ff6b78', success: '#6fd3a4', warning: '#ffd98a', pro: '#b79cff' },
+    anchors: { 'surface-0': '#070a14', 'surface-1': '#0b0f1c', 'surface-2': '#111626', 'surface-3': '#181e31', 'text-primary': '#f1f4fb', 'text-secondary': '#cbd2e3', 'text-muted': '#949db5' },
+    // Something startles the ravens by itself at 23 s, so the clip (20.05 to 32.05 s) shows them
+    // sitting, taking off, circling the moon, and settling; the still is at 21.5 s, all three
+    // on their limbs.
+    preview: { seconds: 12, stillAt: 1.45 },
+    sound: {
+      ambience: {
+        reverb: 0.9,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.2, filter: { type: 'bandpass', hz: 240, to: 620 }, tremolo: { hz: 0.06, depth: 0.65 } },
+          { wave: 'sine', drone: true, notes: ['D2'], gain: 0.045, tremolo: { hz: 0.04, depth: 0.5 } },
+          { wave: 'sine', notes: ['D4', 'A4', 'D5'], scatter: 0.012, attack: 0.006, release: 5, gain: 0.05 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.8, layers: [{ wave: 'pink', attack: 0.01, release: 0.5, gain: 0.1, filter: { type: 'bandpass', hz: 900, to: 400 } }, { wave: 'sine', notes: ['D4'], attack: 0.004, release: 2.4, gain: 0.12 }] },
+        send: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['A4', 'D5'], step: 0.09, attack: 0.004, release: 0.8, gain: 0.13 }] },
+        done: { reverb: 0.9, layers: [{ wave: 'sine', notes: ['D4', 'F4', 'A4', 'D5'], step: 0.16, attack: 0.006, release: 2.4, gain: 0.12 }] },
+        ask: { reverb: 0.8, layers: [{ wave: 'sine', notes: ['A4', 'C5'], step: 0.22, attack: 0.005, release: 1.2, gain: 0.14 }] },
+        error: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.8, gain: 0.26 }] },
+      },
+    },
+  },
+  {
     // The whole drive down Route 66 in a day, by the computer's clock (tools/shaders/route-66-live.ts; the sign's
     // words are written into the shader by tools/shaders/glyphs/route-66-words.mjs from the still).
     name: 'route-66-live',

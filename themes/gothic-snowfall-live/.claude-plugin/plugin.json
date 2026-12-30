@@ -1,0 +1,15 @@
+{
+  "name": "gothic-snowfall-live",
+  "version": "0.1.0",
+  "description": "A gothic cathedral on a snowy winter night, drawn live on your graphics card. Right of the chat its west front stands in the moonlight: two spires with pinnacles and crockets, tall pointed windows lit amber from inside, a rose window glowing crimson, violet, and gold, and the great door a hand's width open on the light within, with flying buttresses along the nave behind. Left of the chat a bare, twisted tree stands in front of a large pale moon with three ravens on its limbs, beside an iron fence and an old lamp whose halo shows up the snow. Far roofs and small spires lie under snow along the foot of the sky, thin cloud drifts over the moon, and snow comes down at five distances. Move the pointer and the snowfall leans its way and parts around it. Press to startle the ravens: they take off one after another, circle the moon, and settle again, while a gust swirls the snow where you pressed. Now and then something far off startles them without your help. With quiet sound: a low winter wind and a far bell.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
