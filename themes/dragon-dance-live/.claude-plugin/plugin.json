@@ -1,0 +1,15 @@
+{
+  "name": "dragon-dance-live",
+  "version": "0.1.0",
+  "description": "A dragon dance on Lunar New Year's night, in the Year of the Goat, drawn live on your graphics card. Right of the chat a gold and red dragon with a flying mane comes up an old town street, held high on poles by dancers seen from behind, weaving up and down. Left of the chat a shopfront stands under a tiled roof with an upturned corner: two big red lanterns hang at its columns, a red paper-cut goat is pasted in its round paper window, a long string of firecrackers hangs at the corner, and a table holds a heap of oranges and a clay teapot. Strings of round red lanterns cross the street, plum branches bloom in the top corners, and fireworks open over the roofs in gold, red, and green. Move the pointer and the lanterns near it swing and glow, and the dragon turns its head to look. Press for a firework where you pressed, and to set off the firecrackers, which burn up the string in small sparks and smoke. Fireworks also open by themselves, and now and then the firecrackers go off without you. Lunar New Year is kept across China, Vietnam, Korea, and beyond. With quiet sound: slow drums, a small gong, and far-off firecrackers.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

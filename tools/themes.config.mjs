@@ -268,6 +268,41 @@ export const THEMES = [
     },
   },
   {
+    // A street on Lunar New Year's night, in the Year of the Goat: a shopfront with a paper-cut
+    // goat in its round window, a dragon dance, lanterns, fireworks, and a string of firecrackers
+    // that a press sets off (tools/shaders/dragon-dance-live.ts, tools/scenes/dragon-dance-live.mjs).
+    // Named for the dance because Lunar New Year Live is already the layered paper theme.
+    name: 'dragon-dance-live',
+    label: 'Dragon Dance Live',
+    description: 'A dragon dance on Lunar New Year\'s night, in the Year of the Goat, drawn live on your graphics card. Right of the chat a gold and red dragon with a flying mane comes up an old town street, held high on poles by dancers seen from behind, weaving up and down. Left of the chat a shopfront stands under a tiled roof with an upturned corner: two big red lanterns hang at its columns, a red paper-cut goat is pasted in its round paper window, a long string of firecrackers hangs at the corner, and a table holds a heap of oranges and a clay teapot. Strings of round red lanterns cross the street, plum branches bloom in the top corners, and fireworks open over the roofs in gold, red, and green. Move the pointer and the lanterns near it swing and glow, and the dragon turns its head to look. Press for a firework where you pressed, and to set off the firecrackers, which burn up the string in small sparks and smoke. Fireworks also open by themselves, and now and then the firecrackers go off without you. Lunar New Year is kept across China, Vietnam, Korea, and beyond. With quiet sound: slow drums, a small gong, and far-off firecrackers.',
+    alt: 'A street at night on Lunar New Year: at the left a shopfront with two big red lanterns, a round window with a red paper-cut goat, a string of firecrackers, and a table with oranges and a teapot, and at the right a gold and red dragon with a big round eye held up on poles by dancers, under strings of red lanterns, plum blossoms, and fireworks over the roofs',
+    shader: true,
+    tint: '#0a0408',
+    opacity: 0.34,
+    roles: { accent: '#ffb347', danger: '#ff6b6b', success: '#6fd3a4', warning: '#ffd27a', pro: '#ff9ab8' },
+    anchors: { 'surface-0': '#0e080c', 'surface-1': '#150d12', 'surface-2': '#1c1219', 'surface-3': '#251922', 'text-primary': '#fbf1ea', 'text-secondary': '#e0cfd0', 'text-muted': '#ab979c' },
+    // The firecrackers go off by themselves at 21 s and burn for 5 s, and fireworks open every
+    // few seconds, so the usual clip (20.05 to 26.05 s) and still (22.05 s) show both.
+    sound: {
+      ambience: {
+        reverb: 0.6,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.1, filter: { type: 'bandpass', hz: 500, to: 1100 }, tremolo: { hz: 0.09, depth: 0.5 } },
+          { wave: 'sine', notes: ['D2', 'D2', 'A2'], scatter: 0.8, glide: -3, attack: 0.004, release: 0.45, gain: 0.08 },
+          { wave: 'sine', notes: ['A4', 'D5'], scatter: 0.02, attack: 0.004, release: 3.2, gain: 0.03 },
+          { wave: 'pink', scatter: 0.35, attack: 0.001, release: 0.04, gain: 0.02, filter: { type: 'bandpass', hz: 2400, to: 1500 } },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'pink', attack: 0.001, release: 0.09, gain: 0.13, filter: { type: 'bandpass', hz: 2600, to: 900 } }, { wave: 'sine', notes: ['D3'], glide: -4, attack: 0.003, release: 0.4, gain: 0.15 }] },
+        send: { reverb: 0.5, layers: [{ wave: 'triangle', notes: ['A4', 'D5'], step: 0.08, attack: 0.003, release: 0.6, gain: 0.13 }] },
+        done: { reverb: 0.8, layers: [{ wave: 'triangle', notes: ['D4', 'F#4', 'A4', 'D5'], step: 0.12, attack: 0.003, release: 1.8, gain: 0.12 }] },
+        ask: { reverb: 0.7, layers: [{ wave: 'triangle', notes: ['E5', 'A5'], step: 0.2, attack: 0.003, release: 1, gain: 0.13 }] },
+        error: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.8, gain: 0.25 }] },
+      },
+    },
+  },
+  {
     // The whole drive down Route 66 in a day, by the computer's clock (tools/shaders/route-66-live.ts; the sign's
     // words are written into the shader by tools/shaders/glyphs/route-66-words.mjs from the still).
     name: 'route-66-live',

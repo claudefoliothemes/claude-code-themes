@@ -1391,6 +1391,14 @@
       }
     },
     {
+      "name": "dragon-dance-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/dragon-dance-live-0.1.0.zip",
+        "sha256": "14f1b80710102b6f41171ad3bf16bd0e03e18a07f41a4803ce29d563bcf5338a"
+      }
+    },
+    {
       "name": "route-66-live",
       "source": {
         "source": "archive",
