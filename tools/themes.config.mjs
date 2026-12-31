@@ -127,6 +127,147 @@ export const THEMES = [
     },
   },
   {
+    // Ha Long Bay in northern Vietnam after sunset: limestone islands in jade water, a junk under
+    // three red sails, a floating village, and lotus lanterns that a press sets afloat
+    // (tools/shaders/ha-long-bay-live.ts, tools/scenes/ha-long-bay-live.mjs).
+    name: 'ha-long-bay-live',
+    label: 'Ha Long Bay Live',
+    description: 'Ha Long Bay in northern Vietnam a little after sunset, drawn live on your graphics card. Limestone islands with sheer gray cliffs and green tops stand out of calm jade water, layer behind layer, fading into mist under a sky that goes from peach at the horizon to deep teal-blue, with the first stars out. Left of the chat a wooden junk rides at anchor under three ribbed red sails, with lit windows in her deckhouse, lanterns under its eaves, and all of it mirrored in the water. Right of the chat a tall island stands over a floating fishing village of four small houses on rafts, and someone in a conical hat paddles a round basket boat. Mist drifts between the islands, the boats ride the swell, and the last light glints on the water. Move the pointer over the water and it leaves a soft wake and thins the mist. Press to set a lotus lantern afloat: it drifts off slowly and burns down, five at a time at most. Now and then one is set afloat without you. With quiet sound: lapping water, a soft bamboo flute, and a few plucked notes.',
+    alt: 'Ha Long Bay at dusk: tall limestone islands in calm jade water fading into mist under a peach and teal sky, a wooden junk with three ribbed red sails and lit lanterns at the left, and at the right a floating village at the foot of an island, a rower in a conical hat in a round basket boat, and a pink lotus lantern afloat',
+    shader: true,
+    tint: '#04090e',
+    opacity: 0.36,
+    roles: { accent: '#ff9466', danger: '#ff6b7d', success: '#62d6b4', warning: '#ffd27a', pro: '#b9a4ff' },
+    anchors: { 'surface-0': '#060c12', 'surface-1': '#0a121a', 'surface-2': '#0f1922', 'surface-3': '#16222c', 'text-primary': '#f4f1ea', 'text-secondary': '#cfd6d8', 'text-muted': '#93a3a8' },
+    // A lantern is set afloat by the junk at 12 s and one by the basket boat at 17 s, so the
+    // clip (20.05 to 26.05 s) and the still (22.05 s) show both.
+    sound: {
+      ambience: {
+        reverb: 0.75,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.15, filter: { type: 'bandpass', hz: 300, to: 700 }, tremolo: { hz: 0.11, depth: 0.6 } },
+          { wave: 'sine', notes: ['D5', 'E5', 'G5', 'A5', 'B5', 'D6'], scatter: 0.022, attack: 0.09, release: 2.6, glide: 2, gain: 0.045 },
+          { wave: 'triangle', notes: ['D4', 'G4', 'A4', 'B4', 'D5'], scatter: 0.03, attack: 0.003, release: 1.1, gain: 0.035 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.6, layers: [{ wave: 'triangle', notes: ['A4', 'D5'], step: 0.05, attack: 0.003, release: 0.7, gain: 0.15 }] },
+        send: { reverb: 0.6, layers: [{ wave: 'triangle', notes: ['D5', 'G5'], step: 0.08, attack: 0.003, release: 0.6, gain: 0.13 }] },
+        done: { reverb: 0.8, layers: [{ wave: 'sine', notes: ['D4', 'G4', 'A4', 'D5'], step: 0.14, attack: 0.02, release: 2, gain: 0.12 }] },
+        ask: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['B4', 'E5'], step: 0.2, attack: 0.02, release: 1, gain: 0.14 }] },
+        error: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['D3'], glide: -4, attack: 0.01, release: 0.7, gain: 0.25 }] },
+      },
+    },
+  },
+  {
+    // The Great Wall of China at dusk in autumn, with signal fires that a press lights from tower
+    // to tower (tools/shaders/great-wall-live.ts, tools/scenes/great-wall-live.mjs).
+    name: 'great-wall-live',
+    label: 'Great Wall Live',
+    description: 'The Great Wall of China at dusk in autumn, drawn live on your graphics card. Right of the chat a watchtower in gray brick stands close by, with arched windows, battlements, and red lanterns in its windows, and the wall\'s stepped walkway runs down from its door toward you between two parapets, with more red lanterns on posts along one side. Left of the chat the wall climbs a steep ridge to a far tower in front of a large rising moon, a twisted pine leans in from the corner, and three cranes fly past. Between them the wall runs from ridge to ridge and tower to tower into blue haze, over slopes of red and gold trees, with mist lying in the valleys under a sky that goes from ember at the horizon to indigo with stars. Move the pointer to part the mist and make the lanterns near it flare. Press near a watchtower to light its signal fire: the towers along the wall answer one after another, burn for a while, and die down. Now and then the near tower lights its fire without your help. With quiet sound: mountain wind and a few plucked notes.',
+    alt: 'The Great Wall of China at dusk: a gray brick watchtower with red lanterns in its arched windows and a signal fire on top, a stone walkway with steps running down from its door, the wall crossing ridges of red and gold autumn trees, and at the left a far tower with a fire in front of a large full moon, a twisted pine, and three cranes',
+    shader: true,
+    tint: '#07060f',
+    opacity: 0.34,
+    roles: { accent: '#ff8a57', danger: '#ff6b78', success: '#6fd3a4', warning: '#ffd27a', pro: '#b9a0ff' },
+    anchors: { 'surface-0': '#0a0814', 'surface-1': '#100d1e', 'surface-2': '#161228', 'surface-3': '#1e1934', 'text-primary': '#f7f1ea', 'text-secondary': '#d8cdd2', 'text-muted': '#a79ba9' },
+    // The near tower lights its fire by itself at 21 s and each tower answers 0.9 s after the one
+    // before, so the clip (20.05 to 32.05 s) shows the fires going along the wall; the still is
+    // at 30.5 s, all of them burning.
+    preview: { seconds: 12, stillAt: 10.45 },
+    sound: {
+      ambience: {
+        reverb: 0.8,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.17, filter: { type: 'bandpass', hz: 300, to: 760 }, tremolo: { hz: 0.07, depth: 0.6 } },
+          { wave: 'sine', drone: true, notes: ['D2'], gain: 0.04, tremolo: { hz: 0.05, depth: 0.5 } },
+          { wave: 'triangle', notes: ['D4', 'E4', 'G4', 'A4', 'B4', 'D5', 'E5'], scatter: 0.022, attack: 0.003, release: 1.6, gain: 0.05 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.6, layers: [{ wave: 'pink', attack: 0.02, release: 0.7, gain: 0.1, filter: { type: 'bandpass', hz: 700, to: 300 } }, { wave: 'triangle', notes: ['D4'], attack: 0.003, release: 1.2, gain: 0.13 }] },
+        send: { reverb: 0.6, layers: [{ wave: 'triangle', notes: ['A4', 'D5'], step: 0.08, attack: 0.003, release: 0.7, gain: 0.13 }] },
+        done: { reverb: 0.8, layers: [{ wave: 'triangle', notes: ['D4', 'G4', 'A4', 'D5'], step: 0.13, attack: 0.003, release: 1.8, gain: 0.12 }] },
+        ask: { reverb: 0.7, layers: [{ wave: 'triangle', notes: ['E5', 'G5'], step: 0.2, attack: 0.003, release: 1, gain: 0.13 }] },
+        error: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.8, gain: 0.25 }] },
+      },
+    },
+  },
+  {
+    // London on a rainy evening from the south bank of the Thames: Big Ben with a clock at the
+    // real time, the London Eye, Westminster Bridge, Tower Bridge, the Shard, and a bell that a
+    // press strikes (tools/shaders/london-live.ts, tools/scenes/london-live.mjs). `wallClock`
+    // hands the shader the clock's hands; `clock` starts the fallback picture's hands at the
+    // local time.
+    name: 'london-live',
+    label: 'London Live',
+    clock: true,
+    wallClock: true,
+    description: 'London on a rainy evening, seen from the south bank of the Thames and drawn live on your graphics card. Left of the chat Big Ben stands at the end of Westminster Bridge, floodlit gold, with its clock face showing your computer\'s real time. The London Eye turns slowly behind the bridge, a red double-decker crosses it, and the Palace of Westminster runs off to the right. Right of the chat Tower Bridge crosses the river on its two stone towers, blue chains, and high walkways, with the Shard rising behind it, a black cab on its road, and the City\'s towers beside it. Every light lies mirrored in the Thames, where the rain opens rings and a river boat passes now and then, and on the near embankment an old lamp lights a red telephone box. Low cloud glows orange and violet overhead. Your pointer is an umbrella: the rain parts around it and the water under it calms. Press to strike the hour on Big Ben: the clock face flares warm, a ring of light runs out over the water, and a few birds lift off the tower. Now and then the bell strikes without you. With quiet sound: steady rain and a far bell.',
+    alt: 'London at night in the rain from across the Thames: at the left Big Ben with a lit clock face beside the London Eye and Westminster Bridge with a red double-decker bus on it, at the right Tower Bridge with the Shard behind it, all mirrored in the river, and in front an old street lamp and a red telephone box',
+    shader: true,
+    tint: '#06050c',
+    opacity: 0.36,
+    roles: { accent: '#f0b45c', danger: '#ff6b6b', success: '#6fd3a4', warning: '#ffd27a', pro: '#b7a4ff' },
+    anchors: { 'surface-0': '#08070f', 'surface-1': '#0d0b17', 'surface-2': '#131020', 'surface-3': '#1a172b', 'text-primary': '#f4f1f8', 'text-secondary': '#d0cbdc', 'text-muted': '#9a94ad' },
+    // The bell strikes by itself at 21.2 s, so the clip (20.05 to 26.05 s) holds the flare, the
+    // ring of light, and the birds; the still is at 22.65 s, with the bus on the bridge, the cab
+    // between the towers, and the boat in the right strip.
+    preview: { stillAt: 2.6 },
+    sound: {
+      ambience: {
+        reverb: 0.8,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.19, filter: { type: 'bandpass', hz: 1400, to: 2600 }, tremolo: { hz: 0.1, depth: 0.3 } },
+          { wave: 'pink', scatter: 0.6, attack: 0.001, release: 0.04, gain: 0.028, filter: { type: 'bandpass', hz: 3200 } },
+          { wave: 'sine', drone: true, notes: ['E2'], gain: 0.04, tremolo: { hz: 0.05, depth: 0.5 } },
+          { wave: 'sine', notes: ['G#4', 'F#4', 'E4', 'B3'], scatter: 0.012, attack: 0.006, release: 4.5, gain: 0.045 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.9, layers: [{ wave: 'sine', notes: ['E3'], attack: 0.004, release: 3.2, gain: 0.2 }, { wave: 'sine', notes: ['B4'], attack: 0.004, release: 1.2, gain: 0.05 }] },
+        send: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['B4', 'E5'], step: 0.09, attack: 0.004, release: 0.8, gain: 0.13 }] },
+        done: { reverb: 0.9, layers: [{ wave: 'sine', notes: ['G#4', 'F#4', 'E4', 'B3'], step: 0.22, attack: 0.006, release: 2.4, gain: 0.12 }] },
+        ask: { reverb: 0.8, layers: [{ wave: 'sine', notes: ['E4', 'G#4'], step: 0.22, attack: 0.005, release: 1.2, gain: 0.14 }] },
+        error: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['E3'], glide: -5, attack: 0.01, release: 0.8, gain: 0.26 }] },
+      },
+    },
+  },
+  {
+    // Da Nang in central Vietnam at night: My Khe Beach with its palms and basket boats on one
+    // side, the Dragon Bridge over the Han River on the other, and the Golden Bridge in the hills.
+    // A press makes the dragon breathe fire and then water
+    // (tools/shaders/da-nang-live.ts, tools/scenes/da-nang-live.mjs).
+    name: 'da-nang-live',
+    label: 'Da Nang Live',
+    description: 'Da Nang in central Vietnam on a warm night, drawn live on your graphics card, with the sea on one side and the river on the other. Left of the chat is My Khe Beach: pale sand, three leaning coconut palms with a string of lamps between them, round woven basket boats pulled up out of the surf, and across the bay the dark Son Tra peninsula under a full moon whose light lies on the water. Right of the chat the Dragon Bridge crosses the Han River: a long steel dragon arches along it in humps with its head raised, the city\'s towers stand lit behind it, and all of it is mirrored in the river. Its lights go slowly from gold to green to blue. In the hills above, small and far, the Golden Bridge rests in two great stone hands. Move the pointer over the water and it leaves a soft wake, and move it past a palm to push its crown aside. Press to make the dragon breathe fire, as the real one does on weekend nights: a plume of flame that lights the river orange, and then a fan of water. Now and then it does so without you. With quiet sound: surf on the sand and a few soft plucked notes.',
+    alt: 'Da Nang at night: at the left a beach with three coconut palms, a string of lamps, and round basket boats under a full moon over the sea, and at the right a golden steel dragon arching along a bridge and breathing fire, with lit city towers behind it, its mirror image in the river, and on the hill above a gold walkway held up by two giant stone hands',
+    shader: true,
+    tint: '#04060d',
+    opacity: 0.36,
+    roles: { accent: '#f6b545', danger: '#ff6b74', success: '#62d6ae', warning: '#ffdc8f', pro: '#a9b6ff' },
+    anchors: { 'surface-0': '#05070f', 'surface-1': '#090c17', 'surface-2': '#0e1220', 'surface-3': '#151a2b', 'text-primary': '#f2f3f8', 'text-secondary': '#cdd2e0', 'text-muted': '#929bb3' },
+    // The dragon breathes fire by itself at 21 s of every minute, for 4.6 s, so the clip (20.05
+    // to 26.05 s) shows it begin and the still (22.05 s) has the flame at its full length.
+    sound: {
+      ambience: {
+        reverb: 0.7,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.17, filter: { type: 'bandpass', hz: 320, to: 900 }, tremolo: { hz: 0.1, depth: 0.7 } },
+          { wave: 'triangle', notes: ['E4', 'G4', 'A4', 'B4', 'D5', 'E5'], scatter: 0.022, attack: 0.004, release: 1.6, glide: 2, gain: 0.04 },
+          { wave: 'sine', notes: ['E3', 'B3'], scatter: 0.008, attack: 0.3, release: 4, gain: 0.03 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.5, layers: [{ wave: 'pink', attack: 0.03, release: 0.7, gain: 0.13, filter: { type: 'bandpass', hz: 500, to: 2200 } }, { wave: 'sine', notes: ['E3'], glide: 6, attack: 0.02, release: 0.6, gain: 0.12 }] },
+        send: { reverb: 0.6, layers: [{ wave: 'triangle', notes: ['B4', 'E5'], step: 0.08, attack: 0.003, release: 0.6, gain: 0.13 }] },
+        done: { reverb: 0.8, layers: [{ wave: 'triangle', notes: ['E4', 'G4', 'B4', 'E5'], step: 0.13, attack: 0.004, release: 1.8, gain: 0.12 }] },
+        ask: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['A4', 'D5'], step: 0.2, attack: 0.02, release: 1, gain: 0.14 }] },
+        error: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['E3'], glide: -4, attack: 0.01, release: 0.7, gain: 0.25 }] },
+      },
+    },
+  },
+  {
     // The whole drive down Route 66 in a day, by the computer's clock (tools/shaders/route-66-live.ts; the sign's
     // words are written into the shader by tools/shaders/glyphs/route-66-words.mjs from the still).
     name: 'route-66-live',

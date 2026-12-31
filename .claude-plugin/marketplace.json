@@ -1359,6 +1359,38 @@
       }
     },
     {
+      "name": "ha-long-bay-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/ha-long-bay-live-0.1.0.zip",
+        "sha256": "a1cdbe1a1bc39dfcab1d12edec4a96a4d57b16755ff8b6041a6b9dd478c79e4e"
+      }
+    },
+    {
+      "name": "great-wall-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/great-wall-live-0.1.0.zip",
+        "sha256": "80f7061c1851a9983356302305f42a8e66c957d45b439ba3c31c4c06c672c462"
+      }
+    },
+    {
+      "name": "london-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/london-live-0.1.0.zip",
+        "sha256": "a23e9021dcb72e68827011ab9e52b97da03ca65ec0cdb2240ba3d88580294e30"
+      }
+    },
+    {
+      "name": "da-nang-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/da-nang-live-0.1.0.zip",
+        "sha256": "ca66d45706217daf0dbe7020a40c7c3d195b1ea945d0d5666cf40e6f4ad00748"
+      }
+    },
+    {
       "name": "route-66-live",
       "source": {
         "source": "archive",

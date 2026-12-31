@@ -1,0 +1,15 @@
+{
+  "name": "london-live",
+  "version": "0.1.0",
+  "description": "London on a rainy evening, seen from the south bank of the Thames and drawn live on your graphics card. Left of the chat Big Ben stands at the end of Westminster Bridge, floodlit gold, with its clock face showing your computer's real time. The London Eye turns slowly behind the bridge, a red double-decker crosses it, and the Palace of Westminster runs off to the right. Right of the chat Tower Bridge crosses the river on its two stone towers, blue chains, and high walkways, with the Shard rising behind it, a black cab on its road, and the City's towers beside it. Every light lies mirrored in the Thames, where the rain opens rings and a river boat passes now and then, and on the near embankment an old lamp lights a red telephone box. Low cloud glows orange and violet overhead. Your pointer is an umbrella: the rain parts around it and the water under it calms. Press to strike the hour on Big Ben: the clock face flares warm, a ring of light runs out over the water, and a few birds lift off the tower. Now and then the bell strikes without you. With quiet sound: steady rain and a far bell.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

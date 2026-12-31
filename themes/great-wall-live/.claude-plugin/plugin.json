@@ -1,0 +1,15 @@
+{
+  "name": "great-wall-live",
+  "version": "0.1.0",
+  "description": "The Great Wall of China at dusk in autumn, drawn live on your graphics card. Right of the chat a watchtower in gray brick stands close by, with arched windows, battlements, and red lanterns in its windows, and the wall's stepped walkway runs down from its door toward you between two parapets, with more red lanterns on posts along one side. Left of the chat the wall climbs a steep ridge to a far tower in front of a large rising moon, a twisted pine leans in from the corner, and three cranes fly past. Between them the wall runs from ridge to ridge and tower to tower into blue haze, over slopes of red and gold trees, with mist lying in the valleys under a sky that goes from ember at the horizon to indigo with stars. Move the pointer to part the mist and make the lanterns near it flare. Press near a watchtower to light its signal fire: the towers along the wall answer one after another, burn for a while, and die down. Now and then the near tower lights its fire without your help. With quiet sound: mountain wind and a few plucked notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "ha-long-bay-live",
+  "version": "0.1.0",
+  "description": "Ha Long Bay in northern Vietnam a little after sunset, drawn live on your graphics card. Limestone islands with sheer gray cliffs and green tops stand out of calm jade water, layer behind layer, fading into mist under a sky that goes from peach at the horizon to deep teal-blue, with the first stars out. Left of the chat a wooden junk rides at anchor under three ribbed red sails, with lit windows in her deckhouse, lanterns under its eaves, and all of it mirrored in the water. Right of the chat a tall island stands over a floating fishing village of four small houses on rafts, and someone in a conical hat paddles a round basket boat. Mist drifts between the islands, the boats ride the swell, and the last light glints on the water. Move the pointer over the water and it leaves a soft wake and thins the mist. Press to set a lotus lantern afloat: it drifts off slowly and burns down, five at a time at most. Now and then one is set afloat without you. With quiet sound: lapping water, a soft bamboo flute, and a few plucked notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

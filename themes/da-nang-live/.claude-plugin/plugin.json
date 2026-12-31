@@ -1,0 +1,15 @@
+{
+  "name": "da-nang-live",
+  "version": "0.1.0",
+  "description": "Da Nang in central Vietnam on a warm night, drawn live on your graphics card, with the sea on one side and the river on the other. Left of the chat is My Khe Beach: pale sand, three leaning coconut palms with a string of lamps between them, round woven basket boats pulled up out of the surf, and across the bay the dark Son Tra peninsula under a full moon whose light lies on the water. Right of the chat the Dragon Bridge crosses the Han River: a long steel dragon arches along it in humps with its head raised, the city's towers stand lit behind it, and all of it is mirrored in the river. Its lights go slowly from gold to green to blue. In the hills above, small and far, the Golden Bridge rests in two great stone hands. Move the pointer over the water and it leaves a soft wake, and move it past a palm to push its crown aside. Press to make the dragon breathe fire, as the real one does on weekend nights: a plume of flame that lights the river orange, and then a fan of water. Now and then it does so without you. With quiet sound: surf on the sand and a few soft plucked notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
