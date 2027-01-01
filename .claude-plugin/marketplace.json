@@ -1399,6 +1399,22 @@
       }
     },
     {
+      "name": "pixel-lighthouse-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/pixel-lighthouse-live-0.1.0.zip",
+        "sha256": "e27af24918d79a3558f34cc8eec56d787dbe1fccd2b24dd1d5d76cbfe336d730"
+      }
+    },
+    {
+      "name": "paper-hearts-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/paper-hearts-live-0.1.0.zip",
+        "sha256": "0d505a15d4b5c3b611ea8557612703625308bb9e04ab202f6edf2cde1cf0ebe2"
+      }
+    },
+    {
       "name": "route-66-live",
       "source": {
         "source": "archive",

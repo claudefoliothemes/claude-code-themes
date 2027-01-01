@@ -1,0 +1,15 @@
+{
+  "name": "paper-hearts-live",
+  "version": "0.1.0",
+  "description": "A light theme for Valentine's Day and any day after: folded paper hearts on a soft near-white page, like a handmade card, drawn live on your graphics card. Garlands of hearts in rose, blush, coral, and a little deep red hang on thin threads on both sides of the chat. Each heart is folded down the middle, so one half catches the light and the other sits in its own shade, and each turns slowly and throws a soft shadow on the page. Loose hearts drift down like petals onto a low pile along the bottom, where an open envelope, a sealed letter with a red wax heart, and three cut-paper flowers lie, and a paper plane glides across now and then. Move the pointer past a garland to set it swinging, and press anywhere to pop a small burst of hearts that flutter down. Behind the chat the page fades to near-white, so dark text stays easy to read. With quiet sound: a soft paper rustle, and a few music-box notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

@@ -303,6 +303,77 @@ export const THEMES = [
     },
   },
   {
+    // A lighthouse and its keeper's cottage on a headland at night, in pixel art, with a beam
+    // that follows the pointer and a foghorn on a press (tools/shaders/pixel-lighthouse-live.ts,
+    // tools/scenes/pixel-lighthouse-live.mjs, which reads tools/scenes/_pixel-lighthouse-grid.mjs).
+    name: 'pixel-lighthouse-live',
+    label: 'Pixel Lighthouse Live',
+    description: 'A lighthouse on a rocky headland on a calm night, in warm, chunky pixel art drawn live on your graphics card. Right of the chat the tower stands in red and white bands with a railed gallery and a lamp room, and its beam swings slowly between the sky and the sea. At its foot is the keeper\'s cottage with lit windows, a smoking chimney, a flower bed, moths round the porch lamp, and a ginger cat on the garden wall, and stone steps zigzag down the cliff to a jetty with a lantern and a dinghy. Left of the chat a little fishing boat rides the swell under its own lantern, a seal sleeps on a rocky islet with two gulls for company, a buoy blinks red, and far lights lie along the horizon under a full moon. Clouds drift, stars twinkle, a shooting star falls now and then, and foam washes over the rocks. Move the pointer and the beam turns to follow it, and the water under it sparkles. Press to sound the foghorn: the lamp flares, a ring of light runs out over the water, the gulls go up and wheel about, the seal lifts its head, and the cat opens its eyes. Now and then the horn sounds by itself. With quiet sound: slow surf, a far buoy bell, and a soft low horn when you press.',
+    alt: 'A pixel-art lighthouse at night: a red and white striped tower with a lit lamp and a beam over the sea, a keeper\'s cottage with glowing windows and a smoking chimney, a ginger cat on a wall, stone steps down a cliff to a jetty, a small fishing boat with a lantern, a seal on a rock, a full moon, stars, and drifting clouds',
+    shader: true,
+    tint: '#050916',
+    opacity: 0.36,
+    roles: { accent: '#ffc861', danger: '#ff6b7a', success: '#6fd6a8', warning: '#ff9e64', pro: '#a9b8ff' },
+    anchors: { 'surface-0': '#070b18', 'surface-1': '#0c1222', 'surface-2': '#11192c', 'surface-3': '#182238', 'text-primary': '#f3f1e6', 'text-secondary': '#cdd3e0', 'text-muted': '#929db5' },
+    // The horn sounds by itself at 21 s, so the clip (20.05 to 28.05 s) holds the flare, the ring
+    // of light, the gulls going up and coming back, and a shooting star at 25 s; the still is at
+    // 22.35 s, with the lamp flaring and the beam on the water by the fishing boat.
+    preview: { seconds: 8, stillAt: 2.3 },
+    sound: {
+      ambience: {
+        reverb: 0.65,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.2, filter: { type: 'lowpass', hz: 240, to: 560 }, tremolo: { hz: 0.08, depth: 0.75 } },
+          { wave: 'pink', drone: true, gain: 0.07, filter: { type: 'bandpass', hz: 1100, to: 1800 }, tremolo: { hz: 0.08, depth: 0.9 } },
+          { wave: 'sine', notes: ['A5', 'E6'], scatter: 0.014, attack: 0.002, release: 2.6, gain: 0.028 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.8, layers: [{ wave: 'triangle', notes: ['A2'], attack: 0.25, release: 2.6, gain: 0.16 }, { wave: 'sine', notes: ['E3'], attack: 0.3, release: 2.2, gain: 0.07 }] },
+        send: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['A4', 'E5'], step: 0.08, attack: 0.004, release: 0.7, gain: 0.12 }] },
+        done: { reverb: 0.8, layers: [{ wave: 'sine', notes: ['A4', 'C#5', 'E5', 'A5'], step: 0.16, attack: 0.004, release: 2, gain: 0.11 }] },
+        ask: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['E5', 'A5'], step: 0.2, attack: 0.004, release: 1.2, gain: 0.13 }] },
+        error: { reverb: 0.5, layers: [{ wave: 'triangle', notes: ['A2'], glide: -4, attack: 0.02, release: 0.8, gain: 0.24 }] },
+      },
+    },
+  },
+  {
+    // A light theme with a live scene: needs the app in light mode. Folded paper hearts on a
+    // near-white page, like a handmade card: garlands on threads beside the chat, loose hearts
+    // drifting down onto a low pile with an envelope, a sealed letter, and paper flowers, and a
+    // burst of hearts for every press
+    // (tools/shaders/paper-hearts-live.ts, tools/scenes/paper-hearts-live.mjs).
+    name: 'paper-hearts-live',
+    label: 'Paper Hearts Live',
+    mode: 'light',
+    description: "A light theme for Valentine's Day and any day after: folded paper hearts on a soft near-white page, like a handmade card, drawn live on your graphics card. Garlands of hearts in rose, blush, coral, and a little deep red hang on thin threads on both sides of the chat. Each heart is folded down the middle, so one half catches the light and the other sits in its own shade, and each turns slowly and throws a soft shadow on the page. Loose hearts drift down like petals onto a low pile along the bottom, where an open envelope, a sealed letter with a red wax heart, and three cut-paper flowers lie, and a paper plane glides across now and then. Move the pointer past a garland to set it swinging, and press anywhere to pop a small burst of hearts that flutter down. Behind the chat the page fades to near-white, so dark text stays easy to read. With quiet sound: a soft paper rustle, and a few music-box notes.",
+    alt: 'Garlands of folded paper hearts in rose, blush, coral, and deep red hanging on thin threads down both sides of a near-white page, with loose hearts drifting down onto a low pile along the bottom, an open pink envelope with hearts in it on the left, and a cream letter sealed with a red wax heart on the right',
+    shader: true,
+    tint: '#fdf6f5',
+    opacity: 0.34,
+    roles: { accent: '#b8325a', danger: '#c2371f', success: '#2f7d4f', warning: '#a06a10', pro: '#6b56b8' },
+    anchors: { 'surface-0': '#f3e6e7', 'surface-1': '#faf1f1', 'surface-2': '#fffbfb', 'text-primary': '#2a1c22', 'text-secondary': '#4c3a42', 'text-muted': '#6e5a63' },
+    // A burst pops by itself 21 s into every 45. The clip (20.05 to 26.05 s) holds the first
+    // one, in the left strip, and the still is 0.75 s into it: the hearts thrown out in a ring.
+    preview: { stillAt: 1.7 },
+    sound: {
+      ambience: {
+        reverb: 0.5,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.045, filter: { type: 'bandpass', hz: 2400, to: 4600 }, tremolo: { hz: 0.23, depth: 0.85 } },
+          { wave: 'triangle', notes: ['C6', 'E6', 'G6', 'A6', 'C7', 'E7'], scatter: 0.02, attack: 0.003, release: 1.7, gain: 0.04 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.45, layers: [{ wave: 'triangle', notes: ['G6'], attack: 0.002, release: 0.4, gain: 0.14 }, { wave: 'pink', filter: { type: 'bandpass', hz: 3200, to: 1800 }, attack: 0.002, release: 0.09, gain: 0.06 }] },
+        send: { reverb: 0.5, layers: [{ wave: 'triangle', notes: ['C6', 'E6', 'G6'], step: 0.09, attack: 0.003, release: 0.7, gain: 0.12 }] },
+        done: { reverb: 0.6, layers: [{ wave: 'triangle', notes: ['C6', 'E6', 'G6', 'C7'], step: 0.14, attack: 0.003, release: 1.6, gain: 0.11 }] },
+        ask: { reverb: 0.5, layers: [{ wave: 'triangle', notes: ['E6', 'A6'], step: 0.2, attack: 0.003, release: 0.9, gain: 0.12 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'triangle', notes: ['D4'], glide: -3, attack: 0.006, release: 0.6, gain: 0.18 }] },
+      },
+    },
+  },
+  {
     // The whole drive down Route 66 in a day, by the computer's clock (tools/shaders/route-66-live.ts; the sign's
     // words are written into the shader by tools/shaders/glyphs/route-66-words.mjs from the still).
     name: 'route-66-live',

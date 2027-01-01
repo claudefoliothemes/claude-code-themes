@@ -1,0 +1,15 @@
+{
+  "name": "pixel-lighthouse-live",
+  "version": "0.1.0",
+  "description": "A lighthouse on a rocky headland on a calm night, in warm, chunky pixel art drawn live on your graphics card. Right of the chat the tower stands in red and white bands with a railed gallery and a lamp room, and its beam swings slowly between the sky and the sea. At its foot is the keeper's cottage with lit windows, a smoking chimney, a flower bed, moths round the porch lamp, and a ginger cat on the garden wall, and stone steps zigzag down the cliff to a jetty with a lantern and a dinghy. Left of the chat a little fishing boat rides the swell under its own lantern, a seal sleeps on a rocky islet with two gulls for company, a buoy blinks red, and far lights lie along the horizon under a full moon. Clouds drift, stars twinkle, a shooting star falls now and then, and foam washes over the rocks. Move the pointer and the beam turns to follow it, and the water under it sparkles. Press to sound the foghorn: the lamp flares, a ring of light runs out over the water, the gulls go up and wheel about, the seal lifts its head, and the cat opens its eyes. Now and then the horn sounds by itself. With quiet sound: slow surf, a far buoy bell, and a soft low horn when you press.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}
