@@ -1,0 +1,15 @@
+{
+  "name": "clear-glass-live",
+  "version": "0.1.0",
+  "description": "Thick pieces of clear glass floating over a dark silk wallpaper, drawn live on your graphics card: capsules, rounded squares, circles, and one ring, flat like the parts of an interface. The wallpaper is four slow sheets of blue, violet, magenta, and coral, with a warm bloom of light and a cool one that trade places over a few minutes. The glass is transparent: the middle of a piece shows the wallpaper straight through, a shade brighter, and only a band along its rim bends it. There the color just outside is pulled in and squeezed, and splits a little into red and blue at the very edge. Each piece has a thin bright line on the side toward the light and a soft shadow beneath. When two drift close they flow together like drops of liquid, then pull apart again. The pointer carries a clear lens in the margins that joins any piece it nears, and a press makes the nearest piece wobble like jelly and sends a ring of bending out across the wallpaper. Calm and dim behind the chat. With quiet sound: a soft low pad and light glass notes.",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

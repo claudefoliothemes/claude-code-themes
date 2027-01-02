@@ -1,0 +1,15 @@
+{
+  "name": "kanagawa",
+  "version": "0.1.0",
+  "description": "The Kanagawa palette for Claude Code: a dark ink page, warm cream text, and soft blue accents, with its spring green, red, amber, and violet for the role colors. The palette takes its colors from Hokusai's print of the great wave. Comes with the same colors for the terminal: after installing, run /theme there and pick it. Nothing moves, so it costs nothing to run. An unofficial port of the open Kanagawa palette from the Neovim theme of that name (MIT license).",
+  "author": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "homepage": "https://claudefolio.com/themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop"
+  ]
+}

@@ -374,6 +374,43 @@ export const THEMES = [
     },
   },
   {
+    // Thick, flat pieces of clear glass over a dark wallpaper of silk sheets: capsules, rounded
+    // squares, circles, and a ring that float beside the chat, bend the wallpaper only along
+    // their rims, and flow together like drops when they drift close. The pointer carries a
+    // lens, and a press makes the nearest piece wobble and sends a ring out over the wallpaper
+    // (tools/shaders/clear-glass-live.ts, tools/scenes/clear-glass-live.mjs).
+    name: 'clear-glass-live',
+    label: 'Clear Glass Live',
+    description: 'Thick pieces of clear glass floating over a dark silk wallpaper, drawn live on your graphics card: capsules, rounded squares, circles, and one ring, flat like the parts of an interface. The wallpaper is four slow sheets of blue, violet, magenta, and coral, with a warm bloom of light and a cool one that trade places over a few minutes. The glass is transparent: the middle of a piece shows the wallpaper straight through, a shade brighter, and only a band along its rim bends it. There the color just outside is pulled in and squeezed, and splits a little into red and blue at the very edge. Each piece has a thin bright line on the side toward the light and a soft shadow beneath. When two drift close they flow together like drops of liquid, then pull apart again. The pointer carries a clear lens in the margins that joins any piece it nears, and a press makes the nearest piece wobble like jelly and sends a ring of bending out across the wallpaper. Calm and dim behind the chat. With quiet sound: a soft low pad and light glass notes.',
+    alt: 'Clear glass capsules, rounded squares, circles, and a ring with bright rims floating beside the chat over dark wavy sheets of blue, violet, magenta, and coral, two of the pieces flowing together like drops',
+    shader: true,
+    tint: '#070818',
+    opacity: 0.4,
+    roles: { accent: '#8ea6ff', danger: '#ff6f7d', success: '#62d9a4', warning: '#ffb86b', pro: '#d58cff' },
+    anchors: { 'surface-0': '#080916', 'surface-1': '#0c0e1e', 'surface-2': '#111427', 'surface-3': '#171b31', 'text-primary': '#f2f3fc', 'text-secondary': '#cdd1e6', 'text-muted': '#959ab6' },
+    // The clip is 20.05 to 26.05 s. The tall capsule left of the chat wobbles by itself at
+    // 21.3 s and sends out a ring, and the circle under it flows into it as the clip runs. The
+    // still is 3.4 s in: the two joined by a neck.
+    preview: { stillAt: 3.4 },
+    sound: {
+      ambience: {
+        reverb: 0.8,
+        layers: [
+          { wave: 'pink', drone: true, gain: 0.08, filter: { type: 'bandpass', hz: 170, to: 420 }, tremolo: { hz: 0.045, depth: 0.5 } },
+          { wave: 'sine', drone: true, notes: ['D2'], gain: 0.055 },
+          { wave: 'triangle', notes: ['F#5', 'A5', 'B5', 'D6', 'F#6'], scatter: 0.022, attack: 0.006, release: 3, gain: 0.05 },
+        ],
+      },
+      cues: {
+        click: { reverb: 0.55, layers: [{ wave: 'sine', notes: ['D6'], glide: -1, attack: 0.002, release: 0.55, gain: 0.15 }, { wave: 'triangle', notes: ['A6'], attack: 0.002, release: 0.25, gain: 0.05 }] },
+        send: { reverb: 0.5, layers: [{ wave: 'sine', notes: ['D5', 'F#5', 'A5'], step: 0.08, attack: 0.004, release: 0.6, gain: 0.15 }] },
+        done: { reverb: 0.7, layers: [{ wave: 'sine', notes: ['D5', 'F#5', 'A5', 'D6'], step: 0.14, attack: 0.008, release: 1.8, gain: 0.13 }] },
+        ask: { reverb: 0.6, layers: [{ wave: 'sine', notes: ['F#5', 'B5'], step: 0.2, attack: 0.004, release: 0.9, gain: 0.15 }] },
+        error: { reverb: 0.4, layers: [{ wave: 'sine', notes: ['D3'], glide: -5, attack: 0.01, release: 0.6, gain: 0.26 }] },
+      },
+    },
+  },
+  {
     // The whole drive down Route 66 in a day, by the computer's clock (tools/shaders/route-66-live.ts; the sign's
     // words are written into the shader by tools/shaders/glyphs/route-66-words.mjs from the still).
     name: 'route-66-live',
@@ -4130,6 +4167,19 @@ export const THEMES = [
     opacity: 0.6,
     roles: { accent: '#b5602a', danger: '#c53030', success: '#2f855a', warning: '#b7791f', pro: '#6b46c1' },
     anchors: { 'surface-0': '#efe7da', 'surface-1': '#f7f1e7', 'surface-2': '#fcf9f3', 'text-primary': '#2a2420', 'text-secondary': '#4d443c', 'text-muted': '#665c52' },
+  },
+  {
+    // A still theme in the Kanagawa palette (rebelot/kanagawa.nvim, MIT), its default "wave" set.
+    // surface-1 and text-muted are steps between two of its colors; every other value is its own.
+    name: 'kanagawa',
+    label: 'Kanagawa',
+    description: "The Kanagawa palette for Claude Code: a dark ink page, warm cream text, and soft blue accents, with its spring green, red, amber, and violet for the role colors. The palette takes its colors from Hokusai's print of the great wave. Comes with the same colors for the terminal: after installing, run /theme there and pick it. Nothing moves, so it costs nothing to run. An unofficial port of the open Kanagawa palette from the Neovim theme of that name (MIT license).",
+    ground: { color: '#1f1f28' },
+    tint: '#1f1f28',
+    opacity: 0.7,
+    roles: { accent: '#7e9cd8', danger: '#e46876', success: '#98bb6c', warning: '#ff9e3b', pro: '#957fb8' },
+    anchors: { 'surface-0': '#1f1f28', 'surface-1': '#24242f', 'surface-2': '#2a2a37', 'surface-3': '#363646', 'text-primary': '#dcd7ba', 'text-secondary': '#c8c093', 'text-muted': '#9d9880' },
+    terminal: { accent: '#7e9cd8', back: '#1f1f28', raised: '#2a2a37', lifted: '#363646', text: '#dcd7ba', muted: '#9d9880', faint: '#727169', red: '#e46876', green: '#98bb6c', yellow: '#e6c384', orange: '#ffa066', purple: '#957fb8', pink: '#d27e99', cyan: '#7fb4ca', blue: '#7e9cd8' },
   },
   {
     // A still light theme in the Catppuccin Latte palette (catppuccin/palette, MIT): needs the app

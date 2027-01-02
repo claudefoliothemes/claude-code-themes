@@ -1063,6 +1063,14 @@
       }
     },
     {
+      "name": "kanagawa",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/kanagawa-0.1.0.zip",
+        "sha256": "df44b9cc324c5ca4f74ad97ad0f64da349dfe8015eff31237589bf7a9fa668fe"
+      }
+    },
+    {
       "name": "catppuccin-latte",
       "source": {
         "source": "archive",
@@ -1412,6 +1420,14 @@
         "source": "archive",
         "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/paper-hearts-live-0.1.0.zip",
         "sha256": "0d505a15d4b5c3b611ea8557612703625308bb9e04ab202f6edf2cde1cf0ebe2"
+      }
+    },
+    {
+      "name": "clear-glass-live",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-themes/releases/download/v0.1.0/clear-glass-live-0.1.0.zip",
+        "sha256": "f1735f756af124f6d90eb5bd1a83031351f0093e3226c42f82927025c630ddee"
       }
     },
     {
